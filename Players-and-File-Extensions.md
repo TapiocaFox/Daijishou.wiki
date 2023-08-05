@@ -1,0 +1,1338 @@
+# Player List
+
+* This list might be incomplete
+* Player = Emulator
+* `lr` = RetroArch core
+* Some BIOS are optional but are preferred to be used with Player
+
+## RetroArch
+
+* Play Store build(s) are not recommended 
+
+Name              |Download|Nightly|
+:-----------------|:-------|:------|
+RetroArch         |[Stable](https://buildbot.libretro.com/stable/1.15.0/android/RetroArch.apk)|[Nightly](https://buildbot.libretro.com/nightly/android/RetroArch.apk)|
+RetroArch Aarch64 |[Stable](https://buildbot.libretro.com/stable/1.15.0/android/RetroArch_aarch64.apk)|[Nightly](https://buildbot.libretro.com/nightly/android/RetroArch_aarch64.apk)
+RetroArch 32bit   |[Stable](https://buildbot.libretro.com/stable/1.15.0/android/RetroArch_ra32.apk)|[Nightly](https://buildbot.libretro.com/nightly/android/RetroArch_ra32.apk)
+
+RetroArch BIOS Folder|
+:--------------------|
+RetroArch\system\
+
+
+## 3DO Interactive Multiplayer
+
+Player   |BIOS Required|Download      |File Extension
+:--------|:------------|:-------------|:-------------
+Opera-lr |✅           |RetroArch Core|.bin/.cue, .chd, .iso
+
+<details>
+<summary>3DO BIOS Information</summary>
+<br>
+
+Name                      |md5 hash                        |
+:-------------------------|:-------------------------------|
+3do_arcade_saot.bin       |8970FC987AB89A7F64DA9F8A8C4333FF
+goldstar.bin              |8639FD5E549BD6238CFEE79E3E749114
+panafz1-kanji.bin         |B8DC97F778A6245C58E064B0312E8281
+panafz1.bin               |F47264DD47FE30F73AB3C010015C155B
+panafz10-norsa.bin        |1477BDA80DC33731A65468C1F5BCBEE9
+panafz10.bin              |51F2F43AE2F3508A14D9F56597E2D3CE
+panafz10e-anvil-norsa.bin |CF11BBB5A16D7AF9875CCA9DE9A15E09
+panafz10e-anvil.bin       |A48E6746BD7EDEC0F40CFF078F0BB19F
+panafz10ja-anvil-kanji.bin|428577250F43EDC902EA239C50D2240D
+panafz1j-kanji.bin        |C23FB5D5E6BB1C240D02CF968972BE37
+panafz1j-norsa.bin        |F6C71DE7470D16ABE4F71B1444883DC8
+panafz1j.bin              |A496CFDDED3DA562759BE3561317B605
+sanyotry.bin              |35FA1A1EBAAEEA286DC5CD15487C13EA
+
+</details>
+
+## Amstrad CPC
+
+Player    |BIOS Required|Download      |File Extension
+:---------|:------------|:-------------|:-------------
+Crocods-lr|❌           |RetroArch Core|.dsk, .kcr, .sna
+Cap32-lr  |❌           |RetroArch Core|.cdt, .cpr, .dsk, .m3u, .sna, .tap, .voc, .zip
+
+## Arcade (MAME)
+
+Player             |BIOS Required|Download      |File Extension|Romset
+:------------------|:------------|:-------------|:-------------|:-----
+MAME4droid         |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.seleuco.mame4droid)|.zip, .7z|0.139
+MAME-lr            |✅           |RetroArch Core|.zip, .7z|0.257
+MAME 2000-lr       |✅           |RetroArch Core|.zip, .7z|0.37b5
+MAME 2003-lr       |✅           |RetroArch Core|.zip, .7z|0.78
+MAME 2003 Midway-lr|✅           |RetroArch Core|.zip, .7z|0.78
+MAME 2003 Plus-lr  |✅           |RetroArch Core|.zip, .7z|MAME 2003 Plus/0.78
+MAME 2010-lr       |✅           |RetroArch Core|.zip, .7z|0.139
+
+## Arcade (FinalBurn Neo)
+
+Player    |BIOS Required|Download      |File Extension
+:---------|:------------|:-------------|:-------------
+FBNeo-lr  |✅           |RetroArch Core|.zip, .7z
+
+<details>
+<summary>FBNEO BIOS Information</summary>
+<br>
+
+Name         |BIOS Folder|
+:------------|:----------|
+bubsys.zip   |fbneo\
+cchip.zip    |fbneo\
+channelf.zip |fbneo\
+coleco.zip   |fbneo\
+decocass.zip |fbneo\
+fdsbios.zip  |fbneo\
+isgsm.zip    |fbneo\
+midssio.zip  |fbneo\
+msx.zip      |fbneo\
+namcoc69.zip |fbneo\
+namcoc70.zip |fbneo\
+namcoc75.zip |fbneo\
+neocdz.zip   |fbneo\
+neogeo.zip   |fbneo\
+ngp.zip      |fbneo\
+nmk004.zip   |fbneo\
+pgm.zip      |fbneo\
+skns.zip     |fbneo\
+spec128.zip  |fbneo\
+spec1282a.zip|fbneo\
+spectrum.zip |fbneo\
+ym2608.zip   |fbneo\
+Samples folder|fbneo\samples\
+Hiscores      |fbneo\hiscore.dat
+
+</details>
+
+## Atari 2600
+
+Player       |BIOS Required|Download      |Mirror|File Extension
+:------------|:------------|:-------------|:-----|:-------------
+2600.emu     |❓            |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.A2600Emu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.a26, .bin
+Ataroid      |❓            |N/A||.a26, .bin
+Stella-lr    |❌           |RetroArch Core||.a26, .bin, .zip, .7z
+stella2014-lr|❌           |RetroArch Core||.a26, .bin, .zip, .7z
+
+## Atari 5200
+
+Player     |BIOS Required|Download      |File Extension
+:----------|:------------|:-------------|:-------------
+Atari800-lr|✅           |RetroArch Core|.a52, .atr, .atx, .bin, .car, .cas, .cdm, .com, .rom, .xex, .xfd, .zip
+A5200-lr   |✅           |RetroArch Core|.a52, .bin, .zip
+
+
+<details>
+<summary>ATARI5200 BIOS Information</summary>
+<br>
+
+Name    |md5 hash                        |
+:-------|:-------------------------------|
+5200.rom|281F20EA4320404EC820FB7EC0693B38
+
+</details>
+
+## Atari 7800
+
+Player      |BIOS Required|Download      |File Extension
+:-----------|:------------|:-------------|:-------------
+Prosystem-lr|❌           |RetroArch Core|.a78, .bin, .zip, .7z
+
+<details>
+<summary>ATARI7800 BIOS Information</summary>
+<br>
+
+Name             |md5 hash                        |
+:----------------|:-------------------------------|
+7800 BIOS (U).rom|0763F1FFB006DDBE32E52D497EE848AE
+
+</details>
+
+## Atari Jaguar
+
+Player           |BIOS Required|Download      |Mirror|File Extension
+:----------------|:------------|:-------------|:-----|:-------------
+IrataJaguar      |❓            |[Official](http://www.arts-union.ru/node/23)||.j64, .jag, .rom, .abs, .cof, .bin, .prg, .zip, .7z
+Virtual Jaguar-lr|❌           |RetroArch Core||.j64, .jag, .rom, .abs, .cof, .bin, .prg, .zip, .7z
+
+## Atari Lynx
+
+Player          |BIOS Required|Download      |File Extension
+:---------------|:------------|:-------------|:-------------
+Mednafen Lynx-lr|✅           |RetroArch Core|.lnx, .o, .zip, .7z
+Handy-lr        |❌           |RetroArch Core|.lnx, .o, .zip, .7z
+
+<details>
+<summary>LYNX BIOS Information</summary>
+<br>
+
+Name        |md5 hash                        |
+:-----------|:-------------------------------|
+lynxboot.img|FCD403DB69F54290B51035D82F835E7B
+
+</details>
+
+## Atari ST
+
+Player   |BIOS Required|Download      |File Extension
+:--------|:------------|:-------------|:-------------
+Hatari-lr|✅           |RetroArch Core|.dim, .ipf, .m3u, .msa, .st, .stx, .zip
+
+<details>
+<summary>ATARIST BIOS Information</summary>
+<br>
+
+Name   |md5 hash                        |
+:------|:-------------------------------|
+tos.img|C1C57CE48E8EE4135885CEE9E63A68A2
+
+</details>
+
+## Bandai WonderSwan
+
+Player          |BIOS Required|Download      |File Extension
+:---------------|:------------|:-------------|:-------------
+Beetle Cygne-lr |❌           |RetroArch Core|.ws, .zip, .7z
+
+## Bandai WonderSwan Color
+
+Player          |BIOS Required|Download      |File Extension
+:---------------|:------------|:-------------|:-------------
+Beetle Cygne-lr |❌           |RetroArch Core|.wsc, .zip, .7z
+
+## Cannonball OutRun Engine
+
+Player          |BIOS Required|Download      |File Extension
+:---------------|:------------|:-------------|:-------------
+Cannonball-lr   |✅           |RetroArch Core|.game, .88
+
+<details>
+<summary>Cannonball Required Files Information</summary>
+<br>
+
+* [Libretro Doc](https://docs.libretro.com/library/cannonball/)
+
+</details>
+
+## Capcom Play System 1/2/3
+
+Player   |BIOS Required|Download      |Mirror|File Extension
+:--------|:------------|:-------------|:-----|:-------------
+Neo.emu  |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.NeoEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.zip, .7z
+FBNeo-lr |❌           |RetroArch Core||.zip, .7z
+
+## Cave Story Game Engine
+
+Player        |BIOS Required|Download      |File Extension
+:-------------|:------------|:-------------|:-------------
+NXEngine-lr   |✅           |RetroArch Core|.exe
+
+<details>
+<summary>Cave Story Required Files Information</summary>
+<br>
+
+* [Libretro Doc](https://docs.libretro.com/library/nxengine/)
+
+</details>
+
+## Chip-8
+
+Player        |BIOS Required|Download      |File Extension
+:-------------|:------------|:-------------|:-------------
+Jaxe-lr       |❌           |RetroArch Core|.ch8, .zip
+
+## ColecoVision
+
+Player       |BIOS Required|Download      |File Extension
+:------------|:------------|:-------------|:-------------
+Bluemsx-lr   |✅           |RetroArch Core|.cas, .col, .dsk, .m3u, .mx1, .mx2, .ri, .rom, .sc, .sg, .zip, .7z
+Gearcoleco-lr|✅           |RetroArch Core|.col, .cv, .bin, .rom, .zip
+
+<details>
+<summary>COLECO BIOS Information</summary>
+<br>
+
+Name            |md5 hash                        |Notes
+:---------------|:-------------------------------|:----
+colecovision.rom|2C66F5911E5B42B8EBE113403548EEE7|
+Machines\       |--------------------------------|From [blueMSXv282full.zip](https://docs.libretro.com/library/bluemsx/#bios)
+Databases\      |--------------------------------|From [blueMSXv282full.zip](https://docs.libretro.com/library/bluemsx/#bios)
+
+</details>
+
+## Commodore 64
+
+Player       |BIOS Required|Download      |Mirror|File Extension
+:------------|:------------|:-------------|:-----|:-------------
+C64.emu      |❓            |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.C64Emu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.bin, .crt, .d64, .d6z, .d71, .d7z, .d80, .d81, .d82, .d8z, .g41, .g4z, .g64, .g6z, .gz, .lnx, .p00, .prg, .t64, .tap, .x64, .x6z, .zip
+Frodo-lr     |❌           |RetroArch Core||.d64, .lnx, .p00, .t64, .x64, .zip
+x64sdl-lr    |❓           |RetroArch Core||.bin, .crt, .d64, .d6z, .d71, .d7z, .d80, .d81, .d82, .d8z, .g41, .g4z, .g64, .g6z, .gz, .p00, .prg, .t64, .tap, .x64, .x6z, .zip
+Vice x64-lr  |✅           |RetroArch Core||.bin, .cmd, .crt, .d2m, .d4m, .d64, .d6z, .d71, .d7z, .d80, .d81, .d82, .d8z, .g41, .g4z, .g64, .g6z, .gz, .m3u, .nbz, .nib, .p00, .prg, .t64, .tap, .vfl, .vsf, .x64, .x6z, .zip
+Vice x64sc-lr|✅           |RetroArch Core||.bin, .cmd, .crt, .d2m, .d4m, .d64, .d6z, .d71, .d7z, .d80, .d81, .d82, .d8z, .g41, .g4z, .g64, .g6z, .gz, .m3u, .nbz, .nib, .p00, .prg, .t64, .tap, .vfl, .vsf, .x64, .x6z, .zip
+
+<details>
+<summary>C64 BIOS Information</summary>
+<br>
+
+Name                        |md5 hash                        |RetroArch/system/
+:---------------------------|:-------------------------------|:---------------
+JiffyDOS_C64.bin            |BE09394F0576CF81FA8BACF634DAF9A2|vice/
+JiffyDOS_1541-II.bin        |1B1E985EA5325A1F46EB7FD9681707BF|vice/
+JiffyDOS_1571_repl310654.bin|41C6CC528E9515FFD0ED9B180F8467C0|vice/
+JiffyDOS_1581.bin           |20B6885C6DC2D42C38754A365B043D71|vice/
+scpu-dos-1.4.bin            |CDA2FCD2E1F0412029383E51DD472095|vice/SCPU64/
+scpu-dos-2.04.bin           |B2869F8678B8B274227F35AAD26BA509|vice/SCPU64/
+
+</details>
+
+## Commodore Amiga
+
+Player     |BIOS Required|Download      |File Extension
+:----------|:------------|:-------------|:-------------
+Puae-lr    |✅           |RetroArch Core|.7z, .adf, .adz, .ccd, .chd, .cue, .dms, .fdi, .hdf, .hdz, .info, .ipf, .iso, .lha, .m3u, .mds, .nrg, .rp9, .slave, .uae, .zip
+Puae2021-lr|✅           |RetroArch Core|.7z, .adf, .adz, .ccd, .chd, .cue, .dms, .fdi, .hdf, .hdz, .info, .ipf, .iso, .lha, .m3u, .mds, .nrg, .rp9, .slave, .uae, .zip
+
+<details>
+<summary>AMIGA BIOS Information</summary>
+<br>
+
+Name              |Alt Name                  |md5 hash                        |
+:-----------------|:-------------------------|:-------------------------------|
+kick33180.A500    |amiga-os-120.rom          |85AD74194E87C08904327DE1A9443B7A
+kick34005.A500    |amiga-os-130.rom          |82A21C1890CAE844B3DF741F2762D48D
+kick37175.A500    |amiga-os-204.rom          |DC10D7BDD1B6F450773DFB558477C230
+kick37350.A600    |amiga-os-205-a600.rom     |465646C9B6729F77EEA5314D1F057951
+kick40063.A600    |amiga-os-310-a600.rom     |E40A5DFB3D017BA8779FABA30CBD1C8E
+kick39106.A1200   |amiga-os-300-a1200.rom    |B7CC148386AA631136F510CD29E42FC3
+kick40068.A1200   |amiga-os-310-a1200.rom    |646773759326FBAC3B2311FD8C8793EE
+kick39106.A4000   |amiga-os-300-a4000.rom    |9B8BDD5A3FD32C2A5A6F5B1AEFC799A5
+kick40068.A4000   |amiga-os-310-a4000.rom    |9BDEDDE6A4F33555B4A270C8CA53297D
+kick34005.CDTV    |amiga-os-130-cdtv-ext.rom |89DA1838A24460E4B93F4F0C5D92D48D
+kick40060.CD32    |amiga-os-310-cd32.rom     |5F8924D013DD57A89CF349F4CDEDC6B1
+kick40060.CD32.ext|amiga-os-310-cd32-ext.rom |BB72565701B1B6FAECE07D68EA5DA639
+kick40060.CD32    |                          |F2F241BF094168CFB9E7805DC2856433
+
+</details>
+
+## DOS
+
+Player             |BIOS Required|Download      |File Extension
+:------------------|:------------|:-------------|:-------------
+Dosbox Core-lr     |❌           |RetroArch Core|.bat, .com, .conf, .cue, .exe, .iso
+Dosbox Pure-lr     |❌           |RetroArch Core|.bat, .com, .cue, .dosz, .exe, .ima, .img, .ins, .iso, .m3u, .m3u8, .vhd, .zip
+Dosbox SVN-lr      |❌           |RetroArch Core|.bat, .com, .conf, .cue, .exe, .iso
+
+## DOOM Game Engine
+
+Player             |BIOS Required|Download      |File Extension
+:------------------|:------------|:-------------|:-------------
+PRBoom-lr          |✅           |RetroArch Core|.iwad, .pwad, .wad, .zip
+
+<details>
+<summary>DOOM Required Files Information</summary>
+<br>
+
+* [Libretro Doc](https://docs.libretro.com/library/prboom/)
+
+</details>
+
+## Fairchild ChannelF
+
+Player     |BIOS Required|Download      |File Extension
+:----------|:------------|:-------------|:-------------
+FreeChaF-lr|✅           |RetroArch Core|.chf, .bin, .zip
+
+<details>
+<summary>CHANNELF BIOS Information</summary>
+<br>
+
+Name        |md5 hash                        |
+:----------|:-------------------------------|
+sl31253.bin|AC9804D4C0E9D07E33472E3726ED15C3
+sl31254.bin|DA98F4BB3242AB80D76629021BB27585
+sl90025.bin|95D339631D867C8F1D15A5F2EC26069D
+
+</details>
+
+## GCE Vectrex
+
+Player     |BIOS Required|Download      |File Extension
+:----------|:------------|:-------------|:-------------
+Vecx-lr    |❌           |RetroArch Core|.bin, .vec, .zip, .7z
+
+## Intellivision
+
+Player     |BIOS Required|Download      |File Extension
+:----------|:------------|:-------------|:-------------
+FreeIntv-lr|✅           |RetroArch Core|.bin, .int, .rom, .zip
+
+<details>
+<summary>INTELLIVISION BIOS Information</summary>
+<br>
+
+Name    |md5 hash                        |
+:-------|:-------------------------------|
+exec.bin|62E761035CB657903761800F4437B8AF
+grom.bin|0CD5946C6473E42E8E4C2137785E427F
+
+</details>
+
+## Java Me
+
+Player        |BIOS Required|Download      |Mirror|File Extension
+:-------------|:------------|:-------------|:-----|:-------------
+J2ME Loader   |❓            |[Google Play](https://play.google.com/store/apps/details?id=ru.playsoftware.j2meloader)|[Github](https://github.com/nikita36078/J2ME-Loader/releases)|.java, .jar
+SquirrelJME-lr|✅           |RetroArch Core||.jad, .jam, .jar, .kjx, .sqc
+
+<details>
+<summary>J2ME BIOS Information</summary>
+<br>
+
+Name           |md5 hash|
+:--------------|:-------|
+squirreljme.sqc|
+
+</details>
+
+## LowRes NX
+
+Player     |BIOS Required|Download      |File Extension
+:----------|:------------|:-------------|:-------------
+Lowresnx-lr|❌           |RetroArch Core|.nx, .zip
+
+## Magnavox Odyssey 2
+
+Player |BIOS Required|Download      |File Extension
+:------|:------------|:-------------|:-------------
+O2EM-lr|✅           |RetroArch Core|.bin, .zip, .7z
+
+<details>
+<summary>G7400 BIOS Information</summary>
+<br>
+
+Name     |md5 hash                        |
+:--------|:-------------------------------|
+c52.bin  |F1071CDB0B6B10DDE94D3BC8A6146387
+g7400.bin|C500FF71236068E0DC0D0603D265AE76
+jopac.bin|279008E4A0DB2DC5F1C048853B033828
+o2rom.bin|562D5EBF9E030A40D6FABFC2F33139FD
+
+</details>
+
+## Mega Duck
+
+Player     |BIOS Required|Download      |File Extension
+:----------|:------------|:-------------|:-------------
+Sameduck-lr|❌           |RetroArch Core|.bin, .zip
+
+## MSX
+
+Player    |BIOS Required|Download      |Mirror|File Extension
+:---------|:------------|:-------------|:-----|:-------------
+MSX.emu   |❓            |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.MsxEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.cas, .col, .dsk, .fdi, .m3u, .mx1, .mx2, .ri, .rom, .sc, .sg
+Fmsx-lr   |✅           |RetroArch Core||.cas, .dsk, .fdi, .m3u, .mx1, .mx2, .rom, .zip, .7z
+Bluemsx-lr|✅           |RetroArch Core||.cas, .col, .dsk, .m3u, .mx1, .mx2, .ri, .rom, .sc, .sg, .zip, .7z
+
+<details>
+<summary>MSX BIOS Information</summary>
+<br>
+
+Name            |md5 hash                        |Notes
+:---------------|:-------------------------------|:----
+MSX.ROM         |364A1A579FE5CB8DBA54519BCFCDAC0D|
+MSX2.ROM        |EC3A01C91F24FBDDCBCAB0AD301BC9EF|
+MSX2EXT.ROM     |2183C2AFF17CF4297BDB496DE78C2E8A|
+MSX2P.ROM       |847CC025FFAE665487940FF2639540E5|
+MSX2PEXT.ROM    |7C8243C71D8F143B2531F01AFA6A05DC|
+DISK.ROM        |80DCD1AD1A4CF65D64B7BA10504E8190|
+FMPAC.ROM       |6F69CC8B5ED761B03AFD78000DFB0E19|
+MSXDOS2.ROM     |6418D091CD6907BBCF940324339E43BB|
+PAINTER.ROM     |403CDEA1CBD2BB24FAE506941F8F655E|
+KANJI.ROM       |FEBE8782B466D7C3B16DE6D104826B34|
+Machines\       |--------------------------------|From [blueMSXv282full.zip](https://docs.libretro.com/library/bluemsx/#bios)
+Databases\      |--------------------------------|From [blueMSXv282full.zip](https://docs.libretro.com/library/bluemsx/#bios)
+
+</details>
+
+## NEC TurboGrafx-16
+
+Player                |BIOS Required|Download      |File Extension
+:---------------------|:------------|:-------------|:-------------
+PCE.Emu               |✅           |[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.pce, .zip, .7z
+Mednafen PCE-lr       |✅           |RetroArch Core|.pce, .zip, .7z
+Mednafen PCE Fast-lr  |✅           |RetroArch Core|.pce, .zip, .7z
+
+<details>
+<summary>TG16 BIOS Information</summary>
+<br>
+
+Name         |md5 hash                        |
+:------------|:-------------------------------|
+gecard.pce   |6D2CB14FC3E1F65CEB135633D1694122
+gexpress.pce |6D2CB14FC3E1F65CEB135633D1694122
+syscard1.pce |2B7CCB3D86BAA18F6402C176F3065082
+syscard2.pce |3CDD6614A918616BFC41C862E889DD79
+syscard2u.pce|94279F315E8B52904F65AB3108542AFE
+syscard3.pce |38179DF8F4AC870017DB21EBCBF53114
+syscard3u.pce|0754F903B52E3B3342202BDAFB13EFA5
+
+</details>
+
+## NEC TurboGrafx CD
+
+Player                |BIOS Required|Download      |File Extension
+:---------------------|:------------|:-------------|:-------------
+PCE.Emu               |✅           |[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.bin/cue, .chd
+Mednafen PCE-lr       |✅           |RetroArch Core|.bin/cue, .chd
+Mednafen PCE Fast-lr  |✅           |RetroArch Core|.bin/cue, .chd
+
+<details>
+<summary>TGCD BIOS Information</summary>
+<br>
+
+Name         |md5 hash                        |
+:------------|:-------------------------------|
+gecard.pce   |6D2CB14FC3E1F65CEB135633D1694122
+gexpress.pce |6D2CB14FC3E1F65CEB135633D1694122
+syscard1.pce |2B7CCB3D86BAA18F6402C176F3065082
+syscard2.pce |3CDD6614A918616BFC41C862E889DD79
+syscard2u.pce|94279F315E8B52904F65AB3108542AFE
+syscard3.pce |38179DF8F4AC870017DB21EBCBF53114
+syscard3u.pce|0754F903B52E3B3342202BDAFB13EFA5
+
+</details>
+
+## NEC SuperGrafx
+
+Player                |BIOS Required|Download      |File Extension
+:---------------------|:------------|:-------------|:-------------
+PCE.Emu               |✅           |[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.sgx, .zip, .7z
+Mednafen PCE-lr       |✅           |RetroArch Core|.sgx, .zip, .7z
+Mednafen SuperGrafx-lr|✅           |RetroArch Core|.sgx, .zip, .7z
+
+
+<details>
+<summary>SUPERGRAFX BIOS Information</summary>
+<br>
+
+Name         |md5 hash                        |
+:------------|:-------------------------------|
+gecard.pce   |6D2CB14FC3E1F65CEB135633D1694122
+gexpress.pce |6D2CB14FC3E1F65CEB135633D1694122
+syscard1.pce |2B7CCB3D86BAA18F6402C176F3065082
+syscard2.pce |3CDD6614A918616BFC41C862E889DD79
+syscard2u.pce|94279F315E8B52904F65AB3108542AFE
+syscard3.pce |38179DF8F4AC870017DB21EBCBF53114
+syscard3u.pce|0754F903B52E3B3342202BDAFB13EFA5
+
+</details>
+
+## NEC PC-FX
+
+Player        |BIOS Required|Download      |File Extension
+:-------------|:------------|:-------------|:-------------
+Beetle PCFX-lr|✅           |RetroArch Core|.cue, .ccd, .toc, .chd
+
+<details>
+<summary>PCFX BIOS Information</summary>
+<br>
+
+Name    |md5 hash                        |
+:-------|:-------------------------------|
+pcfx.rom|08E36EDBEA28A017F79F8D4F7FF9B6D7
+
+</details>
+
+## NEC PC-8800
+
+Player        |BIOS Required|Download      |File Extension
+:-------------|:------------|:-------------|:-------------
+Quasi88-lr    |✅           |RetroArch Core|.d88, .m3u, .u88
+
+<details>
+<summary>PC-88 BIOS Information</summary>
+<br>
+
+Name        |Folder  |
+:-----------|:-------|
+disk.rom    |quasi88\
+n88.rom     |quasi88\
+n88_0.rom   |quasi88\
+n88_1.rom   |quasi88\
+n88_2.rom   |quasi88\
+n88_3.rom   |quasi88\
+n88jisho.rom|quasi88\
+n88knj1.rom |quasi88\
+n88knj2.rom |quasi88\
+n88n.rom    |quasi88\
+
+</details>
+
+## NEC PC-98
+
+Player   |BIOS Required|Download      |File Extension
+:--------|:------------|:-------------|:-------------
+Np2kai-lr|✅           |RetroArch Core|.2hd, .88d, .98d, .cmd, .d88, .d98, .dup, .fdd, .fdi, .hdd, .hdi, .hdm, .nhd, .tfd, .thd, .xdf, .zip
+Nekop2-lr|✅           |RetroArch Core|.2hd, .88d, .98d, .cmd, .d88, .d98, .dup, .fdd, .fdi, .hdd, .hdi, .hdm, .nhd, .tfd, .thd, .xdf, .zip
+
+<details>
+<summary>PC-98 BIOS Information</summary>
+<br>
+
+Name        |Folder  |
+:-----------|:-------|
+2608_BD.WAV |np2kai\
+2608_HH.WAV |np2kai\
+2608_RIM.WAV|np2kai\
+2608_SD.WAV |np2kai\
+2608_TOM.WAV|np2kai\
+2608_TOP.WAV|np2kai\
+FONT.ROM    |np2kai\
+bios.rom    |np2kai\
+bios9821.rom|np2kai\
+d8000.rom   |np2kai\
+font.bmp    |np2kai\
+itf.rom     |np2kai\
+sound.rom   |np2kai\
+
+</details>
+
+## Nintendo Game & Watch
+
+Player             |BIOS Required|Download      |File Extension
+:------------------|:------------|:-------------|:-------------
+GW                 |❌           |RetroArch Core|.mgw, .zip, .7z
+
+## Nintendo Game Boy
+
+Player             |BIOS Required|Download      |Mirror|File Extension
+:------------------|:------------|:-------------|:-----|:-------------
+Pizza Boy GBC Basic|❌           |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboy)||.gb, .gbs, .zip, .7z
+Pizza Boy GBC Pro  |❌           |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboypro)||.gb, .gbs, .zip, .7z
+GBC.emu            |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.GbcEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.bin, .cgb, .dmg, .gb, .gbs, .rom, .sgb
+My OldBoy! Lite    |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.fastemulator.gbcfree)||.bin, .cgb, .dmg, .gb, .gbc, .gbs, .rom, .sgb
+My OldBoy!         |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.fastemulator.gbc)||.bin, .cgb, .dmg, .gb, .gbc, .gbs, .rom, .sgb
+Gambatte-lr        |❌           |RetroArch Core||.dmg, .gb, .zip, .7z
+Gearboy-lr         |❌           |RetroArch Core||.cgb, .dmg, .gb, .sgb, .zip, .7z
+Sameboy-lr         |❌           |RetroArch Core||.gb, .zip, .7z
+TGBdual-lr         |❌           |RetroArch Core||.gb, .sgb, .zip, .7z
+Mesen-s-lr         |❌           |RetroArch Core||.gb, .zip, .7z
+mGBA-lr            |❌           |RetroArch Core||.gb, .zip. .7z
+
+<details>
+<summary>GB BIOS Information</summary>
+<br>
+
+Name           |md5 hash                        |
+:--------------|:-------------------------------|
+gb_bios.bin    |32FBBD84168D3482956EB3C5051637F5|
+sgb_bios.bin   |D574D4F9C12F305074798F54C091A8B4|
+sgb_boot.bin   |D574D4F9C12F305074798F54C091A8B4|
+sgb2_boot.bin  |E0430BCA9925FB9882148FD2DC2418C1|
+SGB1.sfc       |B15DDB15721C657D82C5BAB6DB982EE9|
+SGB2.sfc       |8ECD73EB4EDF7ED7E81AEF1BE80031D5|
+
+</details>
+
+## Nintendo Game Boy Color
+
+Player             |BIOS Required|Download      |Mirror|File Extension
+:------------------|:------------|:-------------|:-----|:-------------
+Pizza Boy GBC Basic|❌           |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboy)||.gbc, .zip, .7z
+Pizza Boy GBC Pro  |❌           |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboypro)||.gbc, .zip, .7z
+GBC.emu            |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.GbcEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.gbc, .zip, .7z
+My OldBoy! Lite    |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.fastemulator.gbcfree)||.gbc, .zip, .7z
+My OldBoy!         |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.fastemulator.gbc)||.gbc, .zip, .7z
+Gambatte-lr        |❌           |RetroArch Core||.gbc, .zip, .7z
+Gearboy-lr         |❌           |RetroArch Core||.gbc, .zip, .7z
+Sameboy-lr         |❌           |RetroArch Core||.gbc, .zip, .7z
+TGBdual-lr         |❌           |RetroArch Core||.gbc, .zip, .7z
+Mesen-s-lr         |❌           |RetroArch Core||.gbc, .zip, .7z
+mGBA-lr            |❌           |RetroArch Core||.gbc, .zip. .7z
+
+<details>
+<summary>GBC BIOS Information</summary>
+<br>
+
+Name           |md5 hash                        |
+:--------------|:-------------------------------|
+gbc_bios.bin   |DBFCE9DB9DEAA2567F6A84FDE55F9680|
+
+</details>
+
+## Nintendo Virtual Boy
+
+Player          |BIOS Required|Download      |File Extension
+:---------------|:------------|:-------------|:-------------
+Mednafen VB-lr  |❌           |RetroArch Core|.bin, .vb, .vboy, .zip, .7z
+
+## Nintendo Game Boy Advance
+
+Player             |BIOS Required|Download      |Mirror|File Extension
+:------------------|:------------|:-------------|:-----|:-------------
+Pizza Boy GBA Basic|❌           |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboygba)||.bin, .gba, .zip. .7z
+Pizza Boy GBA Pro  |❌           |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboygbapro)||.bin, .gba, .zip. .7z
+GBA.emu            |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.GbcEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.bin, .gba, .zip. .7z
+My Boy! Lite       |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.fastemulator.gbafree)||.bin, .gba, .zip. .7z
+My Boy!            |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.fastemulator.gba)||.bin, .gba, .zip. .7z
+VBA-Next-lr        |❌           |RetroArch Core||.gba, .zip. .7z
+VBA-M-lr           |❌           |RetroArch Core||.gba, .zip. .7z
+mGBA-lr            |❌           |RetroArch Core||.bin, .gba, .zip. .7z
+Mednafen GBA-lr    |❌           |RetroArch Core||.agb, .bin, .gba, .zip. .7z
+Metor -lr          |❌           |RetroArch Core||.bin, .gba, .zip. .7z
+gpSP-lr            |✅           |RetroArch Core||.bin, .gba, .zip. .7z
+
+<details>
+<summary>GBA BIOS Information</summary>
+<br>
+
+Name           |md5 hash                        |
+:--------------|:-------------------------------|
+gba_bios.bin   |A860E8C0B6D573D191E4EC7DB1B1E4F6
+
+</details>
+
+## Nintendo DS
+
+Player             |BIOS Required|Download      |Mirror|File Extension
+:------------------|:------------|:-------------|:-----|:-------------
+Drastic DS         |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.dsemu.drastic)||.bin, .nds, .rar, .zip, .7z
+MelonDS            |✅           |[Google Play](https://play.google.com/store/apps/details?id=me.magnum.melonds)|[Dev Build](https://github.com/rafaelvcaetano/melonDS-android/actions)|.nds, .zip, .7z
+MelonDS-lr         |✅           |RetroArch Core||.nds, .zip, .7z
+Desmume-lr         |❌           |RetroArch Core||.bin, .nds, .zip, .7z
+Desmume 2015       |❌           |RetroArch Core||.bin, .nds, .zip, .7z
+
+<details>
+<summary>NDS BIOS Information</summary>
+<br>
+
+Name           |md5 hash                        |
+:--------------|:-------------------------------|
+firmware.bin   |145EAEF5BD3037CBC247C213BB3DA1B3
+bios7.bin      |DF692A80A5B1BC90728BC3DFC76CD948
+bios9.bin      |A392174EB3E572FED6447E956BDE4B25
+
+</details>
+
+## Nintendo 3DS
+
+Player             |BIOS Required|Download      |Mirror|Activity|File Extension
+:------------------|:------------|:-------------|:-----|:-------|:-------------
+Citra Emulator     |❌           |[Google PLay](https://play.google.com/store/apps/details?id=org.citra.citra_emu)|[Nightly](https://github.com/citra-emu/citra-nightly/releases)|org.citra.citra_emu|.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf
+Citra MMJ Antutu   |❌           |[Github](https://github.com/weihuoya/citra/releases)||com.antutu.ABenchMark|.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf
+Citra MMJ          |❌           |[Github](https://github.com/weihuoya/citra/releases)||org.citra.emu|.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf
+
+## Nintendo Entertainment System
+
+Player     |BIOS Required|Download      |Mirror|File Extension
+:----------|:------------|:-------------|:-----|:-------------
+NES.emu    |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.NesEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.bin, .nes, .nsf, .qd, .rom, .unf, .unif, .zip
+Nesoid     |❌           |[Sourceforge](https://sourceforge.net/projects/nesoid/)||.bin, .nes, .nsf, .qd, .rom, .unf, .unif, .zip
+Nestopia-lr|❌           |RetroArch Core||.nes, .unf, .unif, .zip, .7z
+Fceumm-lr  |❌           |RetroArch Core||.nes, .unf, .unif, .zip, .7z
+Mesen-lr   |❌           |RetroArch Core||.nes, .unf, .unif, .zip, .7z
+Quicknes-lr|❌           |RetroArch Core||.nes, .zip, .7z
+Bnes-lr    |❌           |RetroArch Core||.nes, .zip, .7z
+
+## Nintendo Famicom Disk System
+
+Player     |BIOS Required|Download      |Mirror|File Extension
+:----------|:------------|:-------------|:-----|:-------------
+NES.emu    |❓           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.NesEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.fds, .zip
+Nesoid     |❓           |[Sourceforge](https://sourceforge.net/projects/nesoid/)||.fds, .zip
+Nestopia-lr|✅           |RetroArch Core||.fds, .zip, .7z
+Fceumm-lr  |✅           |RetroArch Core||.fds, .zip, .7z
+Mesen-lr   |✅           |RetroArch Core||.fds, .zip, .7z
+
+<details>
+<summary>FDS BIOS Information</summary>
+<br>
+
+Name          |md5 hash                        |
+:-------------|:-------------------------------|
+disksys.rom   |CA30B50F880EB660A320674ED365EF7A
+
+</details>
+
+## Super Nintendo Entertainment System
+
+Player                      |BIOS Required|Download      |Mirror|File Extension
+:---------------------------|:------------|:-------------|:-----|:-------------
+Snes9x EX+                  |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.Snes9xPlus)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.bml, .bs, .bsx, .dx2, .fig, .gb, .gbc, .gd3, .gd7, .rom, .sfc, .smc, .st, .swc, .zip
+Snes9x-lr                   |❌           |RetroArch Core||.bs, .fig, .sfc, .smc, .st, .swc, .zip, .7z
+Snes9x2002-lr               |❌           |RetroArch Core||.bsx, .dx2, .fig, .gd3, .gd7, .sfc, .smc, .swc, .zip, .7z
+Snes9x2005-lr               |❌           |RetroArch Core||.bsx, .dx2, .fig, .gd3, .gd7, .sfc, .smc, .swc, .zip, .7z
+Snes9x2010-lr               |❌           |RetroArch Core||.bsx, .dx2, .fig, .gd3, .gd7, .sfc, .smc, .swc, .zip, .7z
+Higan SFC-lr                |❌           |RetroArch Core||.bml, .gb, .gbc, .rom, .sfc, .smc, .zip, .7z
+Higan SFC Balanced-lr       |❌           |RetroArch Core||.bml, .gb, .gbc, .rom, .sfc, .smc, .zip, .7z
+Mednafen Supafaust-lr       |❌           |RetroArch Core||.bsx, .dx2, .fig, .gd3, .gd7, .sfc, .smc, .swc, .zip, .7z
+Mednafen SNES-lr            |❌           |RetroArch Core||.bs, .fig, .sfc, .smc, .st, .zip, .7z
+Bsnes-lr                    |❌           |RetroArch Core||.gb, .gbc, .sfc, .smc, .zip, .7z
+Bsnes HD Beta-lr            |❌           |RetroArch Core||.gb, .gbc, .sfc, .smc, .zip, .7z
+Bsnes Mercury Accuracy-lr   |❌           |RetroArch Core||.bml, .sfc, .smc, .zip, .7z
+Bsnes Mercury Balanced-lr   |❌           |RetroArch Core||.bml, .sfc, .smc, .zip, .7z
+Bsnes Mercury Performance-lr|❌           |RetroArch Core||.bml, .sfc, .smc, .zip, .7z
+Bsnes2014 Accuracy-lr       |❌           |RetroArch Core||.bml, .sfc, .smc, .zip, .7z
+Bsnes2014 Balanced-lr       |❌           |RetroArch Core||.bml, .sfc, .smc, .zip, .7z
+Bsnes2014 Performance-lr    |❌           |RetroArch Core||.bml, .sfc, .smc, .zip, .7z
+Bsnes Cplusplus98-lr        |❌           |RetroArch Core||.sfc, .smc, .zip, .7z
+Mesen-S-lr                  |❌           |RetroArch Core||.sfc, .smc, .fig, .swc, .zip, .7z
+
+<details>
+<summary>SNES BIOS Information</summary>
+<br>
+
+Name             |md5 hash                        |
+:----------------|:-------------------------------|
+cx4.data.rom     |037AC4296B6B6A5C47C440188D3C72E3
+dsp1.data.rom    |3D81B45FA0C2AA8B852DFB1ECE7C0971
+dsp1.program.rom |AE209FBE789FBF11A48AEA5AB1197321
+dsp1b.data.rom   |1E3F568634A7D8284020DDDC0AE905BC
+dsp1b.program.rom|D10F446888E097CBF500F3F663CF4F6D
+dsp2.data.rom    |E9417E29223B139C3C4B635A2A3B8744
+dsp2.program.rom |AA6E5922A3ED5DED54F24247C11143C5
+dsp3.data.rom    |0A81210C0A940B997DD9843281008EE6
+dsp3.program.rom |D99CA4562818D49CEE1F242705BBA6F8
+dsp4.data.rom    |EE4990879EB68E3CBCA239C5BC20303D
+dsp4.program.rom |A151023B948B90FFC23A5B594BB6FEF2
+st010.data.rom   |254D70762B6F59F99C27C395ABA7D07D
+st010.program.rom|1D70019179A59A566A0BB5D3F2845544
+st011.data.rom   |10BD3F4AA949737AB9836512C35BCC29
+st011.program.rom|95222EBF1C0C2990BCF25DB43743F032
+st018.data.rom   |49C898B60D0F15E90D0BA780DD12F366
+st018.program.rom|DDA40CCD57390C96E49D30A041F9A9E7
+BS-X.bin         |4ED9648505AB33A4DAEC93707B16CABA
+
+</details>
+
+## Nintendo 64
+
+Player                 |BIOS Required|Download      |Mirror|File Extension
+:----------------------|:------------|:-------------|:-----|:-------------
+M64Plus FZ Emulator    |❌           |[Google Play](https://play.google.com/store/apps/details?id=org.mupen64plusae.v3.fzurita)||.n64, .z64, .zip, .7z
+M64Plus FZ Pro Emulator|❌           |[Google Play](https://play.google.com/store/apps/details?id=org.mupen64plusae.v3.fzurita.pro)||.n64, .z64, .zip, .7z
+M64Plus AE Alpha       |❌           |[Github](https://github.com/mupen64plus-ae/mupen64plus-ae/releases/tag/Pre-release)||.n64, .z64, .zip, .7z
+M64Plus AE             |❌           |N/A||.n64, .z64, .zip, .7z
+Mupen64 Plus Next GLES2|❌           |RetroArch Core||.n64, .z64, .zip, .7z
+Mupen64 Plus Next GLES3|❌           |RetroArch Core||.n64, .z64, .zip, .7z
+Parallel N64           |❌           |RetroArch Core||.n64, .z64, .zip, .7z
+
+## Nintendo Gamecube
+
+Player                           |BIOS Required|Download      |Mirror|File Extension
+:--------------------------------|:------------|:-------------|:-----|:-------------
+Dolphin (Official)               |❌           |[Google Play](https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu)|[Official](https://dolphin-emu.org/download/)|.iso, .gcm, .rvz, .wbfs
+Dolphin for Handheld (Retroid)   |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin_for_Handheld.apk)|.iso, .gcm, .rvz, .wbfs
+Dolphin org.mm.jr (MMJR)         |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin.MMJR.v11505.apk)|.iso, .gcm, .rvz, .wbfs
+Dolphin org.mm.j (MMJ - weihuoya)|❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin_5.0-9494_MMJ.apk)|.iso, .gcm, .rvz, .wbfs
+Dolphin MMJR (MMJR2)             |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MMJR.v2.0-15993.apk)|.iso, .gcm, .rvz, .wbfs
+Dolphin MMJR3                    |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MMJR.v3.0-19074.apk)|.iso, .gcm, .rvz, .wbfs
+
+## Nintendo Wii
+
+Player                           |BIOS Required|Download      |Mirror|File Extension
+:--------------------------------|:------------|:-------------|:-----|:-------------
+Dolphin (Official)               |❌           |[Google Play](https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu)|[Official](https://dolphin-emu.org/download/)|.iso, .gcm, .rvz, .wbfs
+Dolphin for Handheld (Retroid)   |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin_for_Handheld.apk)|.iso, .gcm, .rvz, .wbfs
+Dolphin org.mm.jr (MMJR)         |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin.MMJR.v11505.apk)|.iso, .gcm, .rvz, .wbfs
+Dolphin org.mm.j (MMJ - weihuoya)|❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin_5.0-9494_MMJ.apk)|.iso, .gcm, .rvz, .wbfs
+Dolphin MMJR (MMJR2)             |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MMJR.v2.0-15993.apk)|.iso, .gcm, .rvz, .wbfs
+Dolphin MMJR3                    |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MMJR.v3.0-19074.apk)|.iso, .gcm, .rvz, .wbfs
+
+## Philips Videopac G7400
+
+Player |BIOS Required|Download      |File Extension
+:------|:------------|:-------------|:-------------
+O2EM-lr|✅           |RetroArch Core|.bin, .zip, .7z
+
+<details>
+<summary>G7400 BIOS Information</summary>
+<br>
+
+Name     |md5 hash                        |
+:--------|:-------------------------------|
+c52.bin  |F1071CDB0B6B10DDE94D3BC8A6146387
+g7400.bin|C500FF71236068E0DC0D0603D265AE76
+jopac.bin|279008E4A0DB2DC5F1C048853B033828
+o2rom.bin|562D5EBF9E030A40D6FABFC2F33139FD
+
+</details>
+
+## Philips CD-i
+
+Player     |BIOS Required|Download      |File Extension
+:----------|:------------|:-------------|:-------------
+Same CDi-lr|✅           |RetroArch Core|.cue, .chd, .iso
+
+<details>
+<summary>CDI BIOS Information</summary>
+<br>
+
+Name         |Folder       |
+:------------|:------------|
+cdimono1.zip|same_cdi\bios\
+cdimono2.zip|same_cdi\bios\
+cdibios.zip |same_cdi\bios\
+
+</details>
+
+## Pico-8
+
+Player   |BIOS Required|Download      |File Extension
+:--------|:------------|:-------------|:-------------
+Fake08-lr|❌           |[RetroArch Core](https://github.com/jtothebell/fake-08/releases)|.p8, .png
+Retro8-lr|❌           |RetroArch Core|.p8, .png
+
+## Pokemon Mini
+
+Player     |BIOS Required|Download      |File Extension
+:----------|:------------|:-------------|:-------------
+Pokemini-lr|❌           |RetroArch Core|.min, .zip, .7z
+
+<details>
+<summary>POKEMINI BIOS Information</summary>
+<br>
+
+Name    |md5 hash                        |
+:-------|:-------------------------------|
+bios.min|1E4FB124A3A886865ACB574F388C803D|
+
+</details>
+
+## Quake Game Engine
+
+Player     |BIOS Required|Download      |File Extension
+:----------|:------------|:-------------|:-------------
+TyrQuake-lr|✅           |RetroArch Core|.pak
+
+<details>
+<summary>Quake Required Files Information</summary>
+<br>
+
+* [Libretro Doc](https://docs.libretro.com/library/tyrquake/)
+
+</details>
+
+## Quake II Game Engine
+
+Player           |BIOS Required|Download      |File Extension
+:----------------|:------------|:-------------|:-------------
+Vitaquake2-lr    |✅           |RetroArch Core|.pak
+Vitaquake2 Rogue |✅           |RetroArch Core|.pak
+Vitaquake2 Xatrix|✅           |RetroArch Core|.pak
+Vitaquake2 Zaero |✅           |RetroArch Core|.pak
+
+## RPG Maker
+
+Player    |BIOS Required|Download      |File Extension
+:---------|:------------|:-------------|:-------------
+EasyRPG-lr|❌           |RetroArch Core|.ldp, .zip
+
+## Sammy Atomiswave
+
+Player                  |BIOS Required|Download      |Mirror|File Extension
+:-----------------------|:------------|:-------------|:-----|:-------------
+Redream   |❌           |[Google Play](https://play.google.com/store/apps/details?id=io.recompiled.redream)||.chd
+Reicast   |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.reicast.emulator)|[Github](https://github.com/skmp/reicast-emulator/releases)|.chd, .zip, .7z
+Flycast   |✅           |[Github](https://github.com/flyinghead/flycast/releases)||.chd, .zip, .7z
+Flycast-lr|✅           |RetroArch Core||.chd, .zip, .7z
+
+<details>
+<summary>ATOMISWAVE BIOS Information</summary>
+<br>
+
+Name           |md5 hash                        |BIOS Folder
+:--------------|:-------------------------------|:----------
+dc_boot.bin    |E10C53C2F8B90BAB96EAD2D368858623|dc\
+dc_flash.bin   |0A93F7940C455905BEA6E392DFDE92A4|dc\
+awbios.zip     |--------------------------------|dc\
+
+</details>
+
+## ScummVM
+
+Player    |BIOS Required|Download      |File Extension
+:---------|:------------|:-------------|:-------------
+ScummVM-lr|❌           |RetroArch Core|.scummvm
+
+## Sega Naomi
+
+Player    |BIOS Required|Download      |Mirror|File Extension
+:---------|:------------|:-------------|:-----|:-------------
+Reicast   |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.reicast.emulator)|[Github](https://github.com/skmp/reicast-emulator/releases)|.zip, .7z
+Flycast   |✅           |[Github](https://github.com/flyinghead/flycast/releases)||.zip, .7z
+Flycast-lr|✅           |RetroArch Core||.zip, .7z
+
+<details>
+<summary>NAOMI BIOS Information</summary>
+<br>
+
+Name           |md5 hash                        |BIOS Folder
+:--------------|:-------------------------------|:----------
+naomi.zip      |--------------------------------|dc\
+naomi2.zip     |--------------------------------|dc\
+hod2bios.zip   |--------------------------------|dc\
+f355dlx.zip    |--------------------------------|dc\
+f355bios.zip   |--------------------------------|dc\
+airlbios.zip   |--------------------------------|dc\
+
+</details>
+
+## Sega Game Gear
+
+Player                  |BIOS Required|Download      |Mirror|File Extension
+:-----------------------|:------------|:-------------|:-----|:-------------
+Gearoid                 |❓           |N/A           |      |.bin, .gg
+Genesis Plus GX-lr      |❌          |RetroArch Core||.gg, .bin, .zip, .7z
+Genesis Plus GX Wide-lr |❌          |RetroArch Core||.gg, .bin, .zip, .7z
+SMSPlus-lr              |❌          |RetroArch Core||.gg, .bin, .zip, .7z
+Picodrive-lr            |❌          |RetroArch Core||.gg, .bin, .zip, .7z
+Gearsystem=lr           |❌          |RetroArch Core||.gg, .bin, .zip, .7z
+
+<details>
+<summary>GG BIOS Information</summary>
+<br>
+
+Name           |md5 hash                        |
+:--------------|:-------------------------------|
+bios.gg        |672E104C3BE3A238301ACEFFC3B23FD6
+
+</details>
+
+## Sega SG-1000
+
+Player       |BIOS Required|Download      |File Extension
+:------------|:------------|:-------------|:-------------
+Gearsystem=lr|❌           |RetroArch Core|.sg, .zip, .7z
+Bluemsx-lr   |✅           |RetroArch Core|.sg, .zip, .7z
+
+<details>
+<summary>SG1000 BIOS Information</summary>
+<br>
+
+Name            |Notes
+:---------------|:----
+Machines\       |From [blueMSXv282full.zip](https://docs.libretro.com/library/bluemsx/#bios)
+Databases\      |From [blueMSXv282full.zip](https://docs.libretro.com/library/bluemsx/#bios)
+
+</details>
+
+## Sega Master System
+
+Player                  |BIOS Required|Download      |Mirror|File Extension
+:-----------------------|:------------|:-------------|:-----|:-------------
+MD.Emu                  |❌          |[Google Play](com.explusalpha.MdEmu)[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.bin, .sms
+Genesis Plus GX-lr      |❌          |RetroArch Core||.sms, .bin, .zip, .7z
+Genesis Plus GX Wide-lr |❌          |RetroArch Core||.sms, .bin, .zip, .7z
+SMSPlus-lr              |❌          |RetroArch Core||.sms, .bin, .zip, .7z
+Picodrive-lr            |❌          |RetroArch Core||.sms, .bin, .zip, .7z
+Gearsystem=lr           |❌          |RetroArch Core||.sms, .bin, .zip, .7z
+
+<details>
+<summary>MASTER BIOS Information</summary>
+<br>
+
+Name           |md5 hash                        |
+:--------------|:-------------------------------|
+bios_E.sms     |840481177270D5642A14CA71EE72844C
+bios_J.sms     |24A519C53F67B00640D0048EF7089105
+bios_U.sms     |840481177270D5642A14CA71EE72844C
+bios.sms       |840481177270D5642A14CA71EE72844C
+
+</details>
+
+## Sega Pico
+
+Player      |BIOS Required|Download      |File Extension
+:-----------|:------------|:-------------|:-------------
+Picodrive-lr|❌          |RetroArch Core|.md .zip, .7z
+
+## Sega Genesis
+
+Player                  |BIOS Required|Download      |Mirror|File Extension
+:-----------------------|:------------|:-------------|:-----|:-------------
+MD.Emu                  |❌          |[Google Play](com.explusalpha.MdEmu)[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.bin, .md
+Gensoid                 |❌          |N/A||.md
+Genesis Plus GX-lr      |❌          |RetroArch Core||.md, .bin, .zip, .7z
+Genesis Plus GX Wide-lr |❌          |RetroArch Core||.md, .bin, .zip, .7z
+Picodrive-lr            |❌          |RetroArch Core||.md, .bin, .zip, .7z
+Gearsystem=lr           |❌          |RetroArch Core||.md, .bin, .zip, .7z
+
+<details>
+<summary>GENESIS BIOS Information</summary>
+<br>
+
+Name       |md5 hash                        |
+:----------|:-------------------------------|
+areplay.bin|A0028B3043F9D59CEEB03DA5B073B30D
+bios_MD.bin|D3293EBAAA7F4EB2A6766B68A0FB4609
+ggenie.bin |E8AF7FE115A75C849F6AAB3701E7799B
+sk.bin     |4EA493EA4E9F6C9EBFCCBDB15110367E
+sk2chip.bin|B4E76E416B887F4E7413BA76FA735F16
+
+</details>
+
+## Sega 32X
+
+Player      |BIOS Required|Download      |File Extension
+:-----------|:------------|:-------------|:-------------
+Picodrive-lr|❌          |RetroArch Core|.32x .zip, .7z
+
+## Sega CD
+
+Player                  |BIOS Required|Download      |Mirror|File Extension
+:-----------------------|:------------|:-------------|:-----|:-------------
+MD.Emu                  |✅          |[Google Play](com.explusalpha.MdEmu)[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.cue
+Genesis Plus GX-lr      |✅          |RetroArch Core||.bin/cue, .chd
+Genesis Plus GX Wide-lr |✅          |RetroArch Core||.bin/cue, .chd
+Picodrive-lr            |✅          |RetroArch Core||.bin/cue, .chd
+
+<details>
+<summary>SEGACD BIOS Information</summary>
+<br>
+
+Name         |md5 hash                        |
+:------------|:-------------------------------|
+bios_CD_E.bin|E66FA1DC5820D254611FDCDBA0662372
+bios_CD_J.bin|278A9397D192149E84E820AC621A8EDD
+bios_CD_U.bin|2EFD74E3232FF260E371B99F84024F7F
+
+</details>
+
+## Sega Saturn
+
+Player            |BIOS Required|Download      |Mirror|File Extension
+:-----------------|:------------|:-------------|:-----|:-------------
+YabaSanshiro      |❌           |N/A||.bin/cue, .chd
+YabaSanshiro Pro  |❌           |N/A||.bin/cue, .chd
+YabaSanshiro 2    |❌           |[Google Play](https://play.google.com/store/apps/details?id=org.devmiyax.yabasanshioro2)|.bin/cue, .chd
+YabaSanshiro 2 Pro|❌           |[Google Play](https://play.google.com/store/apps/details?id=org.devmiyax.yabasanshioro2.pro)|.bin/cue, .chd
+Beetle Saturn-lr  |✅           |RetroArch Core||.bin/cue, .chd
+Yabsanshiro-lr    |✅           |RetroArch Core||.bin/cue, .chd
+Yabause-lr        |✅           |RetroArch Core||.bin/cue, .chd
+
+<details>
+<summary>SATURN BIOS Information</summary>
+<br>
+
+Name            |md5 hash                        |
+:---------------|:-------------------------------|
+hisaturn.bin    |3EA3202E2634CB47CB90F3A05C015010
+mpr-17933.bin   |3240872C70984B6CBFDA1586CAB68DBE
+mpr-18100.bin   |CB2CEBC1B6E573B7C44523D037EDCD45
+mpr-18811-mx.ic1|255113BA943C92A54FACD25A10FD780C
+mpr-19367-mx.ic1|1CD19988D1D72A3E7CAA0B73234C96B4
+saturn_bios.bin |AF5828FDFF51384F99B3C4926BE27762
+sega_100.bin    |AF5828FDFF51384F99B3C4926BE27762
+sega_100a.bin   |F273555D7D91E8A5A6BFD9BCF066331C
+sega_101.bin    |85EC9CA47D8F6807718151CBCCA8B964
+sega1003.bin    |74570FED4D44B2682B560C8CD44B8B6A
+vsaturn.bin     |AC4E4B6522E200C0D23D371A8CECBFD3
+
+</details>
+
+## Sega Dreamcast
+
+Player    |BIOS Required|Download      |Mirror|File Extension
+:---------|:------------|:-------------|:-----|:-------------
+Redream   |❌           |[Google Play](https://play.google.com/store/apps/details?id=io.recompiled.redream)||.cdi, .chd, .gdi
+Reicast   |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.reicast.emulator)|[Github](https://github.com/skmp/reicast-emulator/releases)|.cdi, .chd, .gdi
+Flycast   |✅           |[Github](https://github.com/flyinghead/flycast/releases)||.cdi, .chd, .gdi
+Flycast-lr|✅           |RetroArch Core||.cdi, .chd, .gdi
+
+<details>
+<summary>DREAMCAST BIOS Information</summary>
+<br>
+
+Name           |md5 hash                        |BIOS Folder
+:--------------|:-------------------------------|:----------
+dc_boot.bin    |E10C53C2F8B90BAB96EAD2D368858623|dc\
+dc_flash.bin   |0A93F7940C455905BEA6E392DFDE92A4|dc\
+
+</details>
+
+## Sharp x68000
+
+Player    |BIOS Required|Download      |File Extension
+:---------|:------------|:-------------|:-------------
+PX68k-lr  |✅           |RetroArch Core|.dim, .zip, .img, .d88, .88d, .hdm, .dup, .2hd, .xdf, .hdf, .cmd, .m3u
+
+<details>
+<summary>X68000 BIOS Information</summary>
+<br>
+
+Name        |md5 hash                     |BIOS Folder
+:-----------|:-------------------------------|:----------
+cgrom.dat   |CB0A5CFCF7247A7EAB74BB2716260269|keropi\
+iplrom.dat  |7FD4CAABAC1D9169E289F0F7BBF71D8E|keropi\
+iplrom30.dat|F373003710AB4322642F527F567E020A|keropi\
+iplromco.dat|CC78D4F4900F622BD6DE1AED7F52592F|keropi\
+iplromxv.dat|0617321DAA182C3F3D6F41FD02FB3275|keropi\
+
+</details>
+
+## Sinclair ZX81
+
+Player    |BIOS Required|Download      |File Extension
+:---------|:------------|:-------------|:-------------
+81-lr     |❌           |RetroArch Core|.p,. t81, .tzx, .zip, .7z
+
+## Sinclair ZX Spectrum
+
+Player    |BIOS Required|Download      |File Extension
+:---------|:------------|:-------------|:-------------
+Fuse-lr   |❌           |RetroArch Core|
+
+<details>
+<summary>ZXSPECTRUM BIOS Information</summary>
+<br>
+
+Name      |md5 hash                     |BIOS Folder
+:---------|:-------------------------------|:----------
+128p-0.rom|A249565F03B98D004EE7F019570069CD|fuse\
+128p-1.rom|6E09E5D3C4AEF166601669FEAAADC01C|fuse\
+trdos.rom |0DA70A5D2A0E733398E005B96B7E4BA6|fuse\
+gluck.rom |D5869034604DBFD2C1D54170E874FD0A|fuse\
+256s-0.rom|B9FDA5B6A747FF037365B0E2D8C4379A|fuse\
+256s-1.rom|643861AD34831B255BF2EB64E8B6ECB8|fuse\
+256s-2.rom|D8AD507B1C915A9ACFE0D73957082926|fuse\
+256s-3.rom|CE0723F9BC02F4948C15D3B3230AE831|fuse\
+
+</details>
+
+## SNK NeoGeo Pocket
+
+Player          |BIOS Required|Download      |Mirror|File Extension
+:---------------|:------------|:-------------|:-----|:-------------
+NGP.Emu         |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.NgpEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.ngp, .zip, .7z
+Beetle NeoPop-lr|❌           |RetroArch Core||.ngp, .zip, .7z
+RACE-lr         |❌           |RetroArch Core||.ngp, .zip, .7z
+
+## SNK NeoGeo Pocket Color
+
+Player          |BIOS Required|Download      |Mirror|File Extension
+:---------------|:------------|:-------------|:-----|:-------------
+NGP.Emu         |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.NgpEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.ngc, .zip, .7z
+Beetle NeoPop-lr|❌           |RetroArch Core||.ngc, .zip, .7z
+RACE-lr         |❌           |RetroArch Core||.ngc, .zip, .7z
+
+## SNK NeoGeo
+
+Player   |BIOS Required|Download      |Mirror|File Extension
+:--------|:------------|:-------------|:-----|:-------------
+Neo.Emu  |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.NeoEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.zip, .7z
+FBNeo-lr |✅           |RetroArch Core||.zip, .7z
+
+<details>
+<summary>NEOGEO BIOS Information</summary>
+<br>
+
+Name           |md5 hash                        |BIOS Folder
+:--------------|:-------------------------------|:----------
+neogeo.zip     |--------------------------------|fbneo\ or rom directory
+
+</details>
+
+## SNK NeoGeo CD
+
+Player     |BIOS Required|Download      |File Extension
+:----------|:------------|:-------------|:-------------
+NeoCD-lr   |✅           |RetroArch Core|.bin/cue, .chd
+FBNeo-lr   |✅           |RetroArch Core|.bin/cue
+
+<details>
+<summary>NEOCD BIOS Information</summary>
+<br>
+
+Name           |md5 hash                        |BIOS Folder
+:--------------|:-------------------------------|:----------
+neocdz.zip     |--------------------------------|fbneo\
+000-lo.lo      |FC7599F3F871578FE9A0453662D1C966|neocd\
+front-sp1.bin  |5C2366F25FF92D71788468CA492EBECA|neocd\
+neocd.bin      |F39572AF7584CB5B3F70AE8CC848ABA2|neocd\
+neocd_f.rom    |8834880C33164CCBE6476B559F3E37DE|neocd\
+neocd_sf.rom   |043D76D5F0EF836500700C34FAEF774D|neocd\
+neocd_st.rom   |F6325A33C6D63EA4B9162A3FA8C32727|neocd\
+neocd_sz.rom   |971EE8A36FB72DA57AED01758F0A37F5|neocd\
+neocd_t.rom    |DE3CF45D227AD44645B22AA83B49F450|neocd\
+neocd_z.rom    |F39572AF7584CB5B3F70AE8CC848ABA2|neocd\
+ng-lo.rom      |E255264D85D5765013B1B2FA8109DD53|neocd\
+top-sp1.bin    |122AEE210324C72E8A11116E6EF9C0D0|neocd\
+uni-bioscd.rom |A147AEAB5EDEB1A9B652E7FB640F5BB3|neocd\
+
+</details>
+
+## Sony PlayStation
+
+Player            |BIOS Required|Download      |Mirror|File Extension
+:-----------------|:------------|:-------------|:-----|:-------------
+Duckstation       |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.github.stenzek.duckstation)|[Official](https://www.duckstation.org/android/)|.bin/cue, .chd, .pbp, .m3u
+Duckstation Legacy|✅           |[Official](https://www.duckstation.org/android/)||.bin/cue, .chd, .pbp, .m3u
+ePSXe             |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.epsxe.ePSXe)||.bin/cue, .ecm, .iso, .pbp
+FPSe              |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.emulator.fpse)||.bin/cue, .ecm, .iso, .pbp
+FPSe64            |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.emulator.fpse64)||.bin/cue, .ecm, .iso, .pbp
+SwanStation-lr    |✅           |RetroArch Core||.bin/cue, .chd, .pbp, .m3u
+PCSX-Rearmed-lr   |❌           |RetroArch Core||.bin/cue, .chd, .pbp, .m3u
+Beetle PSX HW-lr  |✅           |RetroArch Core||.bin/cue, .chd, .pbp, .m3u
+Beetle PSX-lr     |✅           |RetroArch Core||.bin/cue, .chd, .pbp, .m3u
+
+<details>
+<summary>PSX BIOS Information</summary>
+<br>
+
+Name           |Region     |md5 hash
+:--------------|:----------|:-------
+scph5500.bin   |Japan      |8DD7D5296A650FAC7319BCE665A6A53C
+scph5501.bin   |USA        |490F666E1AFB15B7362B406ED1CEA246
+scph5502.bin   |Europe     |32736F17079D0B2B7024407C39BD3050
+psxonpsp660.bin|Region Free|C53CA5908936D412331790F4426C6C33
+
+</details>
+
+## Sony PlayStation 2
+
+Player          |BIOS Required  |Download      |Mirror|File Extension
+:---------------|:--------------|:-------------|:-----|:-------------
+AetherSX2       |✅             ||[Backups](https://github.com/AetherSX2-backup/AetherSX2-builds)|.iso, .chd, .gz
+Play!-lr        |❌             |RetroArch Core||.chd, .cso, .cue, .elf, .iso, .isz
+
+<details>
+<summary>PS2 BIOS Information</summary>
+<br>
+
+* Any 4MB bios is required
+
+Name                  |Region|md5 hash
+:---------------------|:-----|:-------
+ps2-0200a-20040614.bin|USA   |D333558CC14561C1FDC334C75D5F37B7
+ps2-0200e-20040614.bin|Europe|DC752F160044F2ED5FC1F4964DB2A095
+ps2-0200j-20040614.bin|Japan |0EEE5D1C779AA50E94EDD168B4EBF42E
+
+</details>
+
+## Sony PlayStation Portable
+
+Player          |BIOS Required  |Download      |Mirror|File Extension
+:---------------|:--------------|:-------------|:-----|:-------------
+PPSSPP          |❌             |[Google Play](https://play.google.com/store/apps/details?id=org.ppsspp.ppsspp)|[Dev Build](https://buildbot.orphis.net/ppsspp/index.php)|.iso, .cso, .pbp
+PPSSPP Gold     |❌             |[Google Play](https://play.google.com/store/apps/details?id=org.ppsspp.ppssppgold)||.iso, .cso, .pbp
+PPSSPP-lr       |❌             |RetroArch Core||.iso, .cso, .pbp
+
+## TIC-80
+
+Player   |BIOS Required|Download      |File Extension
+:--------|:------------|:-------------|:-------------
+Tic80-lr |❌           |RetroArch Core|.tic
+
+## WASM-4
+
+Player   |BIOS Required|Download      |File Extension
+:--------|:------------|:-------------|:-------------
+WASM4-lr |❌           |RetroArch Core|.wasm
+
+## Watara Supervision
+
+Player    |BIOS Required|Download      |File Extension
+:---------|:------------|:-------------|:-------------
+Potator-lr|❌           |RetroArch Core|.bin, .sv, .zip, .7z
