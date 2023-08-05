@@ -19,6 +19,7 @@ RetroArch BIOS Folder|
 :--------------------|
 RetroArch\system\
 
+* Various RetroArch cores require extra folders. Any folder mentioned below in this wiki would need to be created inside the RetroArch BIOS folder.
 
 ## 3DO Interactive Multiplayer
 
