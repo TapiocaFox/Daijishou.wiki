@@ -1296,6 +1296,7 @@ psxonpsp660.bin|Region Free|C53CA5908936D412331790F4426C6C33
 Player          |BIOS Required  |Download      |Mirror|File Extension
 :---------------|:--------------|:-------------|:-----|:-------------
 AetherSX2       |✅             ||[Backups](https://github.com/AetherSX2-backup/AetherSX2-builds)|.iso, .chd, .gz
+NetherSX2       |✅             |[How-To Build](https://www.youtube.com/watch?v=2y3uRlYq4SY)||.iso, .chd, .gz
 Play!-lr        |❌             |RetroArch Core||.chd, .cso, .cue, .elf, .iso, .isz
 
 <details>
