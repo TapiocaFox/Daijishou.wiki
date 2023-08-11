@@ -8,9 +8,17 @@ or
 
 > Settings > Library Platforms
 
+Step 1|Step 2
+:-----:|:-----:
+<img src="https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/wiki/addingplatform1.png" width=75% height=75%>|<img src="https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/wiki/addingplatform2.png" width=75% height=75%>
+
 ### Adding Platforms (Manually)
 
 > Download json file > Settings > Library > Import platform
+
+Step 1|Step 2
+:-----:|:-----:
+<img src="https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/wiki/importplatform1.png" width=75% height=75%>|<img src="https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/wiki/importplatform2.png" width=75% height=75%>
 
 ### Creating Platforms
 
@@ -50,13 +58,25 @@ or
 
 > Highlight Platform > Add more > Select folder > Sync
 
+Step 1|Step 2
+:-----:|:-----:
+<img src="https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/wiki/addinggames1.png" width=75% height=75%>|<img src="https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/wiki/addinggames2.png" width=75% height=75%>
+
 ### Hiding Games
 
 > Highlight Platform > Library > Highlight Game > Edit item > uncheck visible > Save
 
+Step|
+:-----:|
+<img src="https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/wiki/hide.png" width=50% height=50%>|
+
 ### Unhide Games
 
 > Settings > Library > Inspect invisible playable items
+
+Step|
+:-----:|
+<img src="https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/wiki/unhide.png" width=50% height=50%>|
 
 ### Add file extension
 
