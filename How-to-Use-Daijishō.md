@@ -26,7 +26,7 @@ or
 
 ### Updating Platforms
 
-> Settings > Library > enable Update players automatcally
+> Settings > Library > enable Update players automatically
 
 or redownload platform.
 
@@ -52,7 +52,7 @@ or
 
 ### Hiding Games
 
-> Highlight Platform > Library > Highlight Game > Edit item > uncheck visable > Save
+> Highlight Platform > Library > Highlight Game > Edit item > uncheck visible > Save
 
 ### Unhide Games
 
@@ -125,3 +125,11 @@ Command                                           |Action/Example   |Data Type|D
 `\prefs set string genres_widget_nav_aspect_ratio`|Example 2:3      |String   |Aspect ratio for genres widget page box arts.
 
 </details>
+
+### Adding Android Platform
+
+* Download [Android.json.deprecated](https://raw.githubusercontent.com/TapiocaFox/Daijishou/main/platforms/Android.json.deprecated)
+* Rename file to `Android.json`
+* Import [Android.json to Daijishou](#adding-platforms-manually)
+* Sync Android platform
+* Apps marked as game in the Apps tab will appear in the Android Platform
