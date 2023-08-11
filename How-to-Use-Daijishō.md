@@ -148,7 +148,7 @@ Command                                           |Action/Example   |Data Type|D
 
 ### Adding Android Platform
 
-* Download [Android.json.deprecated](https://raw.githubusercontent.com/TapiocaFox/Daijishou/main/platforms/Android.json.deprecated)(Right-Click > Download Link)
+* Download [Android.json.deprecated](https://raw.githubusercontent.com/TapiocaFox/Daijishou/main/platforms/Android.json.deprecated) (Right-Click > Download Link)
 * Rename file to `Android.json`
 * Import [Android.json to Daijishou](#adding-platforms-manually)
 * Sync Android platform
