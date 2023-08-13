@@ -52,6 +52,10 @@ or
 
 > Settings > Library > Inspect players
 
+Step|
+:-----:|
+<img src="https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/wiki/playerstartarugment2.png" width=50% height=50%>|
+
 # Games
 
 ### Adding Games
@@ -82,6 +86,10 @@ Step|
 
 > Edit Player > Add file extension to Player accepted filename regex > Save
 
+Step|
+:-----:|
+<img src="https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/wiki/playeracceptedregex2.png" width=50% height=50%>|
+
 ### Customize Cover Art
 
 > Highlight Platform > Library > Highlight Game > Edit item > Edit Preview Media
@@ -94,9 +102,17 @@ or import images folder
 
 > Highlight Platform > 🖊 > Import Preview Media > Select folder with images
 
+Step 1|Step 2
+:-----:|:-----:
+<img src="https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/wiki/importmassmedia1.png" width=75% height=75%>|<img src="https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/wiki/importmassmedia2.png" width=75% height=75%>
+
 ### Import Metadata
 
 > Highlight Platform > 🖊 > Import Skraper UI generated gamelist.xml file or dat file > Select file
+
+Step 1|Step 2
+:-----:|:-----:
+<img src="https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/wiki/importskraper1.png" width=75% height=75%>|<img src="https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/wiki/importskraper2.png" width=75% height=75%>
 
 # Wallpapers
 
