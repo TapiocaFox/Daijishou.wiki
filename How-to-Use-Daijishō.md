@@ -96,7 +96,7 @@ or import images folder
 
 ### Import Metadata
 
-> Highlight Platform > 🖊 > Import xml file or dat file > Select file
+> Highlight Platform > 🖊 > Import Skraper UI generated gamelist.xml file or dat file > Select file
 
 # Wallpapers
 
