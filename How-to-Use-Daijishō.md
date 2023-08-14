@@ -154,6 +154,12 @@ Step 1|Step 2
 
 > Settings > Appearance > Set wallpaper
 
+### Wallpaper Gallery
+
+Link
+:---
+[Daijishō Wallpapers Packs](https://daijishou.github.io/Gallery)
+
 # Advanced Options
 
 * You better have some basic programming knowledges before you decide to use console.
