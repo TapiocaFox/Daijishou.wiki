@@ -176,6 +176,20 @@ Link
 :---
 [Daijishō Wallpapers Packs](https://daijishou.github.io/Gallery)
 
+# Hotkeys
+
+> Setting > Navigations > Hotkeys
+
+Hotkey |Action 1    |Action 2|Action 3|Acion 4
+:------|:-----------|:-------|:-------|:------
+Search|Search button
+Tabs|Switches between top tabs|
+Switching|Switches platforms on Platform page| Jumps letters on game list view
+First Additional|Random game selector on Platform page|Game list view changer on game list|Moves widget on Widget page|Switches between all apps & only games on Apps tab
+Second Additional|Opens Detail page on game list view|Opens dropdown on widget on Widgets page|Opens dropdown on apps on Apps tab
+
+###
+
 # Advanced Options
 
 * You better have some basic programming knowledges before you decide to use console.
