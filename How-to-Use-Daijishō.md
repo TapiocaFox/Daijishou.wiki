@@ -44,6 +44,22 @@ or redownload platform.
 
 > Settings > Library > Add a player
 
+### Changing Default Player
+
+> Highlight Platform > 🖊 > Select player from Default Player dropdown > Save
+
+Step 1|Step 2
+:-----:|:-----:
+<img src="https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/wiki/changedefaultplayer1.png" width=75% height=75%>|<img src="https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/wiki/changedefaultplayer2.png" width=75% height=75%>
+
+### Changing Player Per Game
+
+> Highlight game > Edit Item > Enable Custom Player > Select player from Custom Player dropdown > Save
+
+Step|
+:-----:|
+<img src="https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/wiki/changedefaultplayerper1.png" width=50% height=50%>|
+
 ### Edit Players
 
 > Highlight Platform > 🖊 > Select Player bubble
