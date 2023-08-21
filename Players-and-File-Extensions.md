@@ -1327,6 +1327,12 @@ Player   |BIOS Required|Download      |File Extension
 :--------|:------------|:-------------|:-------------
 Tic80-lr |❌           |RetroArch Core|.tic
 
+## Uzebox
+
+Player   |BIOS Required|Download      |File Extension
+:--------|:------------|:-------------|:-------------
+Uzem-lr  |❌           |RetroArch Core|.uze
+
 ## WASM-4
 
 Player   |BIOS Required|Download      |File Extension
