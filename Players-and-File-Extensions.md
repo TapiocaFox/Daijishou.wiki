@@ -1024,12 +1024,12 @@ Databases\      |From [blueMSXv282full.zip](https://docs.libretro.com/library/bl
 
 Player                  |BIOS Required|Download      |Mirror|File Extension
 :-----------------------|:------------|:-------------|:-----|:-------------
-MD.Emu                  |❌          |[Google Play](com.explusalpha.MdEmu)[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.bin, .sms
+MD.Emu                  |❌          |[Google Play](com.explusalpha.MdEmu)[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)||.bin, .sms
 Genesis Plus GX-lr      |❌          |RetroArch Core||.sms, .bin, .zip, .7z
 Genesis Plus GX Wide-lr |❌          |RetroArch Core||.sms, .bin, .zip, .7z
 SMSPlus-lr              |❌          |RetroArch Core||.sms, .bin, .zip, .7z
 Picodrive-lr            |❌          |RetroArch Core||.sms, .bin, .zip, .7z
-Gearsystem=lr           |❌          |RetroArch Core||.sms, .bin, .zip, .7z
+Gearsystem-lr           |❌          |RetroArch Core||.sms, .bin, .zip, .7z
 
 <details>
 <summary>MASTER BIOS Information</summary>
