@@ -990,7 +990,7 @@ Genesis Plus GX-lr      |❌          |RetroArch Core||.gg, .bin, .zip, .7z
 Genesis Plus GX Wide-lr |❌          |RetroArch Core||.gg, .bin, .zip, .7z
 SMSPlus-lr              |❌          |RetroArch Core||.gg, .bin, .zip, .7z
 Picodrive-lr            |❌          |RetroArch Core||.gg, .bin, .zip, .7z
-Gearsystem=lr           |❌          |RetroArch Core||.gg, .bin, .zip, .7z
+Gearsystem-lr           |❌          |RetroArch Core||.gg, .bin, .zip, .7z
 
 <details>
 <summary>GG BIOS Information</summary>
