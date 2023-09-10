@@ -985,6 +985,7 @@ airlbios.zip   |--------------------------------|dc\
 Player                  |BIOS Required|Download      |Mirror|File Extension
 :-----------------------|:------------|:-------------|:-----|:-------------
 Gearoid                 |❓           |N/A           |      |.bin, .gg
+MasterGear              |❌          |[Google Play](https://play.google.com/store/apps/details?id=com.fms.mg)||.gg
 Genesis Plus GX-lr      |❌          |RetroArch Core||.gg, .bin, .zip, .7z
 Genesis Plus GX Wide-lr |❌          |RetroArch Core||.gg, .bin, .zip, .7z
 SMSPlus-lr              |❌          |RetroArch Core||.gg, .bin, .zip, .7z
