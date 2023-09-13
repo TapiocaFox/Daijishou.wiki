@@ -49,6 +49,16 @@ Possible Fixes|Info
 Convert game to .chd format|[CHDMan](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/main/Extra/chdman.zip) or [namDHC](https://github.com/umageddon/namDHC)
 Rename track1.bin and edit the .gdi files contents.
 
+# No Controls After Loading N64 roms
+
+Answer|
+:-----|
+The N64 RetroArch cores on Android have an issue pulling controllers when loaded from a frontend.
+
+Possible Fixes|
+:-------------|
+RetroArch > Settings > Input > Polling Behavior (Restart Required) > Early > Save Configuration > Exit RetroArch
+
 # RetroAchievements widget please login error
 
 Answer|
@@ -58,5 +68,5 @@ The [RetroAchievements website](https://retroachievements.org/) could be down, [
 Possible Fixes
 :------------|
 Wait for the [RetroAchievements website](https://retroachievements.org/) servers to work.
-Ensure you can login the [RetroAchievements website](https://retroachievements.org/) & the correct info was used on Daijisho.
-If the above doesn't work and [RAWeb](https://github.com/RetroAchievements/RAWeb) was updated please wait for Daijisho to released an update.
+Ensure you can login the [RetroAchievements website](https://retroachievements.org/) & the correct info was used on Daijishou.
+If the above doesn't work and [RAWeb](https://github.com/RetroAchievements/RAWeb) was updated please wait for Daijishou to released an update.
