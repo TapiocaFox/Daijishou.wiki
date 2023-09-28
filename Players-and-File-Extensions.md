@@ -718,11 +718,13 @@ bios9.bin      |A392174EB3E572FED6447E956BDE4B25
 
 ## Nintendo 3DS
 
-Player             |BIOS Required|Download      |Mirror|Activity|File Extension
-:------------------|:------------|:-------------|:-----|:-------|:-------------
-Citra Emulator     |❌           |[Google PLay](https://play.google.com/store/apps/details?id=org.citra.citra_emu)|[Nightly](https://github.com/citra-emu/citra-nightly/releases)|org.citra.citra_emu|.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf
-Citra MMJ Antutu   |❌           |[Github](https://github.com/weihuoya/citra/releases)||com.antutu.ABenchMark|.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf
-Citra MMJ          |❌           |[Github](https://github.com/weihuoya/citra/releases)||org.citra.emu|.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf
+Player             |BIOS Required|Download      |Activity|File Extension
+:------------------|:------------|:-------------|:-------|:-------------
+Citra Emulator     |❌           |[Google PLay](https://play.google.com/store/apps/details?id=org.citra.citra_emu)||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf
+Citra Nightly      |❌           |[Github](https://github.com/citra-emu/citra-nightly/releases)||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf
+Citra Canary       |❌           |[Github](https://github.com/citra-emu/citra-canary/releases)||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf
+Citra MMJ Antutu   |❌           |[Github](https://github.com/weihuoya/citra/releases)|com.antutu.ABenchMark|.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf
+Citra MMJ          |❌           |[Github](https://github.com/weihuoya/citra/releases)|org.citra.emu|.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf
 
 ## Nintendo Entertainment System
 
