@@ -59,6 +59,15 @@ Possible Fixes|
 :-------------|
 RetroArch > Settings > Input > Polling Behavior (Restart Required) > Early > Save Configuration > Exit RetroArch
 
+# Player not launching
+
+Possible Fixes                 |Steps
+:------------------------------|:-------
+Update the emulator to latest version|
+Update Platform                |Download > Select Platform(s) > Import
+Update player am start argument|Settings > Library > Inspect Players > Select Player > Player am start argument > change {file.path} to {file.uri} or vice-versa > save
+
+
 # RetroAchievements widget please login error
 
 Answer|
