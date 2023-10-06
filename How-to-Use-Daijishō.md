@@ -180,7 +180,7 @@ Link
 
 > Setting > Navigations > Hotkeys
 
-Hotkey |Action 1    |Action 2|Action 3|Acion 4
+Hotkey |Action 1    |Action 2|Action 3|Action 4
 :------|:-----------|:-------|:-------|:------
 Search|Search button
 Tabs|Switches between top tabs|
