@@ -78,4 +78,4 @@ Possible Fixes
 :------------|
 Wait for the [RetroAchievements website](https://retroachievements.org/) servers to work.
 Ensure you can login the [RetroAchievements website](https://retroachievements.org/) & the correct info was used on Daijishou.
-If the above doesn't work and [RAWeb](https://github.com/RetroAchievements/RAWeb) was updated please wait for Daijishou to released an update.
+If the above doesn't work and [RAWeb](https://github.com/RetroAchievements/RAWeb) was updated please wait for Daijishou to release an update.
