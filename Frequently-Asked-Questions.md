@@ -79,3 +79,112 @@ Possible Fixes
 Wait for the [RetroAchievements website](https://retroachievements.org/) servers to work.
 Ensure you can login the [RetroAchievements website](https://retroachievements.org/) & the correct info was used on Daijishou.
 If the above doesn't work and [RAWeb](https://github.com/RetroAchievements/RAWeb) was updated please wait for Daijishou to release an update.
+
+# UniqueID List
+
+* The uniqueId string in a platforms json file is tied to how Daijishou matches wallpapers packs.
+* Alternative uniqueid's are for regional platforms not available in the official platform download list.
+
+<details>
+<summary>UniqueID List</summary>
+<br>
+
+|System|uniqueId|alternative
+|:-----|:-------|:----------
+|3DO|3do
+|Amstrad CPC|cpc
+|Arduboy|arduboy
+|Atari 2600|atari2600
+|Atari 5200|atari5200
+|Atari 7800|atari7800
+|Atari Lynx|lynx
+|AtariJaguar|jaguar
+|AtariST|atarist
+|Atomisave|atomiswave
+|Bandai WonderSwan|ws
+|Bandai WonderSwan Color|wsc
+|Cannonball Out Run Engine|cannonball
+|Cave Story|cavestory
+|Chip8|chip8
+|ColecoVision|coleco
+|Commodore 64|c64
+|Commodore Amiga|amiga
+|Commodore PET|pet
+|Commodore PLUS/4|plus4
+|CP System I|cps1
+|CP System II|cps2
+|CP System III|cps3
+|DOOM Game Engine|doom
+|DOS|dos
+|EasyRPG|rpgmaker
+|Fairchild Channel F|channelf
+|Famicom Disk System|fds
+|Final Burn Neo|fbneo
+|FlashbackGameEngine|flashback
+|Game & Watch|gw
+|Intellivision|intellivision
+|Java Me|j2me
+|LowresNX|lowresnx
+|M.A.M.E|mame
+|Magnavox Odyssey 2|odyssey2
+|Megaduck|megaduck
+|MSX|msx
+|NEC PC-88|pc88
+|NEC PC-98|pc98
+|NEC PC-FX|pcfx
+|NEC TurboGrafx-16|tg16|pce
+|NEC TurboGrafx-CD|tgcd|pccd
+|Nintendo 3DS|3ds
+|Nintendo 64|n64
+|Nintendo DS|nds
+|Nintendo GameBoy Advance|gba
+|Nintendo GameBoy Color|gbc
+|Nintendo GameBoy|gb
+|Nintendo Gamecube|gc
+|Nintendo Satellaview|satellaview
+|Nintendo Switch|switch
+|Nintendo Virtual Boy|virtualboy
+|Nintendo Wii|wii
+|Nintnedo Entertainment System|nes|famicom
+|Palm OS|palm
+|Philips CD-i|cdi
+|Philips Videopac+ G7400|g7400
+|Pico-8|pico8
+|Pokemon Mini|pokemini
+|Quake 1|quake
+|Quake 2|quake2
+|ScummVM|scummvm
+|Sega 32x|sega32x
+|Sega CD|segacd|megacd
+|Sega Dreamcast|dreamcast
+|Sega Game Gear|gamegear
+|Sega Genesis|genesis|megadrive
+|Sega Genesis - MSU|genesismsu
+|Sega Master System|master
+|Sega Naomi|naomi
+|Sega PICO|pico
+|Sega Saturn|saturn
+|SegaSG1000|sg1000
+|Sharp X1|x1
+|Sharp x68000|x68000
+|SNK Neo Geo|neogeo
+|SNK Neo Geo CD|neogeocd
+|SNK Neo Geo Pocket|ngp
+|SNK Neo Geo Pocket Color|ngpc
+|Sony PlayStation|psx
+|Sony PlayStation 2|ps2
+|Sony PlayStation Portable Minis|pspminis
+|Sony PlayStation Portable|psp
+|Super Nintendo|snes
+|Super Nintendo MSU-1|snesmsu1
+|SuperGrafx|supergrafx
+|TIC80|tic80
+|Uzebox|uzebox
+|Vectrex|vectrex
+|Videos|videos
+|WASM-4|wasm4
+|Watara Supervision|supervision
+|ZX Spectrum|zxspectrum
+|ZX81|zx81
+
+</details>
