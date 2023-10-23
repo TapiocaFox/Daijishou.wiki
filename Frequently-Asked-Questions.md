@@ -173,9 +173,9 @@ If the above doesn't work and [RAWeb](https://github.com/RetroAchievements/RAWeb
 |SNK Neo Geo Pocket Color|ngpc
 |Sony PlayStation|psx
 |Sony PlayStation 2|ps2
-|Sony PlayStation Portable Minis|pspminis
 |Sony PlayStation Portable|psp
-|Super Nintendo|snes
+|Sony PlayStation Portable Minis|pspminis
+|Super Nintendo|snes|sfc
 |Super Nintendo MSU-1|snesmsu1
 |SuperGrafx|supergrafx
 |TIC80|tic80
