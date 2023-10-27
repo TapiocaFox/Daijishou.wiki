@@ -1232,9 +1232,9 @@ FBNeo-lr |✅           |RetroArch Core||.zip, .7z
 <summary>NEOGEO BIOS Information</summary>
 <br>
 
-Name           |md5 hash                        |BIOS Folder
-:--------------|:-------------------------------|:----------
-neogeo.zip     |--------------------------------|fbneo\ or rom directory
+Name           |BIOS Folder
+:--------------|:----------
+neogeo.zip     |fbneo\ or rom directory
 
 </details>
 
@@ -1264,6 +1264,19 @@ neocd_z.rom    |F39572AF7584CB5B3F70AE8CC848ABA2|neocd\
 ng-lo.rom      |E255264D85D5765013B1B2FA8109DD53|neocd\
 top-sp1.bin    |122AEE210324C72E8A11116E6EF9C0D0|neocd\
 uni-bioscd.rom |A147AEAB5EDEB1A9B652E7FB640F5BB3|neocd\
+
+</details>
+
+<details>
+<summary>Final Burn Neo subsystem information</summary>
+<br>
+
+* For NeoGeo CD to work on Final Burn Neo the roms need to be placed in a `neocd\` folder
+* Example:
+
+> roms\neocd\King of Fighters '98, The - Dream Match Never Ends ~ The King of Fighters '98 - The Slugfest (Japan) (En,Ja).bin
+
+> roms\neocd\King of Fighters '98, The - Dream Match Never Ends ~ The King of Fighters '98 - The Slugfest (Japan) (En,Ja).cue
 
 </details>
 
