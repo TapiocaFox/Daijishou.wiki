@@ -78,32 +78,32 @@ FBNeo-lr  |✅           |RetroArch Core|.zip, .7z
 <summary>FBNEO BIOS Information</summary>
 <br>
 
-Name         |BIOS Folder|
-:------------|:----------|
-bubsys.zip   |fbneo\
-cchip.zip    |fbneo\
-channelf.zip |fbneo\
-coleco.zip   |fbneo\
-decocass.zip |fbneo\
-fdsbios.zip  |fbneo\
-isgsm.zip    |fbneo\
-midssio.zip  |fbneo\
-msx.zip      |fbneo\
-namcoc69.zip |fbneo\
-namcoc70.zip |fbneo\
-namcoc75.zip |fbneo\
-neocdz.zip   |fbneo\
-neogeo.zip   |fbneo\
-ngp.zip      |fbneo\
-nmk004.zip   |fbneo\
-pgm.zip      |fbneo\
-skns.zip     |fbneo\
-spec128.zip  |fbneo\
-spec1282a.zip|fbneo\
-spectrum.zip |fbneo\
-ym2608.zip   |fbneo\
-Samples folder|fbneo\samples\
-Hiscores      |fbneo\hiscore.dat
+BIOS Folder                       |BIOS Name          
+:----------------------           |:------------ 
+RetroArch\system\fbneo\           |bubsys.zip    
+RetroArch\system\fbneo\           |cchip.zip     
+RetroArch\system\fbneo\           |channelf.zip  
+RetroArch\system\fbneo\           |coleco.zip    
+RetroArch\system\fbneo\           |decocass.zip  
+RetroArch\system\fbneo\           |fdsbios.zip   
+RetroArch\system\fbneo\           |isgsm.zip     
+RetroArch\system\fbneo\           |midssio.zip   
+RetroArch\system\fbneo\           |msx.zip       
+RetroArch\system\fbneo\           |namcoc69.zip  
+RetroArch\system\fbneo\           |namcoc70.zip  
+RetroArch\system\fbneo\           |namcoc75.zip  
+RetroArch\system\fbneo\           |neocdz.zip    
+RetroArch\system\fbneo\           |neogeo.zip    
+RetroArch\system\fbneo\           |ngp.zip       
+RetroArch\system\fbneo\           |nmk004.zip    
+RetroArch\system\fbneo\           |pgm.zip       
+RetroArch\system\fbneo\           |skns.zip      
+RetroArch\system\fbneo\           |spec128.zip   
+RetroArch\system\fbneo\           |spec1282a.zip 
+RetroArch\system\fbneo\           |spectrum.zip  
+RetroArch\system\fbneo\           |ym2608.zip    
+RetroArch\system\fbneo\samples\   |Samples folder
+RetroArch\system\fbneo\hiscore.dat|Hiscores
 
 </details>
 
@@ -887,6 +887,26 @@ Player   |BIOS Required|Download      |File Extension
 Fake08-lr|❌           |[RetroArch Core](https://github.com/jtothebell/fake-08/releases)|.p8, .png
 Retro8-lr|❌           |RetroArch Core|.p8, .png
 
+<details>
+<summary>Fake08 Install Information</summary>
+<br>
+
+* Download android core from either the [release page](https://github.com/jtothebell/fake-08/releases) or [actions page](https://github.com/jtothebell/fake-08/actions) (requires github account for the latter)
+
+* Rename the core you will use to `fake08_libretro.so` and place it in the RetroArch downloads folder:
+
+> RetroArch/downloads/
+
+* Update core info files:
+
+> RetroArch > Online update > Update Core Info files
+
+* Install core:
+
+> RetroArch > Settings > Core > Manage Cores > Install or Restore Core > select `fake08_libretro.so`
+
+</details>
+
 ## Pokemon Mini
 
 Player     |BIOS Required|Download      |File Extension
@@ -945,11 +965,11 @@ Flycast-lr|✅           |RetroArch Core||.chd, .zip, .7z
 <summary>ATOMISWAVE BIOS Information</summary>
 <br>
 
-Name           |md5 hash                        |BIOS Folder
-:--------------|:-------------------------------|:----------
-dc_boot.bin    |E10C53C2F8B90BAB96EAD2D368858623|dc\
-dc_flash.bin   |0A93F7940C455905BEA6E392DFDE92A4|dc\
-awbios.zip     |--------------------------------|dc\
+BIOS Folder          |BIOS Name      |md5 hash                        
+:--------------------|:--------------|:-------------------------------
+RetroArch\system\dc\ |dc_boot.bin    |E10C53C2F8B90BAB96EAD2D368858623
+RetroArch\system\dc\ |dc_flash.bin   |0A93F7940C455905BEA6E392DFDE92A4
+RetroArch\system\dc\ |awbios.zip     |--------------------------------
 
 </details>
 
@@ -971,14 +991,14 @@ Flycast-lr|✅           |RetroArch Core||.zip, .7z
 <summary>NAOMI BIOS Information</summary>
 <br>
 
-Name           |md5 hash                        |BIOS Folder
-:--------------|:-------------------------------|:----------
-naomi.zip      |--------------------------------|dc\
-naomi2.zip     |--------------------------------|dc\
-hod2bios.zip   |--------------------------------|dc\
-f355dlx.zip    |--------------------------------|dc\
-f355bios.zip   |--------------------------------|dc\
-airlbios.zip   |--------------------------------|dc\
+|BIOS Folder                 |BIOS Name           
+|:---------------------------|:----------
+|RetroArch\system\dc\        |naomi.zip
+|RetroArch\system\dc\        |naomi2.zip
+|RetroArch\system\dc\        |hod2bios.zip
+|RetroArch\system\dc\        |f355dlx.zip
+|RetroArch\system\dc\        |f355bios.zip
+|RetroArch\system\dc\        |airlbios.zip
 
 </details>
 
@@ -1149,10 +1169,10 @@ Flycast-lr|✅           |RetroArch Core||.cdi, .chd, .gdi
 <summary>DREAMCAST BIOS Information</summary>
 <br>
 
-Name           |md5 hash                        |BIOS Folder
-:--------------|:-------------------------------|:----------
-dc_boot.bin    |E10C53C2F8B90BAB96EAD2D368858623|dc\
-dc_flash.bin   |0A93F7940C455905BEA6E392DFDE92A4|dc\
+|BIOS Folder          |BIOS Name      |md5 hash                        
+|:--------------------|:--------------|:-------------------------------
+|RetroArch\system\dc\ |dc_boot.bin   |E10C53C2F8B90BAB96EAD2D368858623
+|RetroArch\system\dc\ |dc_flash.bin  |0A93F7940C455905BEA6E392DFDE92A4
 
 </details>
 
@@ -1166,13 +1186,13 @@ PX68k-lr  |✅           |RetroArch Core|.dim, .zip, .img, .d88, .88d, .hdm, .du
 <summary>X68000 BIOS Information</summary>
 <br>
 
-Name        |md5 hash                     |BIOS Folder
-:-----------|:-------------------------------|:----------
-cgrom.dat   |CB0A5CFCF7247A7EAB74BB2716260269|keropi\
-iplrom.dat  |7FD4CAABAC1D9169E289F0F7BBF71D8E|keropi\
-iplrom30.dat|F373003710AB4322642F527F567E020A|keropi\
-iplromco.dat|CC78D4F4900F622BD6DE1AED7F52592F|keropi\
-iplromxv.dat|0617321DAA182C3F3D6F41FD02FB3275|keropi\
+BIOS Folder              |BIOS Name   |md5 hash                        |
+:------------------------|:-----------|:-------------------------------|
+RetroArch\system\keropi\ |cgrom.dat   |CB0A5CFCF7247A7EAB74BB2716260269|
+RetroArch\system\keropi\ |iplrom.dat  |7FD4CAABAC1D9169E289F0F7BBF71D8E|
+RetroArch\system\keropi\ |iplrom30.dat|F373003710AB4322642F527F567E020A|
+RetroArch\system\keropi\ |iplromco.dat|CC78D4F4900F622BD6DE1AED7F52592F|
+RetroArch\system\keropi\ |iplromxv.dat|0617321DAA182C3F3D6F41FD02FB3275|
 
 </details>
 
@@ -1192,16 +1212,16 @@ Fuse-lr   |❌           |RetroArch Core|
 <summary>ZXSPECTRUM BIOS Information</summary>
 <br>
 
-Name      |md5 hash                     |BIOS Folder
-:---------|:-------------------------------|:----------
-128p-0.rom|A249565F03B98D004EE7F019570069CD|fuse\
-128p-1.rom|6E09E5D3C4AEF166601669FEAAADC01C|fuse\
-trdos.rom |0DA70A5D2A0E733398E005B96B7E4BA6|fuse\
-gluck.rom |D5869034604DBFD2C1D54170E874FD0A|fuse\
-256s-0.rom|B9FDA5B6A747FF037365B0E2D8C4379A|fuse\
-256s-1.rom|643861AD34831B255BF2EB64E8B6ECB8|fuse\
-256s-2.rom|D8AD507B1C915A9ACFE0D73957082926|fuse\
-256s-3.rom|CE0723F9BC02F4948C15D3B3230AE831|fuse\
+BIOS Folder            |BIOS Name|md5 hash                        
+:----------------------|:---------|:-------------------------------
+RetroArch\system\fuse\ |128p-0.rom|A249565F03B98D004EE7F019570069CD
+RetroArch\system\fuse\ |128p-1.rom|6E09E5D3C4AEF166601669FEAAADC01C
+RetroArch\system\fuse\ |trdos.rom |0DA70A5D2A0E733398E005B96B7E4BA6
+RetroArch\system\fuse\ |gluck.rom |D5869034604DBFD2C1D54170E874FD0A
+RetroArch\system\fuse\ |256s-0.rom|B9FDA5B6A747FF037365B0E2D8C4379A
+RetroArch\system\fuse\ |256s-1.rom|643861AD34831B255BF2EB64E8B6ECB8
+RetroArch\system\fuse\ |256s-2.rom|D8AD507B1C915A9ACFE0D73957082926
+RetroArch\system\fuse\ |256s-3.rom|CE0723F9BC02F4948C15D3B3230AE831
 
 </details>
 
@@ -1232,9 +1252,9 @@ FBNeo-lr |✅           |RetroArch Core||.zip, .7z
 <summary>NEOGEO BIOS Information</summary>
 <br>
 
-Name           |BIOS Folder
-:--------------|:----------
-neogeo.zip     |fbneo\ or rom directory
+BIOS Folder                             |BIOS Name      |
+:---------------------------------------|:--------------|
+RetroArch\system\fbneo\ or rom directory|neogeo.zip     |
 
 </details>
 
@@ -1249,21 +1269,21 @@ FBNeo-lr   |✅           |RetroArch Core|.bin/cue
 <summary>NEOCD BIOS Information</summary>
 <br>
 
-Name           |md5 hash                        |BIOS Folder
-:--------------|:-------------------------------|:----------
-neocdz.zip     |--------------------------------|fbneo\
-000-lo.lo      |FC7599F3F871578FE9A0453662D1C966|neocd\
-front-sp1.bin  |5C2366F25FF92D71788468CA492EBECA|neocd\
-neocd.bin      |F39572AF7584CB5B3F70AE8CC848ABA2|neocd\
-neocd_f.rom    |8834880C33164CCBE6476B559F3E37DE|neocd\
-neocd_sf.rom   |043D76D5F0EF836500700C34FAEF774D|neocd\
-neocd_st.rom   |F6325A33C6D63EA4B9162A3FA8C32727|neocd\
-neocd_sz.rom   |971EE8A36FB72DA57AED01758F0A37F5|neocd\
-neocd_t.rom    |DE3CF45D227AD44645B22AA83B49F450|neocd\
-neocd_z.rom    |F39572AF7584CB5B3F70AE8CC848ABA2|neocd\
-ng-lo.rom      |E255264D85D5765013B1B2FA8109DD53|neocd\
-top-sp1.bin    |122AEE210324C72E8A11116E6EF9C0D0|neocd\
-uni-bioscd.rom |A147AEAB5EDEB1A9B652E7FB640F5BB3|neocd\
+BIOS Folder             |BIOS Name      |md5 hash                        |
+:-----------------------|:--------------|:-------------------------------|
+RetroArch\system\fbneo\ |neocdz.zip     |--------------------------------|
+RetroArch\system\neocd\ |000-lo.lo      |FC7599F3F871578FE9A0453662D1C966|
+RetroArch\system\neocd\ |front-sp1.bin  |5C2366F25FF92D71788468CA492EBECA|
+RetroArch\system\neocd\ |neocd.bin      |F39572AF7584CB5B3F70AE8CC848ABA2|
+RetroArch\system\neocd\ |neocd_f.rom    |8834880C33164CCBE6476B559F3E37DE|
+RetroArch\system\neocd\ |neocd_sf.rom   |043D76D5F0EF836500700C34FAEF774D|
+RetroArch\system\neocd\ |neocd_st.rom   |F6325A33C6D63EA4B9162A3FA8C32727|
+RetroArch\system\neocd\ |neocd_sz.rom   |971EE8A36FB72DA57AED01758F0A37F5|
+RetroArch\system\neocd\ |neocd_t.rom    |DE3CF45D227AD44645B22AA83B49F450|
+RetroArch\system\neocd\ |neocd_z.rom    |F39572AF7584CB5B3F70AE8CC848ABA2|
+RetroArch\system\neocd\ |ng-lo.rom      |E255264D85D5765013B1B2FA8109DD53|
+RetroArch\system\neocd\ |top-sp1.bin    |122AEE210324C72E8A11116E6EF9C0D0|
+RetroArch\system\neocd\ |uni-bioscd.rom |A147AEAB5EDEB1A9B652E7FB640F5BB3|
 
 </details>
 
@@ -1348,6 +1368,14 @@ Tic80-lr |❌           |RetroArch Core|.tic
 Player   |BIOS Required|Download      |File Extension
 :--------|:------------|:-------------|:-------------
 Uzem-lr  |❌           |RetroArch Core|.uze
+
+## Video Player
+
+Player         |Download      |File Extension
+:--------------|:-------------|:-------------
+mpv-android    |[Google Play](https://play.google.com/store/apps/details?id=is.xyz.mpv)|mkv, mpeg, mpg, avi, mp4, mov, webm
+VLC for Android|[Google Play](https://play.google.com/store/apps/details?id=org.videolan.vlc)|mkv, mpeg, mpg, avi, mp4, mov, webm
+ffmpeg-lr      |RetroArch Core|mkv, mpeg, mpg, avi, mp4, mov, webm
 
 ## WASM-4
 
