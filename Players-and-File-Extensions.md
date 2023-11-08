@@ -581,21 +581,21 @@ Nekop2-lr|✅           |RetroArch Core|.2hd, .88d, .98d, .cmd, .d88, .d98, .dup
 <summary>PC-98 BIOS Information</summary>
 <br>
 
-Name        |Folder  |
-:-----------|:-------|
-2608_BD.WAV |np2kai\
-2608_HH.WAV |np2kai\
-2608_RIM.WAV|np2kai\
-2608_SD.WAV |np2kai\
-2608_TOM.WAV|np2kai\
-2608_TOP.WAV|np2kai\
-FONT.ROM    |np2kai\
-bios.rom    |np2kai\
-bios9821.rom|np2kai\
-d8000.rom   |np2kai\
-font.bmp    |np2kai\
-itf.rom     |np2kai\
-sound.rom   |np2kai\
+Folder                   |Name        
+:------------------------|:-----------
+RetroArch\system\np2kai\ |2608_BD.WAV
+RetroArch\system\np2kai\ |2608_HH.WAV
+RetroArch\system\np2kai\ |2608_RIM.WAV
+RetroArch\system\np2kai\ |2608_SD.WAV
+RetroArch\system\np2kai\ |2608_TOM.WAV
+RetroArch\system\np2kai\ |2608_TOP.WAV
+RetroArch\system\np2kai\ |FONT.ROM
+RetroArch\system\np2kai\ |bios.rom
+RetroArch\system\np2kai\ |bios9821.rom
+RetroArch\system\np2kai\ |d8000.rom
+RetroArch\system\np2kai\ |font.bmp
+RetroArch\system\np2kai\ |itf.rom
+RetroArch\system\np2kai\ |sound.rom
 
 </details>
 
