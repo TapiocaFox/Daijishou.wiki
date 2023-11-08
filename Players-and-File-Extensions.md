@@ -555,18 +555,18 @@ Quasi88-lr    |✅           |RetroArch Core|.d88, .m3u, .u88
 <summary>PC-88 BIOS Information</summary>
 <br>
 
-Name        |Folder  |
-:-----------|:-------|
-disk.rom    |quasi88\
-n88.rom     |quasi88\
-n88_0.rom   |quasi88\
-n88_1.rom   |quasi88\
-n88_2.rom   |quasi88\
-n88_3.rom   |quasi88\
-n88jisho.rom|quasi88\
-n88knj1.rom |quasi88\
-n88knj2.rom |quasi88\
-n88n.rom    |quasi88\
+BIOS Folder               |Name        
+:-------------------------|:-----------
+RetroArch\system\quasi88\ |disk.rom
+RetroArch\system\quasi88\ |n88.rom
+RetroArch\system\quasi88\ |n88_0.rom
+RetroArch\system\quasi88\ |n88_1.rom
+RetroArch\system\quasi88\ |n88_2.rom
+RetroArch\system\quasi88\ |n88_3.rom
+RetroArch\system\quasi88\ |n88jisho.rom
+RetroArch\system\quasi88\ |n88knj1.rom
+RetroArch\system\quasi88\ |n88knj2.rom
+RetroArch\system\quasi88\ |n88n.rom   
 
 </details>
 
