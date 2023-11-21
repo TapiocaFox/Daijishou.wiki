@@ -4,10 +4,11 @@ Answer|
 :-----
 ArcadeItlia, the source used in most arcade platforms, has a local limit.
 
-Possible Fixes|
-:----|
+Possible Fixes|Download #1|Download #2
+:-------------|:----------:|:----------:
 Use VPN to bypass limit.
 Import media from [ScraperUI](How-to-Use-Daijish%C5%8D#import-scraped-media).
+Import pregenerated xml files|[Full xml](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/arcadefull.xml)|[Name only xml](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/arcadenamesonly.xml)
 
 # Black Screen After Selecting Item
 
