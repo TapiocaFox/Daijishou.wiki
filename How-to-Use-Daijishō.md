@@ -234,7 +234,7 @@ Command                                           |Action/Example   |Data Type|D
 
 ### Adding Moonlight Platform
 
-* Download [Moonlight.json.test](https://raw.githubusercontent.com/TapiocaFox/Daijishou/main/platforms/Moonlight.json.test)
+* Download [Moonlight.json.test](https://raw.githubusercontent.com/TapiocaFox/Daijishou/main/platforms/Moonlight.json.test) (Right-Click > Download Link)
 * Rename file to `Moonlight.json`
 * Import [Moonlight.json to Daijishou](#adding-platforms-manually)
 
@@ -272,5 +272,5 @@ Command                                           |Action/Example   |Data Type|D
 ...
 ```
 
-* Save file as a `.moonlight` file (Example: `Steam.moonlight`
+* Save file as a `.moonlight` file (Example: `Steam.moonlight`)
 </details>
