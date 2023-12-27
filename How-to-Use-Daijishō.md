@@ -231,3 +231,46 @@ Command                                           |Action/Example   |Data Type|D
 * Import [Android.json to Daijishou](#adding-platforms-manually)
 * Sync Android platform
 * Apps marked as game in the Apps tab will appear in the Android Platform
+
+### Adding Moonlight Platform
+
+* Download [Moonlight.json.test](https://raw.githubusercontent.com/TapiocaFox/Daijishou/main/platforms/Moonlight.json.test)
+* Rename file to `Moonlight.json`
+* Import [Moonlight.json to Daijishou](#adding-platforms-manually)
+
+<details>
+<summary>Moonlight: UUID & Name</summary>
+<br>
+
+* Open Moonlight > Long press the computer and copy both `Name` and `UUID` (Example: `PC` and `111111-1111-1111-1111111`)
+* Open Daijishou > Settings > Library > Inspect Players > moonlight
+* Replace the `UUIDHERE` with your UUID
+* Replace the `PCNAMEHERE` with your PC name
+* Save player
+
+</details>
+
+<details>
+<summary>Moonlight: Creating moonlight files</summary>
+<br>
+
+* Open Moonlight > Select the computer > Long press the shortcut > Copy `ID` (Example: 999999)
+* Create an empty text file with these details
+
+```
+# Daijishou Player Template
+[moonlight_id] APPIDHERE
+...
+```
+
+* Replace `APPIDHERE` with the Apps ID. 
+* Example:
+
+```
+# Daijishou Player Template
+[moonlight_id] 999999
+...
+```
+
+* Save file as a `.moonlight` file (Example: `Steam.moonlight`
+</details>
