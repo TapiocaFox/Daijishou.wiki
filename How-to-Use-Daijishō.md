@@ -246,6 +246,7 @@ Command                                           |Action/Example   |Data Type|D
 * Open Daijishou > Settings > Library > Inspect Players > moonlight
 * Replace the `UUIDHERE` with your UUID
 * Replace the `PCNAMEHERE` with your PC name
+* DO NOT SHARE YOUR UUID OR PC NAME
 * Save player
 
 </details>
