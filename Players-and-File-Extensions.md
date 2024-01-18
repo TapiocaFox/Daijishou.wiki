@@ -701,6 +701,7 @@ Player             |BIOS Required|Download      |Mirror|File Extension
 Drastic DS         |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.dsemu.drastic)||.bin, .nds, .rar, .zip, .7z
 MelonDS            |✅           |[Google Play](https://play.google.com/store/apps/details?id=me.magnum.melonds)|[Dev Build](https://github.com/rafaelvcaetano/melonDS-android/actions)|.nds, .zip, .7z
 MelonDS-lr         |✅           |RetroArch Core||.nds, .zip, .7z
+MelonDS DS-lr      |✅           |RetroArch Core||.nds, .zip, .7z
 Desmume-lr         |❌           |RetroArch Core||.bin, .nds, .zip, .7z
 Desmume 2015       |❌           |RetroArch Core||.bin, .nds, .zip, .7z
 
