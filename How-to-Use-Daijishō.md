@@ -282,7 +282,7 @@ Command                                           |Action/Example   |Data Type|D
 
 * Created by `kris33`
 * Download Moonlight Portable
-* Setup Moonlight as you normally would (Link PC)
+* Setup Moonlight Portable as you normally would (Link PC)
 * Download [Powershell script](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MoonlightFileGenerator.ps1) (Right-Click > Save Link As)
 * Place the Powershell script in the same directory as your Moonlight.ini file (eg C:\Users\yourusername\Downloads\MoonlightPortable-x64-5.0.1\Moonlight Game Streaming Project/) 
 * Run script with Powershell
