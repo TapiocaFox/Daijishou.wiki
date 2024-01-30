@@ -699,9 +699,11 @@ gba_bios.bin   |A860E8C0B6D573D191E4EC7DB1B1E4F6
 Player             |BIOS Required|Download      |Mirror|File Extension
 :------------------|:------------|:-------------|:-----|:-------------
 Drastic DS         |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.dsemu.drastic)||.bin, .nds, .rar, .zip, .7z
-MelonDS            |✅           |[Google Play](https://play.google.com/store/apps/details?id=me.magnum.melonds)|[Dev Build](https://github.com/rafaelvcaetano/melonDS-android/actions)|.nds, .zip, .7z
-MelonDS-lr         |✅           |RetroArch Core||.nds, .zip, .7z
-MelonDS DS-lr      |✅           |RetroArch Core||.nds, .zip, .7z
+MelonDS            |❌          |[Google Play](https://play.google.com/store/apps/details?id=me.magnum.melonds)|[Dev Build](https://github.com/rafaelvcaetano/melonDS-android/actions)|.nds, .zip, .7z
+MelonDS Nightly    |❌           |[Github](https://github.com/rafaelvcaetano/melonDS-android/releases/tag/nightly-release)||.nds, .zip, .7z
+NooDS              |✅           |[Github](https://github.com/Hydr8gon/NooDS)||.nds
+MelonDS-lr         |❌           |RetroArch Core||.nds, .zip, .7z
+MelonDS DS-lr      |❌           |RetroArch Core||.nds, .zip, .7z
 Desmume-lr         |❌           |RetroArch Core||.bin, .nds, .zip, .7z
 Desmume 2015       |❌           |RetroArch Core||.bin, .nds, .zip, .7z
 
