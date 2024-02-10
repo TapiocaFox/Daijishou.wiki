@@ -243,7 +243,7 @@ Command                                           |Action/Example   |Data Type|D
 <summary>Magic DosBox: Creating .magicdos files</summary>
 <br>
 
-* Open your Magic DosBox `collection.xml' file from your android device (Note this file is within your MagicDosBox user files that was chosen upon setup)
+* Open your Magic DosBox `collection.xml` file from your android device (Note this file is within your MagicDosBox user files that was chosen upon setup)
 * Example: `MagicDosBox\GamesLite\collection.xml`
 * The `collection.xml` will give you relevant information needed for each games id
 * Now create a text file and insert these lines within the file
