@@ -254,7 +254,7 @@ Command                                           |Action/Example   |Data Type|D
 ...
 ```
 
-* Replace `INSERT-ID-HERE` with the desired games <id> tag
+* Replace `INSERT-ID-HERE` with the desired games `<id>` tag
 * Example Jazz Jackrabbit
 
 ```
