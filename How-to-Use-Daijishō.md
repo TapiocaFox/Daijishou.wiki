@@ -232,6 +232,52 @@ Command                                           |Action/Example   |Data Type|D
 * Sync Android platform
 * Apps marked as game in the Apps tab will appear in the Android Platform
 
+### Adding Magic DOSBox Platform
+
+* Download [MagicDOSBOX.json.test](https://raw.githubusercontent.com/TapiocaFox/Daijishou/main/platforms/MagicDOSBOX.json.test) (Right-Click > Download Link)
+* Rename file to `MagicDOSBOX.json`
+* Import [MagicDOSBOX.json to Daijishou](#adding-platforms-manually)
+* Credit to [tangocat73](https://www.reddit.com/user/tangocat73) for MagicDosBox platform!
+
+<details>
+<summary>Magic DosBox: Creating .magicdos files</summary>
+<br>
+
+* Open your Magic DosBox `collection.xml' file from your android device (Note this file is within your MagicDosBox user files that was chosen upon setup)
+* Example: `MagicDosBox\GamesLite\collection.xml`
+* The `collection.xml` will give you relevant information needed for each games id
+* Now create a text file and insert these lines within the file
+
+```
+# Daijishou Player Template
+[game_id] INSERT-ID-HERE
+...
+```
+
+* Replace `INSERT-ID-HERE` with the desired games <id> tag
+* Example Jazz Jackrabbit
+
+```
+      <game>
+         <id>752df7fd-c225-4626-afdd-4f30dc7ad51d</id>
+         <avatar>avatar.png</avatar>
+         <description>Jazz Jackrabbit</description>
+         <type>item</type>
+      </game>
+```
+
+* Jazz Jackrabbit.text
+
+```
+# Daijishou Player Template
+[game_id] 752df7fd-c225-4626-afdd-4f30dc7ad51d
+...
+```
+
+* Save the text file and rename the file extension to `.magicdos` (Example `Jazz Jackrabbit.txt` > `Jazz Jackrabbit.magicdos`)
+
+</details>
+
 ### Adding Moonlight Platform
 
 * Download [Moonlight.json.test](https://raw.githubusercontent.com/TapiocaFox/Daijishou/main/platforms/Moonlight.json.test) (Right-Click > Download Link)
