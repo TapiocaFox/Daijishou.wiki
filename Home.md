@@ -34,3 +34,7 @@ Daijishō is currently **closed-source**. Nonetheless, I do have some prerequisi
  4. ***Set game files, path, and sync*** for each platform
  5. ***Download wallpaper packs*** and ***select your preferred theme color*** on the settings page
  6. ***Add widgets*** on the widget page
+
+# Wallpaper Gallery
+
+[Link](https://daijishou.github.io/Gallery/)
