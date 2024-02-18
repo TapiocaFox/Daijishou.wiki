@@ -1246,18 +1246,21 @@ RACE-lr         |❌           |RetroArch Core||.ngc, .zip, .7z
 
 ## SNK NeoGeo
 
-Player   |BIOS Required|Download      |Mirror|File Extension
-:--------|:------------|:-------------|:-----|:-------------
+Player   |BIOS Required|Download      |Mirror|File Extension|Romset
+:--------|:------------|:-------------|:-----|:-------------|:-----
 Neo.Emu  |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.NeoEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.zip, .7z
-FBNeo-lr |✅           |RetroArch Core||.zip, .7z
+FBNeo-lr |✅           |RetroArch Core||.zip, .7z|FBNeo Nightly
+Geolith-lr|✅           |RetroArch Core||.neo|TerraOnion
 
 <details>
 <summary>NEOGEO BIOS Information</summary>
 <br>
 
-BIOS Folder                             |BIOS Name      |
-:---------------------------------------|:--------------|
-RetroArch\system\fbneo\ or rom directory|neogeo.zip     |
+BIOS Folder                             |BIOS Name      |Core
+:---------------------------------------|:--------------|:---
+RetroArch\system\fbneo\ or rom directory|neogeo.zip     |FBNeo-lr
+RetroArch\system\                       |neogeo.zip     |Geolith-lr
+RetroArch\system\                       |aes.zip        |Geolith-lr
 
 </details>
 
