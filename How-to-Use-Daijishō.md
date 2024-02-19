@@ -64,6 +64,10 @@ Step|
 
 > Highlight Platform > 🖊 > Select Player bubble
 
+Step|
+:-----:|
+<img src="https://github.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/blob/main/Images/wiki/playerstartarugment1.png" width=50% height=50%>|
+
 or 
 
 > Settings > Library > Inspect players
