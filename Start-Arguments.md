@@ -237,7 +237,7 @@ arduboy - RetroArch - arduous|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atari2600 - com.explusalpha.A2600Emu|False,
+atari2600 - com.explusalpha.A2600Emu|False
 
 ```
 -n com.explusalpha.A2600Emu/com.imagine.BaseActivity
@@ -248,7 +248,7 @@ atari2600 - com.explusalpha.A2600Emu|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atari2600 - com.androidemu.atari|False,
+atari2600 - com.androidemu.atari|False
 
 ```
 -n com.androidemu.atari/.EmulatorActivity
@@ -552,7 +552,7 @@ atari7800 - RetroArch - prosystem|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-jaguar - IrataJaguar|False,
+jaguar - IrataJaguar|False
 
 ```
 -n ru.vastness.altmer.iratajaguar/ru.vastness.altmer.iratajaguar.MainActivity
@@ -798,7 +798,7 @@ atarist - RetroArch - hatari|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atomiswave - io.recompiled.redream|False,
+atomiswave - io.recompiled.redream|False
 
 ```
 -n io.recompiled.redream/.MainActivity
@@ -809,7 +809,7 @@ atomiswave - io.recompiled.redream|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atomiswave - com.reicast.emulator|False,
+atomiswave - com.reicast.emulator|False
 
 ```
 -n com.reicast.emulator/.MainActivity
@@ -820,7 +820,7 @@ atomiswave - com.reicast.emulator|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atomiswave - com.flycast.emulator|False,
+atomiswave - com.flycast.emulator|False
 
 ```
 -n com.flycast.emulator/com.reicast.emulator.MainActivity
@@ -1153,7 +1153,7 @@ coleco - RetroArch - gearcoleco|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-c64 - com.explusalpha.C64Emu|False,
+c64 - com.explusalpha.C64Emu|False
 
 ```
 -n com.explusalpha.C64Emu/com.imagine.BaseActivity
@@ -1511,7 +1511,7 @@ amiga - RetroArch - puae2021|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pet - RetroArch 64 - vice xpet|False,
+pet - RetroArch 64 - vice xpet|False
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1570,7 +1570,7 @@ pet - RetroArch - vice xpet|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-plus4 - RetroArch 64 - vice xplus4|False,
+plus4 - RetroArch 64 - vice xplus4|False
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1629,7 +1629,7 @@ plus4 - RetroArch 32 - vice xplus4|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps1 - NEO.EMU|False,
+cps1 - NEO.EMU|False
 
 ```
 -n com.explusalpha.neoemu/com.imagine.BaseActivity
@@ -1831,7 +1831,7 @@ cps1 - RetroArch - fbalpha2012_cps1|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps2 - NEO.EMU|False,
+cps2 - NEO.EMU|False
 
 ```
 -n com.explusalpha.neoemu/com.imagine.BaseActivity
@@ -2014,7 +2014,7 @@ cps2 - RetroArch - fbalpha2012_cps2|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps3 - NEO.EMU|False,
+cps3 - NEO.EMU|False
 
 ```
 -n com.explusalpha.neoemu/com.imagine.BaseActivity
@@ -2414,7 +2414,7 @@ dos - RetroArch - dosbox_core|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-dreamcast - io.recompiled.redream|False,
+dreamcast - io.recompiled.redream|False
 
 ```
 -n io.recompiled.redream/.MainActivity
@@ -2425,7 +2425,7 @@ dreamcast - io.recompiled.redream|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-dreamcast - com.reicast.emulator|False,
+dreamcast - com.reicast.emulator|False
 
 ```
 -n com.reicast.emulator/.MainActivity
@@ -2436,7 +2436,7 @@ dreamcast - com.reicast.emulator|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-dreamcast - com.flycast.emulator|False,
+dreamcast - com.flycast.emulator|False
 
 ```
 -n com.flycast.emulator/com.reicast.emulator.MainActivity
@@ -2565,7 +2565,7 @@ channelf - RetroArch - freechaf|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-fds - com.explusalpha.NesEmu|False,
+fds - com.explusalpha.NesEmu|False
 
 ```
 -n com.explusalpha.NesEmu/com.imagine.BaseActivity
@@ -2576,7 +2576,7 @@ fds - com.explusalpha.NesEmu|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-fds - com.androidemu.nes|False,
+fds - com.androidemu.nes|False
 
 ```
 -n com.androidemu.nes/.EmulatorActivity
@@ -2994,7 +2994,7 @@ gw - RetroArch - gw|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - Pizza Boy Basic|False,
+gb - Pizza Boy Basic|False
 
 ```
 -n it.dbtecno.pizzaboy/it.dbtecno.pizzaboy.MainActivity
@@ -3006,7 +3006,7 @@ gb - Pizza Boy Basic|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - Pizza Boy Pro|False,
+gb - Pizza Boy Pro|False
 
 ```
 -n it.dbtecno.pizzaboypro/it.dbtecno.pizzaboypro.MainActivity
@@ -3018,7 +3018,7 @@ gb - Pizza Boy Pro|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - SkyEmu|False,
+gb - SkyEmu|False
 
 ```
 -n com.sky.SkyEmu/.EnhancedNativeActivity
@@ -3031,7 +3031,7 @@ gb - SkyEmu|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - com.explusalpha.GbcEmu|False,
+gb - com.explusalpha.GbcEmu|False
 
 ```
 -n com.explusalpha.GbcEmu/com.imagine.BaseActivity
@@ -3043,7 +3043,7 @@ gb - com.explusalpha.GbcEmu|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - com.fastemulator.gbcfree|False,
+gb - com.fastemulator.gbcfree|False
 
 ```
 -n com.fastemulator.gbcfree/.EmulatorActivity
@@ -3054,7 +3054,7 @@ gb - com.fastemulator.gbcfree|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - com.fastemulator.gbc|False,
+gb - com.fastemulator.gbc|False
 
 ```
 -n com.fastemulator.gbc/.EmulatorActivity
@@ -3352,7 +3352,7 @@ gb - RetroArch - mesen-s|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - Pizza Boy GBA Basic|False,
+gba - Pizza Boy GBA Basic|False
 
 ```
 -n it.dbtecno.pizzaboygba/it.dbtecno.pizzaboygba.MainActivity
@@ -3364,7 +3364,7 @@ gba - Pizza Boy GBA Basic|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - Pizza Boy GBA Pro|False,
+gba - Pizza Boy GBA Pro|False
 
 ```
 -n it.dbtecno.pizzaboygbapro/it.dbtecno.pizzaboygbapro.MainActivity
@@ -3376,7 +3376,7 @@ gba - Pizza Boy GBA Pro|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - SkyEmu|False,
+gba - SkyEmu|False
 
 ```
 -n com.sky.SkyEmu/.EnhancedNativeActivity
@@ -3389,7 +3389,7 @@ gba - SkyEmu|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - com.explusalpha.GbaEmu|False,
+gba - com.explusalpha.GbaEmu|False
 
 ```
 -n com.explusalpha.GbaEmu/com.imagine.BaseActivity
@@ -3401,7 +3401,7 @@ gba - com.explusalpha.GbaEmu|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - com.fastemulator.gbafree|False,
+gba - com.fastemulator.gbafree|False
 
 ```
 -n com.fastemulator.gbafree/com.fastemulator.gba.EmulatorActivity
@@ -3412,7 +3412,7 @@ gba - com.fastemulator.gbafree|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - com.fastemulator.gba|False,
+gba - com.fastemulator.gba|False
 
 ```
 -n com.fastemulator.gba/.EmulatorActivity
@@ -3767,7 +3767,7 @@ gba - RetroArch - meteor|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gbc - Pizza Boy Basic|False,
+gbc - Pizza Boy Basic|False
 
 ```
 -n it.dbtecno.pizzaboy/it.dbtecno.pizzaboy.MainActivity
@@ -3779,7 +3779,7 @@ gbc - Pizza Boy Basic|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gbc - Pizza Boy Pro|False,
+gbc - Pizza Boy Pro|False
 
 ```
 -n it.dbtecno.pizzaboypro/it.dbtecno.pizzaboypro.MainActivity
@@ -3791,7 +3791,7 @@ gbc - Pizza Boy Pro|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gbc - SkyEmu|False,
+gbc - SkyEmu|False
 
 ```
 -n com.sky.SkyEmu/.EnhancedNativeActivity
@@ -3804,7 +3804,7 @@ gbc - SkyEmu|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gbc - com.explusalpha.GbcEmu|False,
+gbc - com.explusalpha.GbcEmu|False
 
 ```
 -n com.explusalpha.GbcEmu/com.imagine.BaseActivity
@@ -3816,7 +3816,7 @@ gbc - com.explusalpha.GbcEmu|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - com.fastemulator.gbcfree|False,
+gb - com.fastemulator.gbcfree|False
 
 ```
 -n com.fastemulator.gbcfree/.EmulatorActivity
@@ -3827,7 +3827,7 @@ gb - com.fastemulator.gbcfree|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - com.fastemulator.gbc|False,
+gb - com.fastemulator.gbc|False
 
 ```
 -n com.fastemulator.gbc/.EmulatorActivity
@@ -4125,7 +4125,7 @@ gbc - RetroArch - mesen-s|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gc - Dolphin handheld|False,
+gc - Dolphin handheld|False
 
 ```
 -n org.dolphinemu.handheld/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -4136,7 +4136,7 @@ gc - Dolphin handheld|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gc - Dolphin org.mm.jr fork|False,
+gc - Dolphin org.mm.jr fork|False
 
 ```
 -n org.mm.jr/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -4147,7 +4147,7 @@ gc - Dolphin org.mm.jr fork|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gc - Dolphin org.mm.j fork|False,
+gc - Dolphin org.mm.j fork|False
 
 ```
 -n org.mm.j/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -4158,7 +4158,7 @@ gc - Dolphin org.mm.j fork|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gc - Dolphin mmjr|False,
+gc - Dolphin mmjr|False
 
 ```
 -n org.dolphinemu.mmjr/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -4169,7 +4169,7 @@ gc - Dolphin mmjr|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gc - org.dolphinemu.dolphinemu|False,
+gc - org.dolphinemu.dolphinemu|False
 
 ```
 -n org.dolphinemu.dolphinemu/.ui.main.MainActivity
@@ -4180,7 +4180,7 @@ gc - org.dolphinemu.dolphinemu|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gc - Dolphin mmjr3|False,
+gc - Dolphin mmjr3|False
 
 ```
 -n org.dolphinemu.mmjr3/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -4191,7 +4191,7 @@ gc - Dolphin mmjr3|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gc - Dolphin Ishiiruka|False,
+gc - Dolphin Ishiiruka|False
 
 ```
 -n org.dolphin.ishiirukadark/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -4263,7 +4263,7 @@ intellivision - RetroArch - freeintv|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-j2me - ru.playsoftware.j2meloader|False,
+j2me - ru.playsoftware.j2meloader|False
 
 ```
 -n ru.playsoftware.j2meloader/ru.playsoftware.j2meloader.MainActivity
@@ -4451,7 +4451,7 @@ odyssey2 - RetroArch - o2em|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-mame - com.seleuco.mame4droid|False,
+mame - com.seleuco.mame4droid|False
 
 ```
 -n com.seleuco.mame4droid/.MAME4droid
@@ -4464,7 +4464,7 @@ mame - com.seleuco.mame4droid|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-mame - com.seleuco.mame4droid 2024|False,
+mame - com.seleuco.mame4droid 2024|False
 
 ```
 -n com.seleuco.mame4d2024/com.seleuco.mame4droid.MAME4droid
@@ -4880,7 +4880,7 @@ megaduck - RetroArch - sameduck|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-msx - com.explusalpha.MsxEmu|False,
+msx - com.explusalpha.MsxEmu|False
 
 ```
 -n com.explusalpha.MsxEmu/com.imagine.BaseActivity
@@ -4978,7 +4978,7 @@ msx - RetroArch - bluemsx|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-neogeo - NEO.EMU|False,
+neogeo - NEO.EMU|False
 
 ```
 -n com.explusalpha.NeoEmu/com.imagine.BaseActivity
@@ -5278,7 +5278,7 @@ neogeocd - RetroArch - fbneo|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-ngp - NGP.EMU|False,
+ngp - NGP.EMU|False
 
 ```
 -n com.explusalpha.NgpEmu/com.imagine.BaseActivity
@@ -5405,7 +5405,7 @@ ngp - RetroArch - RACE|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-ngpc - NGP.EMU|False,
+ngpc - NGP.EMU|False
 
 ```
 -n com.explusalpha.NgpEmu/com.imagine.BaseActivity
@@ -5531,7 +5531,7 @@ ngpc - RetroArch - RACE|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-3ds - Citra Nightly|False,
+3ds - Citra Nightly|False
 
 ```
 -n org.citra.citra_emu/org.citra.citra_emu.activities.EmulationActivity
@@ -5544,7 +5544,7 @@ Name                      |Kill process|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-3ds - Citra Canary|False,
+3ds - Citra Canary|False
 
 ```
 -n org.citra.citra_emu.canary/org.citra.citra_emu.activities.EmulationActivity
@@ -5557,7 +5557,7 @@ Name                      |Kill process|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-3ds - org.citra.emu - antutu|False,
+3ds - org.citra.emu - antutu|False
 
 ```
 -n com.antutu.ABenchMark/org.citra.emu.ui.EmulationActivity
@@ -5570,7 +5570,7 @@ Name                      |Kill process|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-3ds - org.citra.emu - storage access antutu|False,
+3ds - org.citra.emu - storage access antutu|False
 
 ```
 -n com.antutu.ABenchMark/org.citra.emu.ui.EmulationActivity
@@ -5583,7 +5583,7 @@ Name                      |Kill process|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-3ds - org.citra.emu|False,
+3ds - org.citra.emu|False
 
 ```
 -n org.citra.emu/org.citra.emu.ui.EmulationActivity
@@ -5596,7 +5596,7 @@ Name                      |Kill process|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-3ds - org.citra.citra_emu|False,
+3ds - org.citra.citra_emu|False
 
 ```
 -n org.citra.citra_emu/org.citra.citra_emu.ui.EmulationActivity
@@ -5737,7 +5737,7 @@ Name                      |Kill process|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-n64 - org.mupen64plusae.v3.fzurita|False,
+n64 - org.mupen64plusae.v3.fzurita|False
 
 ```
 -n org.mupen64plusae.v3.fzurita/paulscode.android.mupen64plusae.SplashActivity
@@ -5748,7 +5748,7 @@ n64 - org.mupen64plusae.v3.fzurita|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-n64 - org.mupen64plusae.v3.alpha|False,
+n64 - org.mupen64plusae.v3.alpha|False
 
 ```
 -n org.mupen64plusae.v3.alpha/paulscode.android.mupen64plusae.SplashActivity
@@ -5759,7 +5759,7 @@ n64 - org.mupen64plusae.v3.alpha|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-n64 - org.mupen64plusae.v3.fzurita.pro|False,
+n64 - org.mupen64plusae.v3.fzurita.pro|False
 
 ```
 -n org.mupen64plusae.v3.fzurita.pro/paulscode.android.mupen64plusae.SplashActivity
@@ -5770,7 +5770,7 @@ n64 - org.mupen64plusae.v3.fzurita.pro|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-n64 - paulscode.android.mupen64plusae|False,
+n64 - paulscode.android.mupen64plusae|False
 
 ```
 -n paulscode.android.mupen64plusae/.MainActivity
@@ -5954,7 +5954,7 @@ n64 - RetroArch - parallel_n64|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nds - Drastic|False,
+nds - Drastic|False
 
 ```
 -n com.dsemu.drastic/.DraSticActivity
@@ -6207,7 +6207,7 @@ nds - RetroArch - desmume2015|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nes - com.explusalpha.NesEmu|False,
+nes - com.explusalpha.NesEmu|False
 
 ```
 -n com.explusalpha.NesEmu/com.imagine.BaseActivity
@@ -6219,7 +6219,7 @@ nes - com.explusalpha.NesEmu|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nes - com.androidemu.nes|False,
+nes - com.androidemu.nes|False
 
 ```
 -n com.androidemu.nes/.EmulatorActivity
@@ -6517,7 +6517,7 @@ nes - RetroArch - bnes|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - com.explusalpha.Snes9xPlus|False,
+satellaview - com.explusalpha.Snes9xPlus|False
 
 ```
 -n com.explusalpha.Snes9xPlus/com.imagine.BaseActivity
@@ -7044,7 +7044,7 @@ satellaview - RetroArch - mesen-s|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-switch - Skyline|False,
+switch - Skyline|False
 
 ```
 -n skyline.emu/emu.skyline.EmulationActivity
@@ -7055,7 +7055,7 @@ switch - Skyline|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-switch - Strato|False,
+switch - Strato|False
 
 ```
 -n strato.yosho/emu.skyline.EmulationActivity
@@ -7066,7 +7066,7 @@ switch - Strato|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-switch - Yuzu|False,
+switch - Yuzu|False
 
 ```
 -n org.yuzu.yuzu_emu/org.yuzu.yuzu_emu.activities.EmulationActivity
@@ -7077,7 +7077,7 @@ switch - Yuzu|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-switch - Yuzu (early access)|False,
+switch - Yuzu (early access)|False
 
 ```
 -n org.yuzu.yuzu_emu.ea/org.yuzu.yuzu_emu.activities.EmulationActivity
@@ -7090,7 +7090,7 @@ switch - Yuzu (early access)|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gc - Dolphin handheld|False,
+gc - Dolphin handheld|False
 
 ```
 -n org.dolphinemu.handheld/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -7101,7 +7101,7 @@ gc - Dolphin handheld|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wii - Dolphin org.mm.jr fork|False,
+wii - Dolphin org.mm.jr fork|False
 
 ```
 -n org.mm.jr/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -7112,7 +7112,7 @@ wii - Dolphin org.mm.jr fork|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wii - Dolphin org.mm.j fork|False,
+wii - Dolphin org.mm.j fork|False
 
 ```
 -n org.mm.j/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -7123,7 +7123,7 @@ wii - Dolphin org.mm.j fork|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wii - Dolphin mmjr|False,
+wii - Dolphin mmjr|False
 
 ```
 -n org.dolphinemu.mmjr/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -7134,7 +7134,7 @@ wii - Dolphin mmjr|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wii - org.dolphinemu.dolphinemu|False,
+wii - org.dolphinemu.dolphinemu|False
 
 ```
 -n org.dolphinemu.dolphinemu/.ui.main.MainActivity
@@ -7145,7 +7145,7 @@ wii - org.dolphinemu.dolphinemu|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wii - Dolphin mmjr3|False,
+wii - Dolphin mmjr3|False
 
 ```
 -n org.dolphinemu.mmjr3/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -7156,7 +7156,7 @@ wii - Dolphin mmjr3|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wii - Dolphin Ishiiruka|False,
+wii - Dolphin Ishiiruka|False
 
 ```
 -n org.dolphin.ishiirukadark/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -7169,7 +7169,7 @@ wii - Dolphin Ishiiruka|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wiiware - Dolphin handheld|False,
+wiiware - Dolphin handheld|False
 
 ```
 -n org.dolphinemu.handheld/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -7180,7 +7180,7 @@ wiiware - Dolphin handheld|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wiiware - Dolphin org.mm.jr fork|False,
+wiiware - Dolphin org.mm.jr fork|False
 
 ```
 -n org.mm.jr/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -7191,7 +7191,7 @@ wiiware - Dolphin org.mm.jr fork|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wiiware - Dolphin org.mm.j fork|False,
+wiiware - Dolphin org.mm.j fork|False
 
 ```
 -n org.mm.j/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -7202,7 +7202,7 @@ wiiware - Dolphin org.mm.j fork|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wiiware - Dolphin mmjr|False,
+wiiware - Dolphin mmjr|False
 
 ```
 -n org.dolphinemu.mmjr/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -7213,7 +7213,7 @@ wiiware - Dolphin mmjr|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wiiware - org.dolphinemu.dolphinemu|False,
+wiiware - org.dolphinemu.dolphinemu|False
 
 ```
 -n org.dolphinemu.dolphinemu/.ui.main.MainActivity
@@ -7224,7 +7224,7 @@ wiiware - org.dolphinemu.dolphinemu|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wiiware - Dolphin mmjr3|False,
+wiiware - Dolphin mmjr3|False
 
 ```
 -n org.dolphinemu.mmjr3/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -7235,7 +7235,7 @@ wiiware - Dolphin mmjr3|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wiiware - Dolphin Ishiiruka|False,
+wiiware - Dolphin Ishiiruka|False
 
 ```
 -n org.dolphin.ishiirukadark/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -7745,7 +7745,7 @@ pico8 - RetroArch - retro8|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psp - PPSSPP|False,
+psp - PPSSPP|False
 
 ```
 -n org.ppsspp.ppsspp/.PpssppActivity
@@ -7759,7 +7759,7 @@ psp - PPSSPP|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psp - PPSSPP Gold|False,
+psp - PPSSPP Gold|False
 
 ```
 -n org.ppsspp.ppssppgold/org.ppsspp.ppsspp.PpssppActivity
@@ -7832,7 +7832,7 @@ psp - RetroArch - ppsspp|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pspminis - PPSSPP|False,
+pspminis - PPSSPP|False
 
 ```
 -n org.ppsspp.ppsspp/.PpssppActivity
@@ -7846,7 +7846,7 @@ pspminis - PPSSPP|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pspminis - PPSSPP Gold|False,
+pspminis - PPSSPP Gold|False
 
 ```
 -n org.ppsspp.ppssppgold/org.ppsspp.ppsspp.PpssppActivity
@@ -8369,7 +8369,7 @@ sega32x - RetroArch - picodrive|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-segacd - com.explusalpha.MdEmu|False,
+segacd - com.explusalpha.MdEmu|False
 
 ```
 -n com.explusalpha.MdEmu/com.imagine.BaseActivity
@@ -8553,7 +8553,7 @@ segacd - RetroArch - picodrive|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gamegear - com.androidemu.gg|False,
+gamegear - com.androidemu.gg|False
 
 ```
 -n com.androidemu.gg/.EmulatorActivity
@@ -8566,7 +8566,7 @@ gamegear - com.androidemu.gg|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gamegear - MasterGear|False,
+gamegear - MasterGear|False
 
 ```
 -n com.fms.mg/com.fms.emulib.MainActivity
@@ -8867,7 +8867,7 @@ gamegear - RetroArch - gearsystem|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-genesis - com.explusalpha.MdEmu|False,
+genesis - com.explusalpha.MdEmu|False
 
 ```
 -n com.explusalpha.MdEmu/com.imagine.BaseActivity
@@ -8879,7 +8879,7 @@ genesis - com.explusalpha.MdEmu|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-genesis - com.androidemu.gens|False,
+genesis - com.androidemu.gens|False
 
 ```
 -n com.androidemu.gens/.EmulatorActivity
@@ -9179,7 +9179,7 @@ genesismsu - RetroArch - genesis_plus_gx_wide|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-master - com.explusalpha.MdEmu|False,
+master - com.explusalpha.MdEmu|False
 
 ```
 -n com.explusalpha.MdEmu/com.imagine.BaseActivity
@@ -9478,7 +9478,7 @@ master - RetroArch - gearsystem|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-naomi - com.flycast.emulator|False,
+naomi - com.flycast.emulator|False
 
 ```
 -n com.flycast.emulator/com.reicast.emulator.MainActivity
@@ -9607,7 +9607,7 @@ pico - RetroArch - picodrive|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-saturn - YabaSanshiro 2 Pro|False,
+saturn - YabaSanshiro 2 Pro|False
 
 ```
 -n org.devmiyax.yabasanshioro2.pro/org.uoyabause.android.Yabause
@@ -9621,7 +9621,7 @@ saturn - YabaSanshiro 2 Pro|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-saturn - YabaSanshiro 2|False,
+saturn - YabaSanshiro 2|False
 
 ```
 -n org.devmiyax.yabasanshioro2/org.uoyabause.android.Yabause
@@ -9635,7 +9635,7 @@ saturn - YabaSanshiro 2|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-saturn - YabaSanshiro Pro|False,
+saturn - YabaSanshiro Pro|False
 
 ```
 -n org.uoyabause.android.pro/org.uoyabause.android.Yabause
@@ -9649,7 +9649,7 @@ saturn - YabaSanshiro Pro|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-saturn - YabaSanshiro|False,
+saturn - YabaSanshiro|False
 
 ```
 -n org.uoyabause.android/org.uoyabause.android.Yabause
@@ -9663,7 +9663,7 @@ saturn - YabaSanshiro|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-saturn - Saturn.EMU|False,
+saturn - Saturn.EMU|False
 
 ```
 -n com.explusalpha.SaturnEmu/com.imagine.BaseActivity
@@ -10080,7 +10080,7 @@ x68000 - RetroArch - px68k|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psx - Duckstation|False,
+psx - Duckstation|False
 
 ```
 -n com.github.stenzek.duckstation/.EmulationActivity
@@ -10093,7 +10093,7 @@ psx - Duckstation|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psx - Duckstation (Legacy)|False,
+psx - Duckstation (Legacy)|False
 
 ```
 -n com.github.stenzek.duckstation/.EmulationActivity
@@ -10106,7 +10106,7 @@ psx - Duckstation (Legacy)|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psx - FPse|False,
+psx - FPse|False
 
 ```
 -n com.emulator.fpse/.Main 
@@ -10119,7 +10119,7 @@ psx - FPse|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psx - FPse64|False,
+psx - FPse64|False
 
 ```
 -n com.emulator.fpse64/.Main 
@@ -10132,7 +10132,7 @@ psx - FPse64|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psx - ePSXe|False,
+psx - ePSXe|False
 
 ```
 -n com.epsxe.ePSXe/.ePSXe 
@@ -10493,7 +10493,7 @@ ps2 - RetroArch - play|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-supergrafx - com.PceEmu|False,
+supergrafx - com.PceEmu|False
 
 ```
 -n com.PceEmu/com.imagine.BaseActivity
@@ -10620,7 +10620,7 @@ supergrafx - RetroArch - mednafen_supergrafx|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - com.explusalpha.Snes9xPlus|False,
+snes - com.explusalpha.Snes9xPlus|False
 
 ```
 -n com.explusalpha.Snes9xPlus/com.imagine.BaseActivity
@@ -11717,7 +11717,7 @@ snes - RetroArch - mesen-s|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snesmsu1 - com.explusalpha.Snes9xPlus|False,
+snesmsu1 - com.explusalpha.Snes9xPlus|False
 
 ```
 -n com.explusalpha.Snes9xPlus/com.imagine.BaseActivity
@@ -12018,7 +12018,7 @@ tic80 - RetroArch - tic80|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-tg16 - com.PceEmu|False,
+tg16 - com.PceEmu|False
 
 ```
 -n com.PceEmu/com.imagine.BaseActivity
@@ -12146,7 +12146,7 @@ tg16 - RetroArch - mednafen_pce|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-tgcd - com.PceEmu|False,
+tgcd - com.PceEmu|False
 
 ```
 -n com.PceEmu/com.imagine.BaseActivity
@@ -12477,7 +12477,7 @@ videos - RetroArch - ffmpeg|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-virtualboy - vvs|False,
+virtualboy - vvs|False
 
 ```
 -n com.simongellis.vvb/com.simongellis.vvb.MainActivity
@@ -12606,7 +12606,7 @@ wasm4 - RetroArch - wasm4|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-supervision - Retroarch 64 - Potator|False,
+supervision - Retroarch 64 - Potator|False
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12625,7 +12625,7 @@ supervision - Retroarch 64 - Potator|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-supervision - Retroarch 32 - Potator|False,
+supervision - Retroarch 32 - Potator|False
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12644,7 +12644,7 @@ supervision - Retroarch 32 - Potator|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-supervision - Retroarch - Potator|False,
+supervision - Retroarch - Potator|False
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12665,7 +12665,7 @@ supervision - Retroarch - Potator|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-ws - Retroarch 64 - Beetle Cygne|False,
+ws - Retroarch 64 - Beetle Cygne|False
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12684,7 +12684,7 @@ ws - Retroarch 64 - Beetle Cygne|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-ws - Retroarch 32 - Beetle Cygne|False,
+ws - Retroarch 32 - Beetle Cygne|False
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12703,7 +12703,7 @@ ws - Retroarch 32 - Beetle Cygne|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-ws - Retroarch - Beetle Cygne|False,
+ws - Retroarch - Beetle Cygne|False
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12724,7 +12724,7 @@ ws - Retroarch - Beetle Cygne|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wsc - Retroarch 64 - Beetle Cygne|False,
+wsc - Retroarch 64 - Beetle Cygne|False
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12743,7 +12743,7 @@ wsc - Retroarch 64 - Beetle Cygne|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wsc - Retroarch 32 - Beetle Cygne|False,
+wsc - Retroarch 32 - Beetle Cygne|False
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12762,7 +12762,7 @@ wsc - Retroarch 32 - Beetle Cygne|False,
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wsc - Retroarch - Beetle Cygne|False,
+wsc - Retroarch - Beetle Cygne|False
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
