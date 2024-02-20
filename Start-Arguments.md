@@ -57,7 +57,7 @@ Name                      |Kill process|
 --activity-clear-top
 ```
 
-# AmstradCPC
+# Amstrad CPC
 
 
 Name                      |Kill process|
@@ -232,7 +232,7 @@ arduboy - RetroArch - arduous|True
 --activity-clear-top
 ```
 
-# Atari2600
+# Atari 2600
 
 
 Name                      |Kill process|
@@ -372,7 +372,7 @@ atari2600 - RetroArch - stella|True
 --activity-clear-top
 ```
 
-# Atari5200
+# Atari 5200
 
 
 Name                      |Kill process|
@@ -488,7 +488,7 @@ atari5200 - RetroArch - a5200|True
 --activity-clear-top
 ```
 
-# Atari7800
+# Atari 7800
 
 
 Name                      |Kill process|
@@ -547,7 +547,7 @@ atari7800 - RetroArch - prosystem|True
 --activity-clear-top
 ```
 
-# AtariJaguar
+# Atari Jaguar
 
 
 Name                      |Kill process|
@@ -618,7 +618,7 @@ jaguar - RetroArch - Virtual Jaguar|True
 --activity-clear-top
 ```
 
-# AtariLynx
+# Atari Lynx
 
 
 Name                      |Kill process|
@@ -734,7 +734,7 @@ lynx - RetroArch - handy|True
 --activity-clear-top
 ```
 
-# AtariST
+# Atari ST
 
 
 Name                      |Kill process|
@@ -885,7 +885,7 @@ atomiswave - RetroArch - flycast|True
 --activity-clear-top
 ```
 
-# CannonballOutRunEngine
+# Cannonball OutRun Engine
 
 
 Name                      |Kill process|
@@ -944,7 +944,7 @@ cannonball - RetroArch - cannonball|True
 --activity-clear-top
 ```
 
-# CaveStoryGameEngine
+# CaveStory Game Engine
 
 
 Name                      |Kill process|
@@ -1148,7 +1148,7 @@ coleco - RetroArch - gearcoleco|True
 --activity-clear-top
 ```
 
-# Commodore64
+# Commodore 64
 
 
 Name                      |Kill process|
@@ -1390,7 +1390,7 @@ c64 - RetroArch - vice_x64sc|True
 --activity-clear-top
 ```
 
-# CommodoreAmiga
+# Commodore Amiga
 
 
 Name                      |Kill process|
@@ -1506,7 +1506,7 @@ amiga - RetroArch - puae2021|True
 --activity-clear-top
 ```
 
-# CommodorePET
+# Commodore PET
 
 
 Name                      |Kill process|
@@ -1565,7 +1565,7 @@ pet - RetroArch - vice xpet|True
 --activity-clear-top
 ```
 
-# CommodorePlus4
+# Commodore Plus4
 
 
 Name                      |Kill process|
@@ -2192,7 +2192,7 @@ cps3 - RetroArch - fbalpha2012_cps3|True
 --activity-clear-top
 ```
 
-# DOOMGameEngine
+# DOOM Game Engine
 
 
 Name                      |Kill process|
@@ -2501,7 +2501,7 @@ dreamcast - RetroArch - flycast|True
 --activity-clear-top
 ```
 
-# FairchildChannelF
+# Fairchild ChannelF
 
 
 Name                      |Kill process|
@@ -2560,7 +2560,7 @@ channelf - RetroArch - freechaf|True
 --activity-clear-top
 ```
 
-# FamicomDiskSystem
+# Famicom Disk System
 
 
 Name                      |Kill process|
@@ -2755,7 +2755,7 @@ fds - RetroArch - mesen|True
 --activity-clear-top
 ```
 
-# FinalBurnNeo
+# Final Burn Neo
 
 
 Name                      |Kill process|
@@ -2871,7 +2871,7 @@ fbneo - RetroArch - fbalpha 2012|True
 --activity-clear-top
 ```
 
-# FlashbackGameEngine
+# Flashback Game Engine
 
 
 Name                      |Kill process|
@@ -2930,7 +2930,7 @@ flashback - RetroArch - reminiscence|True
 --activity-clear-top
 ```
 
-# Game&Watch
+# Game & Watch
 
 
 Name                      |Kill process|
@@ -2989,7 +2989,7 @@ gw - RetroArch - gw|True
 --activity-clear-top
 ```
 
-# GameBoy
+# Game Boy
 
 
 Name                      |Kill process|
@@ -3347,7 +3347,7 @@ gb - RetroArch - mesen-s|True
 --activity-clear-top
 ```
 
-# GameBoyAdvance
+# Game Boy Advance
 
 
 Name                      |Kill process|
@@ -3762,7 +3762,7 @@ gba - RetroArch - meteor|True
 --activity-clear-top
 ```
 
-# GameBoyColor
+# Game Boy Color
 
 
 Name                      |Kill process|
@@ -4199,8 +4199,6 @@ gc - Dolphin Ishiiruka|False,
 -e AutoStartFile {file.path}
 ```
 
-# index
-
 # Intellivision
 
 
@@ -4330,7 +4328,7 @@ j2me - RetroArch - squirreljme|True
 --activity-clear-top
 ```
 
-# LowResNX
+# LowRes NX
 
 
 Name                      |Kill process|
@@ -4389,7 +4387,7 @@ lowresnx - RetroArch - lowresnx|True
 --activity-clear-top
 ```
 
-# MagnavoxOdyssey2
+# Magnavox Odyssey 2
 
 
 Name                      |Kill process|
@@ -5159,7 +5157,7 @@ neogeo - RetroArch - geolith|True
 --activity-clear-top
 ```
 
-# NeoGeoCD
+# NeoGeo CD
 
 
 Name                      |Kill process|
@@ -5275,7 +5273,7 @@ neogeocd - RetroArch - fbneo|True
 --activity-clear-top
 ```
 
-# NeoGeoPocket
+# NeoGeo Pocket
 
 
 Name                      |Kill process|
@@ -5402,7 +5400,7 @@ ngp - RetroArch - RACE|True
 --activity-clear-top
 ```
 
-# NeoGeoPocketColor
+# NeoGeo Pocket Color
 
 
 Name                      |Kill process|
@@ -5528,7 +5526,7 @@ ngpc - RetroArch - RACE|True
 --activity-clear-top
 ```
 
-# Nintendo3DS
+# Nintendo 3DS
 
 
 Name                      |Kill process|
@@ -5734,7 +5732,7 @@ Name                      |Kill process|
 --activity-clear-top
 ```
 
-# Nintendo64
+# Nintendo 64
 
 
 Name                      |Kill process|
@@ -5951,7 +5949,7 @@ n64 - RetroArch - parallel_n64|True
 --activity-clear-top
 ```
 
-# NintendoDS
+# Nintendo DS
 
 
 Name                      |Kill process|
@@ -6204,7 +6202,7 @@ nds - RetroArch - desmume2015|True
 --activity-clear-top
 ```
 
-# NintendoEntertainmentSystem
+# Nintendo Entertainment System
 
 
 Name                      |Kill process|
@@ -6514,7 +6512,7 @@ nes - RetroArch - bnes|True
 --activity-clear-top
 ```
 
-# NintendoSatellaview
+# Nintendo Satellaview
 
 
 Name                      |Kill process|
@@ -7041,7 +7039,7 @@ satellaview - RetroArch - mesen-s|True
 --activity-clear-top
 ```
 
-# NintendoSwitch
+# Nintendo Switch
 
 
 Name                      |Kill process|
@@ -7087,7 +7085,7 @@ switch - Yuzu (early access)|False,
 -d {file.uri}
 ```
 
-# NintendoWii
+# Nintendo Wii
 
 
 Name                      |Kill process|
@@ -7166,7 +7164,7 @@ wii - Dolphin Ishiiruka|False,
 -e AutoStartFile {file.path}
 ```
 
-# NintendoWiiWare
+# Nintendo WiiWare
 
 
 Name                      |Kill process|
@@ -7538,7 +7536,7 @@ pcfx - Retroarch - beetle pcfx|True
 --activity-clear-top
 ```
 
-# PhilipsCDi
+# Philips CDi
 
 
 Name                      |Kill process|
@@ -7597,7 +7595,7 @@ cdi - Retroarch - same_cdi|True
 --activity-clear-top
 ```
 
-# PhilipsVideopacG7400
+# Philips Videopac G7400
 
 
 Name                      |Kill process|
@@ -7742,7 +7740,7 @@ pico8 - RetroArch - retro8|True
 --activity-clear-top
 ```
 
-# PlayStationPortable
+# PlayStation Portable
 
 
 Name                      |Kill process|
@@ -7829,7 +7827,7 @@ psp - RetroArch - ppsspp|True
 --activity-clear-top
 ```
 
-# PlayStationPortableMinis
+# PlayStation Portable Minis
 
 
 Name                      |Kill process|
@@ -7916,7 +7914,7 @@ pspminis - RetroArch - ppsspp|True
 --activity-clear-top
 ```
 
-# PokemonMini
+# Pokemon Mini
 
 
 Name                      |Kill process|
@@ -8019,7 +8017,7 @@ quake - RetroArch - tyrquake|True
 --activity-clear-top
 ```
 
-# QuakeII
+# Quake II
 
 
 Name                      |Kill process|
@@ -8307,7 +8305,7 @@ scummvm - RetroArch - scummvm|True
 --activity-clear-top
 ```
 
-# Sega32X
+# Sega 32X
 
 
 Name                      |Kill process|
@@ -8366,7 +8364,7 @@ sega32x - RetroArch - picodrive|True
 --activity-clear-top
 ```
 
-# SegaCD
+# Sega CD
 
 
 Name                      |Kill process|
@@ -8550,7 +8548,7 @@ segacd - RetroArch - picodrive|True
 --activity-clear-top
 ```
 
-# SegaGameGear
+# Sega Game Gear
 
 
 Name                      |Kill process|
@@ -8864,7 +8862,7 @@ gamegear - RetroArch - gearsystem|True
 --activity-clear-top
 ```
 
-# SegaGenesis
+# Sega Genesis
 
 
 Name                      |Kill process|
@@ -9060,7 +9058,7 @@ genesis - RetroArch - picodrive|True
 --activity-clear-top
 ```
 
-# SegaGenesisMSU
+# Sega Genesis MSU
 
 
 Name                      |Kill process|
@@ -9176,7 +9174,7 @@ genesismsu - RetroArch - genesis_plus_gx_wide|True
 --activity-clear-top
 ```
 
-# SegaMasterSystem
+# Sega Master System
 
 
 Name                      |Kill process|
@@ -9475,7 +9473,7 @@ master - RetroArch - gearsystem|True
 --activity-clear-top
 ```
 
-# SegaNAOMI
+# Sega NAOMI
 
 
 Name                      |Kill process|
@@ -9545,7 +9543,7 @@ naomi - RetroArch - flycast|True
 --activity-clear-top
 ```
 
-# SegaPico
+# Sega Pico
 
 
 Name                      |Kill process|
@@ -9604,7 +9602,7 @@ pico - RetroArch - picodrive|True
 --activity-clear-top
 ```
 
-# SegaSaturn
+# Sega Saturn
 
 
 Name                      |Kill process|
@@ -9843,7 +9841,7 @@ saturn - RetroArch - yabause|True
 --activity-clear-top
 ```
 
-# SegaSG1000
+# Sega SG1000
 
 
 Name                      |Kill process|
@@ -9959,7 +9957,7 @@ sg1000 - RetroArch - bluemsx|True
 --activity-clear-top
 ```
 
-# SharpX1
+# Sharp X1
 
 
 Name                      |Kill process|
@@ -10018,7 +10016,7 @@ x1 - RetroArch - x1|True
 --activity-clear-top
 ```
 
-# SharpX68000
+# Sharp X68000
 
 
 Name                      |Kill process|
@@ -10077,7 +10075,7 @@ x68000 - RetroArch - px68k|True
 --activity-clear-top
 ```
 
-# SonyPlayStation
+# Sony PlayStation
 
 
 Name                      |Kill process|
@@ -10405,7 +10403,7 @@ psx - RetroArch - swanstation|True
 --activity-clear-top
 ```
 
-# SonyPlayStation2
+# Sony PlayStation 2
 
 
 Name                      |Kill process|
@@ -10617,7 +10615,7 @@ supergrafx - RetroArch - mednafen_supergrafx|True
 --activity-clear-top
 ```
 
-# SuperNintendoEntertainmentSystem
+# Super Nintendo Entertainment System
 
 
 Name                      |Kill process|
@@ -11714,7 +11712,7 @@ snes - RetroArch - mesen-s|True
 --activity-clear-top
 ```
 
-# SuperNintendoEntertainmentSystemMSU1
+# Super Nintendo Entertainment System MSU1
 
 
 Name                      |Kill process|
@@ -12015,7 +12013,7 @@ tic80 - RetroArch - tic80|True
 --activity-clear-top
 ```
 
-# TurboGrafx16
+# TurboGrafx 16
 
 
 Name                      |Kill process|
@@ -12143,7 +12141,7 @@ tg16 - RetroArch - mednafen_pce|True
 --activity-clear-top
 ```
 
-# TurboGrafxCD
+# TurboGrafx CD
 
 
 Name                      |Kill process|
@@ -12389,7 +12387,7 @@ vectrex - RetroArch - vecx|True
 --activity-clear-top
 ```
 
-# VideoPlayer
+# Video Player
 
 
 Name                      |Kill process|
@@ -12474,7 +12472,7 @@ videos - RetroArch - ffmpeg|True
 --activity-clear-top
 ```
 
-# VirtualBoy
+# Virtual Boy
 
 
 Name                      |Kill process|
@@ -12603,7 +12601,7 @@ wasm4 - RetroArch - wasm4|True
 --activity-clear-top
 ```
 
-# WataraSupervision
+# Watara Supervision
 
 
 Name                      |Kill process|
@@ -12721,7 +12719,7 @@ ws - Retroarch - Beetle Cygne|False,
 --activity-clear-top
 ```
 
-# WonderSwanColor
+# WonderSwan Color
 
 
 Name                      |Kill process|
@@ -12839,7 +12837,7 @@ zx81 - RetroArch - 81|True
 --activity-clear-top
 ```
 
-# ZXSpectrum
+# ZX Spectrum
 
 
 Name                      |Kill process|
