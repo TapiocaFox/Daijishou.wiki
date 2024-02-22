@@ -12842,7 +12842,7 @@ zx81 - RetroArch - 81|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-zxspectrum - RetroArch 64 - fuse_libretro_android|True
+zxspectrum - RetroArch 64 - fuse|True
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12861,7 +12861,7 @@ zxspectrum - RetroArch 64 - fuse_libretro_android|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-zxspectrum - RetroArch 32 - fuse_libretro_android|True
+zxspectrum - RetroArch 32 - fuse|True
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12880,7 +12880,7 @@ zxspectrum - RetroArch 32 - fuse_libretro_android|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-zxspectrum - RetroArch - fuse_libretro_android|True
+zxspectrum - RetroArch - fuse|True
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12894,4 +12894,52 @@ zxspectrum - RetroArch - fuse_libretro_android|True
 -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
 --activity-clear-task
 --activity-clear-top
+```
+
+# Test Platforms
+
+## Magic DosBox
+
+Name                      |Kill process|DPT
+:-------------------------|:-----------|:--
+Magic DosBox Lite|True|True
+
+```
+-n bruenor.magicbox.free/bruenor.magicbox.free.uiGameStarterActivity
+-e intent_msg1 {tags.game_id}
+```
+
+Name                      |Kill process|DPT
+:-------------------------|:-----------|:--
+Magic DosBox|True|True
+
+```
+-n bruenor.magicbox/bruenor.magicbox.uiGameStarterActivity
+-e intent_msg1 {tags.game_id}
+```
+
+## Moonlight Game Streaming
+
+Name                      |Kill process|DPT
+:-------------------------|:-----------|:--
+moonlight|True|True
+
+```
+-n com.limelight/com.limelight.ShortcutTrampoline
+--user 0
+--es UUID UUIDHERE
+--es Name PCNAMEHERE
+--es AppId {tags.moonlight_id}
+```
+
+## PlayStation Vita
+
+Name                      |Kill process|DPT
+:-------------------------|:-----------|:--
+vita - vita3k|False|True
+
+```
+-n org.vita3k.emulator/org.vita3k.emulator.Emulator 
+--esa AppStartParameters 
+-r {tags.vita_game_id}
 ```
