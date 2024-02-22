@@ -12900,7 +12900,7 @@ zxspectrum - RetroArch - fuse|True
 
 ## Magic DosBox
 
-Name                      |Kill process|DPT
+Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
 :-------------------------|:-----------|:--
 Magic DosBox Lite|True|True
 
@@ -12909,7 +12909,7 @@ Magic DosBox Lite|True|True
 -e intent_msg1 {tags.game_id}
 ```
 
-Name                      |Kill process|DPT
+Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
 :-------------------------|:-----------|:--
 Magic DosBox|True|True
 
@@ -12920,7 +12920,7 @@ Magic DosBox|True|True
 
 ## Moonlight Game Streaming
 
-Name                      |Kill process|DPT
+Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
 :-------------------------|:-----------|:--
 moonlight|True|True
 
@@ -12934,7 +12934,7 @@ moonlight|True|True
 
 ## PlayStation Vita
 
-Name                      |Kill process|DPT
+Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
 :-------------------------|:-----------|:--
 vita - vita3k|False|True
 
