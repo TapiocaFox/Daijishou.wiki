@@ -3,7 +3,8 @@
 * This list might be incomplete
 * Player = Emulator
 * `lr` = RetroArch core
-* Some BIOS are optional but are preferred to be used with Player
+* Some BIOS are optional but are generally recommended to be used with the Player
+* For [Start Arguments](https://github.com/TapiocaFox/Daijishou/wiki/Start-Arguments)
 
 ## RetroArch
 
@@ -839,12 +840,21 @@ Dolphin MMJR3                    |❌           |N/A|[Mirror](https://raw.github
 
 Player                           |BIOS Required|Download      |Mirror|File Extension
 :--------------------------------|:------------|:-------------|:-----|:-------------
-Dolphin (Official)               |❌           |[Google Play](https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu)|[Official](https://dolphin-emu.org/download/)|.iso, .gcm, .rvz, .wbfs
-Dolphin for Handheld (Retroid)   |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin_for_Handheld.apk)|.iso, .gcm, .rvz, .wbfs
-Dolphin org.mm.jr (MMJR)         |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin.MMJR.v11505.apk)|.iso, .gcm, .rvz, .wbfs
-Dolphin org.mm.j (MMJ - weihuoya)|❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin_5.0-9494_MMJ.apk)|.iso, .gcm, .rvz, .wbfs
-Dolphin MMJR (MMJR2)             |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MMJR.v2.0-15993.apk)|.iso, .gcm, .rvz, .wbfs
-Dolphin MMJR3                    |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MMJR.v3.0-19074.apk)|.iso, .gcm, .rvz, .wbfs
+Dolphin (Official)               |❌           |[Google Play](https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu)|[Official](https://dolphin-emu.org/download/)|.gcm, .iso, .rvz, .wbfs
+Dolphin for Handheld (Retroid)   |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin_for_Handheld.apk)|.gcm, .iso, .rvz, .wbfs
+Dolphin org.mm.jr (MMJR)         |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin.MMJR.v11505.apk)|.gcm, .iso, .rvz, .wbfs
+Dolphin org.mm.j (MMJ - weihuoya)|❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin_5.0-9494_MMJ.apk)|.gcm, .iso, .rvz, .wbfs
+Dolphin MMJR (MMJR2)             |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MMJR.v2.0-15993.apk)|.gcm, .iso, .rvz, .wbfs
+Dolphin MMJR3                    |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MMJR.v3.0-19074.apk)|.gcm, .iso, .rvz, .wbfs
+
+# Nintendo Switch
+
+Player             |BIOS Required|Download      |File Extension
+:------------------|:------------|:-------------|:-------------
+Skyline            |✅           |❓|nca, nro, nso, nsp, xci
+Strato             |❓           |❓|nca, nro, nso, nsp, xci
+Yuzu               |✅           |[Google Play](https://play.google.com/store/apps/details?id=org.yuzu.yuzu_emu)   |nca, nro, nso, nsp, xci
+Yuzu (Early Access)|✅           |[Google Play](https://play.google.com/store/apps/details?id=org.yuzu.yuzu_emu.ea)|nca, nro, nso, nsp, xci
 
 ## Philips Videopac G7400
 
@@ -1133,8 +1143,8 @@ Player            |BIOS Required|Download      |Mirror|File Extension
 :-----------------|:------------|:-------------|:-----|:-------------
 YabaSanshiro      |❌           |N/A||.bin/cue, .chd
 YabaSanshiro Pro  |❌           |N/A||.bin/cue, .chd
-YabaSanshiro 2    |❌           |[Google Play](https://play.google.com/store/apps/details?id=org.devmiyax.yabasanshioro2)|.bin/cue, .chd
-YabaSanshiro 2 Pro|❌           |[Google Play](https://play.google.com/store/apps/details?id=org.devmiyax.yabasanshioro2.pro)|.bin/cue, .chd
+YabaSanshiro 2    |❌           |[Google Play](https://play.google.com/store/apps/details?id=org.devmiyax.yabasanshioro2)||.bin/cue, .chd
+YabaSanshiro 2 Pro|❌           |[Google Play](https://play.google.com/store/apps/details?id=org.devmiyax.yabasanshioro2.pro)||.bin/cue, .chd
 Beetle Saturn-lr  |✅           |RetroArch Core||.bin/cue, .chd
 Yabsanshiro-lr    |✅           |RetroArch Core||.bin/cue, .chd
 Yabause-lr        |✅           |RetroArch Core||.bin/cue, .chd
@@ -1338,7 +1348,7 @@ psxonpsp660.bin|Region Free|C53CA5908936D412331790F4426C6C33
 Player          |BIOS Required  |Download      |Mirror|File Extension
 :---------------|:--------------|:-------------|:-----|:-------------
 AetherSX2       |✅             ||[Backups](https://github.com/AetherSX2-backup/AetherSX2-builds)|.iso, .chd, .gz
-NetherSX2       |✅             |[How-To Build](https://www.youtube.com/watch?v=2y3uRlYq4SY)||.iso, .chd, .gz
+NetherSX2       |✅             |[How-To Build](https://github.com/Trixarian/NetherSX2-patch)||.iso, .chd, .gz
 Play!-lr        |❌             |RetroArch Core||.chd, .cso, .cue, .elf, .iso, .isz
 
 <details>
