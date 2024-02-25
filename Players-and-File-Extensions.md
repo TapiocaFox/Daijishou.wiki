@@ -619,6 +619,7 @@ Gambatte-lr        |❌           |RetroArch Core||.dmg, .gb, .zip, .7z
 Gearboy-lr         |❌           |RetroArch Core||.cgb, .dmg, .gb, .sgb, .zip, .7z
 Sameboy-lr         |❌           |RetroArch Core||.gb, .zip, .7z
 TGBdual-lr         |❌           |RetroArch Core||.gb, .sgb, .zip, .7z
+DoubleCherryGB-lr  |❌           |RetroArch Core||.cgb, .dmg, .gb, .sgb, .zip, .7z
 Mesen-s-lr         |❌           |RetroArch Core||.gb, .zip, .7z
 mGBA-lr            |❌           |RetroArch Core||.gb, .zip. .7z
 
@@ -650,6 +651,7 @@ Gambatte-lr        |❌           |RetroArch Core||.gbc, .zip, .7z
 Gearboy-lr         |❌           |RetroArch Core||.gbc, .zip, .7z
 Sameboy-lr         |❌           |RetroArch Core||.gbc, .zip, .7z
 TGBdual-lr         |❌           |RetroArch Core||.gbc, .zip, .7z
+DoubleCherryGB-lr  |❌           |RetroArch Core||.gbc, .zip, .7z
 Mesen-s-lr         |❌           |RetroArch Core||.gbc, .zip, .7z
 mGBA-lr            |❌           |RetroArch Core||.gbc, .zip. .7z
 
