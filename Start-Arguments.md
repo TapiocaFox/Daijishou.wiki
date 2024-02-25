@@ -1,3 +1,5 @@
+* For [File Extenions](https://github.com/TapiocaFox/Daijishou/wiki/Players-and-File-Extensions)
+
 # 3DO
 
 
