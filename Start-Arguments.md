@@ -3140,6 +3140,24 @@ gb - RetroArch 64 - tgbdual|True
 --activity-clear-top
 ```
 
+Name                      |Kill process|
+:-------------------------|:-----------|
+gb - RetroArch 64 - doublecherrygb|True
+
+```
+-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
+-e ROM {file.path}
+-e LIBRETRO /data/data/com.retroarch.aarch64/cores/DoubleCherryGB_libretro_android.so
+-e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
+-e IME com.android.inputmethod.latin/.LatinIME
+-e DATADIR /data/data/com.retroarch.aarch64
+-e APK /data/app/com.retroarch.aarch64-1/base.apk
+-e SDCARD /storage/emulated/0
+-e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
+--activity-clear-task
+--activity-clear-top
+```
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
@@ -3225,6 +3243,24 @@ gb - RetroArch 32 - tgbdual|True
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
 -e ROM {file.path}
 -e LIBRETRO /data/data/com.retroarch.ra32/cores/tgbdual_libretro_android.so
+-e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
+-e IME com.android.inputmethod.latin/.LatinIME
+-e DATADIR /data/data/com.retroarch.ra32
+-e APK /data/app/com.retroarch.ra32-1/base.apk
+-e SDCARD /storage/emulated/0
+-e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
+--activity-clear-task
+--activity-clear-top
+```
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+gb - RetroArch 32 - doublecherrygb|True
+
+```
+-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
+-e ROM {file.path}
+-e LIBRETRO /data/data/com.retroarch.ra32/cores/DoubleCherryGB_libretro_android.so
 -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
 -e IME com.android.inputmethod.latin/.LatinIME
 -e DATADIR /data/data/com.retroarch.ra32
@@ -3330,6 +3366,23 @@ gb - RetroArch - tgbdual|True
 --activity-clear-top
 ```
 
+Name                      |Kill process|
+:-------------------------|:-----------|
+gb - RetroArch - doublecherrygb|True
+
+```
+-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
+-e ROM {file.path}
+-e LIBRETRO /data/data/com.retroarch/cores/DoubleCherryGB_libretro_android.so
+-e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
+-e IME com.android.inputmethod.latin/.LatinIME
+-e DATADIR /data/data/com.retroarch
+-e APK /data/app/com.retroarch-1/base.apk
+-e SDCARD /storage/emulated/0
+-e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
+--activity-clear-task
+--activity-clear-top
+```
 
 Name                      |Kill process|
 :-------------------------|:-----------|
@@ -3916,6 +3969,24 @@ gbc - RetroArch 64 - tgbdual|True
 
 Name                      |Kill process|
 :-------------------------|:-----------|
+gbc - RetroArch 64 - doublecherrygb|True
+
+```
+-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
+-e ROM {file.path}
+-e LIBRETRO /data/data/com.retroarch.aarch64/cores/DoubleCherryGB_libretro_android.so
+-e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
+-e IME com.android.inputmethod.latin/.LatinIME
+-e DATADIR /data/data/com.retroarch.aarch64
+-e APK /data/app/com.retroarch.aarch64-1/base.apk
+-e SDCARD /storage/emulated/0
+-e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
+--activity-clear-task
+--activity-clear-top
+```
+
+Name                      |Kill process|
+:-------------------------|:-----------|
 gbc - RetroArch 64 - mesen-s|True
 
 ```
@@ -4008,6 +4079,23 @@ gbc - RetroArch 32 - tgbdual|True
 --activity-clear-top
 ```
 
+Name                      |Kill process|
+:-------------------------|:-----------|
+gbc - RetroArch 32 - doublecherrygb|True
+
+```
+-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
+-e ROM {file.path}
+-e LIBRETRO /data/data/com.retroarch.ra32/cores/DoubleCherryGB_libretro_android.so
+-e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
+-e IME com.android.inputmethod.latin/.LatinIME
+-e DATADIR /data/data/com.retroarch.ra32
+-e APK /data/app/com.retroarch.ra32-1/base.apk
+-e SDCARD /storage/emulated/0
+-e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
+--activity-clear-task
+--activity-clear-top
+```
 
 Name                      |Kill process|
 :-------------------------|:-----------|
@@ -4102,7 +4190,23 @@ gbc - RetroArch - tgbdual|True
 --activity-clear-task
 --activity-clear-top
 ```
+Name                      |Kill process|
+:-------------------------|:-----------|
+gbc - RetroArch - doublecherrygb|True
 
+```
+-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
+-e ROM {file.path}
+-e LIBRETRO /data/data/com.retroarch/cores/DoubleCherryGB_libretro_android.so
+-e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
+-e IME com.android.inputmethod.latin/.LatinIME
+-e DATADIR /data/data/com.retroarch
+-e APK /data/app/com.retroarch-1/base.apk
+-e SDCARD /storage/emulated/0
+-e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
+--activity-clear-task
+--activity-clear-top
+```
 
 Name                      |Kill process|
 :-------------------------|:-----------|
