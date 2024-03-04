@@ -908,7 +908,7 @@ Retro8-lr|❌           |RetroArch Core|.p8, .png
 
 * Download android core from either the [release page](https://github.com/jtothebell/fake-08/releases) or [actions page](https://github.com/jtothebell/fake-08/actions) (requires github account for the latter)
 
-* Rename the core you will use to `fake08_libretro.so` and place it in the RetroArch downloads folder:
+* Rename the core you will use to `fake08_libretro_android.so` and place it in the RetroArch downloads folder:
 
 > RetroArch/downloads/
 
@@ -998,9 +998,8 @@ ScummVM-lr|❌           |RetroArch Core|.scummvm
 
 Player    |BIOS Required|Download      |Mirror|File Extension
 :---------|:------------|:-------------|:-----|:-------------
-Reicast   |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.reicast.emulator)|[Github](https://github.com/skmp/reicast-emulator/releases)|.zip, .7z
-Flycast   |✅           |[Github](https://github.com/flyinghead/flycast/releases)||.zip, .7z
-Flycast-lr|✅           |RetroArch Core||.zip, .7z
+Flycast   |✅           |[Github](https://github.com/flyinghead/flycast/releases)||.zip, .7z, .dat
+Flycast-lr|✅           |RetroArch Core||.zip, .7z, .dat
 
 <details>
 <summary>NAOMI BIOS Information</summary>
