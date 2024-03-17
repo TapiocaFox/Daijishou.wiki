@@ -9717,8 +9717,8 @@ saturn - YabaSanshiro 2 Pro|False
 
 ```
 -n org.devmiyax.yabasanshioro2.pro/org.uoyabause.android.Yabause
--a android.intent.action.VIEW
--e org.uoyabause.android.FileNameEx {file.path}
+-a android.intent.action.MAIN
+-e org.uoyabause.android.FileNameUri {file.uri}
 --activity-clear-task
 --activity-clear-top
 --activity-no-history
@@ -9731,8 +9731,8 @@ saturn - YabaSanshiro 2|False
 
 ```
 -n org.devmiyax.yabasanshioro2/org.uoyabause.android.Yabause
--a android.intent.action.VIEW
--e org.uoyabause.android.FileNameEx {file.path}
+-a android.intent.action.MAIN
+-e org.uoyabause.android.FileNameUri {file.uri}
 --activity-clear-task
 --activity-clear-top
 --activity-no-history
