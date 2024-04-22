@@ -1374,6 +1374,40 @@ PPSSPP          |❌             |[Google Play](https://play.google.com/store/ap
 PPSSPP Gold     |❌             |[Google Play](https://play.google.com/store/apps/details?id=org.ppsspp.ppssppgold)||.iso, .cso, .pbp, .chd
 PPSSPP-lr       |❌             |RetroArch Core||.iso, .cso, .pbp
 
+## Sony PlayStation Vita
+
+Player          |BIOS Required  |Download      |File Extension
+:---------------|:--------------|:-------------|:-------------
+Vita3k          |✅            |[Github](https://github.com/Vita3K/Vita3K-Android/releases/)|dpt
+
+<details>
+<summary>How to add games to Vita Platform</summary>
+<br>
+
+1. Install game normally as you would on Vita3K
+
+2. Create a text file with the following lines
+
+```
+# Daijishou Player Template
+[vita_game_id] XXXXXXXXX
+...
+```
+
+3. Replace the `XXXXXXXXX` with the games id code and save file. For example Retro City Rampage DX game code is `PCSE00546`
+
+```
+# Daijishou Player Template
+[vita_game_id] PCSE00546
+...
+```
+
+4. Rename txt file extension to dpt
+5. Add dpt files to a folder and sync to Vita platform
+
+
+</details>
+
 ## TIC-80
 
 Player   |BIOS Required|Download      |File Extension
