@@ -1386,7 +1386,7 @@ Vita3k          |✅            |[Github](https://github.com/Vita3K/Vita3K-Andro
 
 1. Install game normally as you would on Vita3K
 
-2. Create a text file with the following lines
+2. Create a text file with the following lines or [use pregenerated dpt files](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-4-Pro-Wiki/main/Files/vitadpt.zip)
 
 ```
 # Daijishou Player Template
@@ -1404,7 +1404,6 @@ Vita3k          |✅            |[Github](https://github.com/Vita3K/Vita3K-Andro
 
 4. Rename txt file extension to dpt
 5. Add dpt files to a folder and sync to Vita platform
-
 
 </details>
 
