@@ -5712,6 +5712,30 @@ Name                      |Kill process|
 --activity-clear-top
 ```
 
+Name                      |Kill process|
+:-------------------------|:-----------|
+3ds - Lemonade Alpha|False
+
+```
+-n org.gamerytb.lemonade.canary/org.citra.citra_emu.activities.EmulationActivity
+-a android.intent.action.VIEW
+-d {file.uri}
+--activity-clear-task
+--activity-clear-top
+```
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+3ds - Lime 3DS|False
+
+```
+-n io.github.lime3ds.android/.activities.EmulationActivity
+-a android.intent.action.VIEW
+-d {file.uri}
+--activity-clear-task
+--activity-clear-top
+```
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
@@ -7187,6 +7211,26 @@ switch - Yuzu (early access)|False
 
 ```
 -n org.yuzu.yuzu_emu.ea/org.yuzu.yuzu_emu.activities.EmulationActivity
+-a android.nfc.action.TECH_DISCOVERED
+-d {file.uri}
+```
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+switch - Suyu|False
+
+```
+-n dev.suyu.suyu_emu.relWithDebInfo/dev.suyu.suyu_emu.activities.EmulationActivity
+-a android.intent.action.VIEW
+-d {file.uri}
+```
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+switch - Sudachi|False
+
+```
+-n org.sudachi.sudachi_emu.ea/org.sudachi.sudachi_emu.activities.EmulationActivity
 -a android.nfc.action.TECH_DISCOVERED
 -d {file.uri}
 ```
@@ -10594,6 +10638,18 @@ ps2 - RetroArch - play|True
 --activity-clear-top
 ```
 
+# Sony PlayStation Vita
+
+Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
+:-------------------------|:-----------|:--
+vita - vita3k|False|True
+
+```
+-n org.vita3k.emulator/org.vita3k.emulator.Emulator
+--esa AppStartParameters 
+-r(?<!\\\\),{tags.vita_game_id}
+```
+
 # SuperGrafx
 
 
@@ -13036,16 +13092,4 @@ moonlight|True|True
 --es UUID UUIDHERE
 --es Name PCNAMEHERE
 --es AppId {tags.moonlight_id}
-```
-
-## PlayStation Vita
-
-Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
-:-------------------------|:-----------|:--
-vita - vita3k|False|True
-
-```
--n org.vita3k.emulator/org.vita3k.emulator.Emulator 
---esa AppStartParameters 
--r {tags.vita_game_id}
 ```
