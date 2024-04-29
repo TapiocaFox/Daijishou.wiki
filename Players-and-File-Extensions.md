@@ -731,6 +731,8 @@ Citra Nightly      |❌           |[Github](https://github.com/citra-emu/citra-n
 Citra Canary       |❌           |[Github](https://github.com/citra-emu/citra-canary/releases)||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf
 Citra MMJ Antutu   |❌           |[Github](https://github.com/weihuoya/citra/releases)|com.antutu.ABenchMark|.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf
 Citra MMJ          |❌           |[Github](https://github.com/weihuoya/citra/releases)|org.citra.emu|.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf
+Lemonade           |❌           |N/A||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf
+Lime3DS            |❌           |[Github](https://github.com/Lime3DS/Lime3DS)||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf
 
 ## Nintendo Entertainment System
 
@@ -855,8 +857,10 @@ Player             |BIOS Required|Download      |File Extension
 :------------------|:------------|:-------------|:-------------
 Skyline            |✅           |❓|nca, nro, nso, nsp, xci
 Strato             |❓           |❓|nca, nro, nso, nsp, xci
-Yuzu               |✅           |[Google Play](https://play.google.com/store/apps/details?id=org.yuzu.yuzu_emu)   |nca, nro, nso, nsp, xci
-Yuzu (Early Access)|✅           |[Google Play](https://play.google.com/store/apps/details?id=org.yuzu.yuzu_emu.ea)|nca, nro, nso, nsp, xci
+Sudachi            |✅           |[Github](https://github.com/sudachi-emu/sudachi)|nca, nro, nso, nsp, xci
+Suyu               |✅           |[Github](https://github.com/suyu-emu/suyu)|nca, nro, nso, nsp, xci
+Yuzu               |✅           |N/A|nca, nro, nso, nsp, xci
+Yuzu (Early Access)|✅           |N/A|nca, nro, nso, nsp, xci
 
 ## Philips Videopac G7400
 
