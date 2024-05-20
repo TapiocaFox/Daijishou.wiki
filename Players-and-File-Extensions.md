@@ -610,8 +610,8 @@ GW                 |❌           |RetroArch Core|.mgw, .zip, .7z
 
 Player             |BIOS Required|Download      |Mirror|File Extension
 :------------------|:------------|:-------------|:-----|:-------------
-Pizza Boy GBC Basic|❌           |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboy)||.gb, .gbs, .zip, .7z
-Pizza Boy GBC Pro  |❌           |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboypro)||.gb, .gbs, .zip, .7z
+Pizza Boy C Basic  |❌           |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboy)||.gb, .gbs, .zip, .7z
+Pizza Boy C Pro    |❌           |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboypro)||.gb, .gbs, .zip, .7z
 GBC.emu            |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.GbcEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.bin, .cgb, .dmg, .gb, .gbs, .rom, .sgb
 My OldBoy! Lite    |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.fastemulator.gbcfree)||.bin, .cgb, .dmg, .gb, .gbc, .gbs, .rom, .sgb
 My OldBoy!         |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.fastemulator.gbc)||.bin, .cgb, .dmg, .gb, .gbc, .gbs, .rom, .sgb
@@ -642,8 +642,8 @@ SGB2.sfc       |8ECD73EB4EDF7ED7E81AEF1BE80031D5|
 
 Player             |BIOS Required|Download      |Mirror|File Extension
 :------------------|:------------|:-------------|:-----|:-------------
-Pizza Boy GBC Basic|❌           |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboy)||.gbc, .zip, .7z
-Pizza Boy GBC Pro  |❌           |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboypro)||.gbc, .zip, .7z
+Pizza Boy C Basic  |❌           |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboy)||.gbc, .zip, .7z
+Pizza Boy C Pro    |❌           |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboypro)||.gbc, .zip, .7z
 GBC.emu            |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.GbcEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.gbc, .zip, .7z
 My OldBoy! Lite    |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.fastemulator.gbcfree)||.gbc, .zip, .7z
 My OldBoy!         |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.fastemulator.gbc)||.gbc, .zip, .7z
@@ -675,8 +675,8 @@ Mednafen VB-lr  |❌           |RetroArch Core|.bin, .vb, .vboy, .zip, .7z
 
 Player             |BIOS Required|Download      |Mirror|File Extension
 :------------------|:------------|:-------------|:-----|:-------------
-Pizza Boy GBA Basic|❌           |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboygba)||.bin, .gba, .zip. .7z
-Pizza Boy GBA Pro  |❌           |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboygbapro)||.bin, .gba, .zip. .7z
+Pizza Boy A Basic  |❌           |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboygba)||.bin, .gba, .zip. .7z
+Pizza Boy A Pro    |❌           |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboygbapro)||.bin, .gba, .zip. .7z
 GBA.emu            |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.GbcEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.bin, .gba, .zip. .7z
 My Boy! Lite       |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.fastemulator.gbafree)||.bin, .gba, .zip. .7z
 My Boy!            |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.fastemulator.gba)||.bin, .gba, .zip. .7z
