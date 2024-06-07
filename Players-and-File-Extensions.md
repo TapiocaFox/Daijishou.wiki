@@ -996,7 +996,37 @@ RetroArch\system\dc\ |awbios.zip     |--------------------------------
 
 Player    |BIOS Required|Download      |File Extension
 :---------|:------------|:-------------|:-------------
+ScummVM Debug|❌        |[ScummVM Daily Builds](https://buildbot.scummvm.org/#/dailybuilds)|.dpt
 ScummVM-lr|❌           |RetroArch Core|.scummvm
+
+<details>
+<summary>How to add games to ScummVM Platform (Standalone)</summary>
+<br>
+
+1. Add your games normally as you would on ScummVM
+
+2. Write down the ID that it gives the game
+
+3. Create a text file with the following lines or [use pregenerated dpt files](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-4-Pro-Wiki/main/Files/scummvmdpt.zip)
+
+```
+# Daijishou Player Template
+[scummvm_id] XXXXXXXXX
+...
+```
+
+4. Replace the `XXXXXXXXX` with the games ID code and save file. For example Sam & Max Hit the Road's ID code is `samnmax`
+
+```
+# Daijishou Player Template
+[scummvm_id] samnmax
+...
+```
+
+5. Rename txt file extension to dpt
+6. Add dpt files to a folder and sync to ScummVM platform
+
+</details>
 
 ## Sega Naomi
 
