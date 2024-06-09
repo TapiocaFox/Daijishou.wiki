@@ -162,6 +162,7 @@ Virtual Jaguar-lr|❌           |RetroArch Core||.j64, .jag, .rom, .abs, .cof, .
 
 Player          |BIOS Required|Download      |File Extension
 :---------------|:------------|:-------------|:-------------
+Lynx.emu        |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.LynxEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.lnx, .o, .zip, .7z
 Mednafen Lynx-lr|✅           |RetroArch Core|.lnx, .o, .zip, .7z
 Handy-lr        |❌           |RetroArch Core|.lnx, .o, .zip, .7z
 
@@ -193,15 +194,17 @@ tos.img|C1C57CE48E8EE4135885CEE9E63A68A2
 
 ## Bandai WonderSwan
 
-Player          |BIOS Required|Download      |File Extension
-:---------------|:------------|:-------------|:-------------
-Beetle Cygne-lr |❌           |RetroArch Core|.ws, .zip, .7z
+Player   |BIOS Required|Download|Mirror|File Extension
+:--------|:------------|:-------|:-----|:-------------
+Swan.emu        |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.SwanEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.ws, .zip, .7z
+Beetle Cygne-lr |❌           |RetroArch Core||.ws, .zip, .7z
 
 ## Bandai WonderSwan Color
 
-Player          |BIOS Required|Download      |File Extension
-:---------------|:------------|:-------------|:-------------
-Beetle Cygne-lr |❌           |RetroArch Core|.wsc, .zip, .7z
+Player   |BIOS Required|Download|Mirror|File Extension
+:--------|:------------|:-------|:-----|:-------------
+Swan.emu        |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.SwanEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.wsc, .zip, .7z
+Beetle Cygne-lr |❌           |RetroArch Core||.wsc, .zip, .7z
 
 ## Cannonball OutRun Engine
 
