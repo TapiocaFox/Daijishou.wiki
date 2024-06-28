@@ -866,6 +866,22 @@ Suyu               |✅           |[Github](https://github.com/suyu-emu/suyu)|nc
 Yuzu               |✅           |N/A|nca, nro, nso, nsp, xci
 Yuzu (Early Access)|✅           |N/A|nca, nro, nso, nsp, xci
 
+## Nokia N-Gage
+
+Player             |BIOS Required|Download      |File Extension
+:------------------|:------------|:-------------|:-------------
+EKA2L1             |✅           |[Github](https://github.com/EKA2L1/EKA2L1)|.json
+
+<details>
+<summary>How to add games to N-Gage Platform</summary>
+<br>
+
+1. Install N-Gage games as you normally would on EKA2L1 app: `⋮ > N-Gage > Install N-Gage game`
+2. Touch & Hold on game icon > Create launch file. This should create a json file
+3. Add the folder where EKA2L1 created the json files to Daijishou's N-Gage platform
+
+</details>
+
 ## Philips Videopac G7400
 
 Player |BIOS Required|Download      |File Extension
