@@ -5,7 +5,11 @@
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-3do - RetroArch 64 - opera|True
+`3do - RetroArch 64 - opera`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -21,10 +25,16 @@ Name                      |Kill process|
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-3do - RetroArch 32 - opera|True
+`3do - RetroArch 32 - opera`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -40,10 +50,16 @@ Name                      |Kill process|
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-3do - RetroArch - opera|True
+`3do - RetroArch - opera`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -59,12 +75,18 @@ Name                      |Kill process|
 --activity-clear-top
 ```
 
+</details>
+
 # Amstrad CPC
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cpc - RetroArch 64 - crocods|True
+`cpc - RetroArch 64 - crocods`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -80,10 +102,16 @@ cpc - RetroArch 64 - crocods|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cpc - RetroArch 64 - cap32|True
+`cpc - RetroArch 64 - cap32`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -99,10 +127,16 @@ cpc - RetroArch 64 - cap32|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cpc - RetroArch 32 - crocods|True
+`cpc - RetroArch 32 - crocods`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -118,10 +152,16 @@ cpc - RetroArch 32 - crocods|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cpc - RetroArch 32 - cap32|True
+`cpc - RetroArch 32 - cap32`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -137,10 +177,16 @@ cpc - RetroArch 32 - cap32|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cpc - RetroArch - crocods|True
+`cpc - RetroArch - crocods`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -156,10 +202,16 @@ cpc - RetroArch - crocods|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cpc - RetroArch - cap32|True
+`cpc - RetroArch - cap32`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -175,12 +227,18 @@ cpc - RetroArch - cap32|True
 --activity-clear-top
 ```
 
+</details>
+
 # Arduboy
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-arduboy - RetroArch 64 - arduous|True
+`arduboy - RetroArch 64 - arduous`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -196,10 +254,16 @@ arduboy - RetroArch 64 - arduous|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-arduboy - RetroArch 32 - arduous|True
+`arduboy - RetroArch 32 - arduous`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -215,10 +279,16 @@ arduboy - RetroArch 32 - arduous|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-arduboy - RetroArch - arduous|True
+`arduboy - RetroArch - arduous`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -234,12 +304,18 @@ arduboy - RetroArch - arduous|True
 --activity-clear-top
 ```
 
+</details>
+
 # Atari 2600
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atari2600 - com.explusalpha.A2600Emu|False
+`atari2600 - com.explusalpha.A2600Emu`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.explusalpha.A2600Emu/com.imagine.BaseActivity
@@ -247,10 +323,16 @@ atari2600 - com.explusalpha.A2600Emu|False
 -d {file.path}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atari2600 - com.androidemu.atari|False
+`atari2600 - com.androidemu.atari`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.androidemu.atari/.EmulatorActivity
@@ -260,10 +342,16 @@ atari2600 - com.androidemu.atari|False
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atari2600 - RetroArch 64 - stella|True
+`atari2600 - RetroArch 64 - stella`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -279,10 +367,16 @@ atari2600 - RetroArch 64 - stella|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atari2600 - RetroArch 64 - stella2014|True
+`atari2600 - RetroArch 64 - stella2014`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -298,10 +392,16 @@ atari2600 - RetroArch 64 - stella2014|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atari2600 - RetroArch 32 - stella|True
+`atari2600 - RetroArch 32 - stella`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -317,10 +417,16 @@ atari2600 - RetroArch 32 - stella|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atari2600 - RetroArch 32 - stella2014|True
+`atari2600 - RetroArch 32 - stella2014`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -336,10 +442,16 @@ atari2600 - RetroArch 32 - stella2014|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atari2600 - RetroArch - stella2014|True
+`atari2600 - RetroArch - stella2014`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -355,10 +467,16 @@ atari2600 - RetroArch - stella2014|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atari2600 - RetroArch - stella|True
+`atari2600 - RetroArch - stella`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -374,12 +492,18 @@ atari2600 - RetroArch - stella|True
 --activity-clear-top
 ```
 
+</details>
+
 # Atari 5200
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atari5200 - RetroArch 64 - atari800|True
+`atari5200 - RetroArch 64 - atari800`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -395,10 +519,16 @@ atari5200 - RetroArch 64 - atari800|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atari5200 - RetroArch 64 - a5200|True
+`atari5200 - RetroArch 64 - a5200`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -414,10 +544,16 @@ atari5200 - RetroArch 64 - a5200|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atari5200 - RetroArch 32 - atari800|True
+`atari5200 - RetroArch 32 - atari800`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -433,10 +569,16 @@ atari5200 - RetroArch 32 - atari800|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atari5200 - RetroArch 32 - a5200|True
+`atari5200 - RetroArch 32 - a5200`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -452,10 +594,16 @@ atari5200 - RetroArch 32 - a5200|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atari5200 - RetroArch - atari800|True
+`atari5200 - RetroArch - atari800`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -471,10 +619,16 @@ atari5200 - RetroArch - atari800|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atari5200 - RetroArch - a5200|True
+`atari5200 - RetroArch - a5200`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -490,12 +644,18 @@ atari5200 - RetroArch - a5200|True
 --activity-clear-top
 ```
 
+</details>
+
 # Atari 7800
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atari7800 - RetroArch 64 - prosystem|True
+`atari7800 - RetroArch 64 - prosystem`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -511,10 +671,16 @@ atari7800 - RetroArch 64 - prosystem|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atari7800 - RetroArch 32 - prosystem|True
+`atari7800 - RetroArch 32 - prosystem`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -530,10 +696,16 @@ atari7800 - RetroArch 32 - prosystem|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atari7800 - RetroArch - prosystem|True
+`atari7800 - RetroArch - prosystem`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -549,12 +721,18 @@ atari7800 - RetroArch - prosystem|True
 --activity-clear-top
 ```
 
+</details>
+
 # Atari Jaguar
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-jaguar - IrataJaguar|False
+`jaguar - IrataJaguar`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n ru.vastness.altmer.iratajaguar/ru.vastness.altmer.iratajaguar.MainActivity
@@ -563,10 +741,16 @@ jaguar - IrataJaguar|False
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-jaguar - RetroArch 64 - Virtual Jaguar|True
+`jaguar - RetroArch 64 - Virtual Jaguar`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -582,10 +766,16 @@ jaguar - RetroArch 64 - Virtual Jaguar|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-jaguar - RetroArch 32 - Virtual Jaguar|True
+`jaguar - RetroArch 32 - Virtual Jaguar`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -601,10 +791,16 @@ jaguar - RetroArch 32 - Virtual Jaguar|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-jaguar - RetroArch - Virtual Jaguar|True
+`jaguar - RetroArch - Virtual Jaguar`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -620,12 +816,18 @@ jaguar - RetroArch - Virtual Jaguar|True
 --activity-clear-top
 ```
 
+</details>
+
 # Atari Lynx
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-lynx - RetroArch 64 - mednafen_lynx|True
+`lynx - RetroArch 64 - mednafen_lynx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -641,10 +843,16 @@ lynx - RetroArch 64 - mednafen_lynx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-lynx - RetroArch 64 - handy|True
+`lynx - RetroArch 64 - handy`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -660,10 +868,16 @@ lynx - RetroArch 64 - handy|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-lynx - RetroArch 32 - mednafen_lynx|True
+`lynx - RetroArch 32 - mednafen_lynx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -679,10 +893,16 @@ lynx - RetroArch 32 - mednafen_lynx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-lynx - RetroArch 32 - handy|True
+`lynx - RetroArch 32 - handy`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -698,10 +918,16 @@ lynx - RetroArch 32 - handy|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-lynx - RetroArch - mednafen_lynx|True
+`lynx - RetroArch - mednafen_lynx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -717,10 +943,16 @@ lynx - RetroArch - mednafen_lynx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-lynx - RetroArch - handy|True
+`lynx - RetroArch - handy`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -736,12 +968,18 @@ lynx - RetroArch - handy|True
 --activity-clear-top
 ```
 
+</details>
+
 # Atari ST
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atarist - RetroArch 64 - hatari|True
+`atarist - RetroArch 64 - hatari`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -757,10 +995,16 @@ atarist - RetroArch 64 - hatari|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atarist - RetroArch 32 - hatari|True
+`atarist - RetroArch 32 - hatari`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -776,10 +1020,16 @@ atarist - RetroArch 32 - hatari|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atarist - RetroArch - hatari|True
+`atarist - RetroArch - hatari`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -795,12 +1045,18 @@ atarist - RetroArch - hatari|True
 --activity-clear-top
 ```
 
+</details>
+
 # Atomiswave
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atomiswave - io.recompiled.redream|False
+`atomiswave - io.recompiled.redream`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n io.recompiled.redream/.MainActivity
@@ -808,10 +1064,16 @@ atomiswave - io.recompiled.redream|False
 -d {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atomiswave - com.reicast.emulator|False
+`atomiswave - com.reicast.emulator`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.reicast.emulator/.MainActivity
@@ -819,10 +1081,16 @@ atomiswave - com.reicast.emulator|False
 -d {file.path}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atomiswave - com.flycast.emulator|False
+`atomiswave - com.flycast.emulator`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.flycast.emulator/com.reicast.emulator.MainActivity
@@ -830,10 +1098,16 @@ atomiswave - com.flycast.emulator|False
 -d {file.path}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atomiswave - RetroArch 64 - flycast|True
+`atomiswave - RetroArch 64 - flycast`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -849,10 +1123,16 @@ atomiswave - RetroArch 64 - flycast|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atomiswave - RetroArch 32 - flycast|True
+`atomiswave - RetroArch 32 - flycast`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -868,10 +1148,16 @@ atomiswave - RetroArch 32 - flycast|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-atomiswave - RetroArch - flycast|True
+`atomiswave - RetroArch - flycast`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -887,12 +1173,18 @@ atomiswave - RetroArch - flycast|True
 --activity-clear-top
 ```
 
+</details>
+
 # Cannonball OutRun Engine
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cannonball - RetroArch 64 - cannonball|True
+`cannonball - RetroArch 64 - cannonball`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -908,10 +1200,16 @@ cannonball - RetroArch 64 - cannonball|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cannonball - RetroArch 32 - cannonball|True
+`cannonball - RetroArch 32 - cannonball`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -927,10 +1225,16 @@ cannonball - RetroArch 32 - cannonball|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cannonball - RetroArch - cannonball|True
+`cannonball - RetroArch - cannonball`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -946,12 +1250,18 @@ cannonball - RetroArch - cannonball|True
 --activity-clear-top
 ```
 
+</details>
+
 # CaveStory Game Engine
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nxengine - RetroArch 64 - nxengine|True
+`nxengine - RetroArch 64 - nxengine`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -967,10 +1277,16 @@ nxengine - RetroArch 64 - nxengine|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nxengine - RetroArch 32 - nxengine|True
+`nxengine - RetroArch 32 - nxengine`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -986,10 +1302,16 @@ nxengine - RetroArch 32 - nxengine|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nxengine - RetroArch - nxengine|True
+`nxengine - RetroArch - nxengine`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1005,12 +1327,18 @@ nxengine - RetroArch - nxengine|True
 --activity-clear-top
 ```
 
+</details>
+
 # Chip8
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-chip8 - RetroArch 64 - jaxe|True
+`chip8 - RetroArch 64 - jaxe`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1026,10 +1354,16 @@ chip8 - RetroArch 64 - jaxe|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-chip8 - RetroArch 32 - jaxe|True
+`chip8 - RetroArch 32 - jaxe`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1045,10 +1379,16 @@ chip8 - RetroArch 32 - jaxe|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-chip8 - RetroArch - jaxe|True
+`chip8 - RetroArch - jaxe`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1064,12 +1404,18 @@ chip8 - RetroArch - jaxe|True
 --activity-clear-top
 ```
 
+</details>
+
 # ColecoVision
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-coleco - RetroArch 64 - bluemsx|True
+`coleco - RetroArch 64 - bluemsx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1080,10 +1426,16 @@ coleco - RetroArch 64 - bluemsx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-coleco - RetroArch 64 - gearcoleco|True
+`coleco - RetroArch 64 - gearcoleco`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1094,10 +1446,16 @@ coleco - RetroArch 64 - gearcoleco|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-coleco - RetroArch 32 - bluemsx|True
+`coleco - RetroArch 32 - bluemsx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1108,10 +1466,16 @@ coleco - RetroArch 32 - bluemsx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-coleco - RetroArch 32 - gearcoleco|True
+`coleco - RetroArch 32 - gearcoleco`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1122,10 +1486,16 @@ coleco - RetroArch 32 - gearcoleco|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-coleco - RetroArch - bluemsx|True
+`coleco - RetroArch - bluemsx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1136,10 +1506,16 @@ coleco - RetroArch - bluemsx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-coleco - RetroArch - gearcoleco|True
+`coleco - RetroArch - gearcoleco`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1150,12 +1526,18 @@ coleco - RetroArch - gearcoleco|True
 --activity-clear-top
 ```
 
+</details>
+
 # Commodore 64
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-c64 - com.explusalpha.C64Emu|False
+`c64 - com.explusalpha.C64Emu`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.explusalpha.C64Emu/com.imagine.BaseActivity
@@ -1164,10 +1546,16 @@ c64 - com.explusalpha.C64Emu|False
 -t application/zip
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-c64 - RetroArch 64 - frodo|True
+`c64 - RetroArch 64 - frodo`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1183,10 +1571,16 @@ c64 - RetroArch 64 - frodo|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-c64 - RetroArch 64 - x64sdl|True
+`c64 - RetroArch 64 - x64sdl`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1202,10 +1596,16 @@ c64 - RetroArch 64 - x64sdl|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-c64 - RetroArch 64 - vice_x64|True
+`c64 - RetroArch 64 - vice_x64`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1221,10 +1621,16 @@ c64 - RetroArch 64 - vice_x64|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-c64 - RetroArch 64 - vice_x64sc|True
+`c64 - RetroArch 64 - vice_x64sc`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1240,10 +1646,16 @@ c64 - RetroArch 64 - vice_x64sc|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-c64 - RetroArch 32 - frodo|True
+`c64 - RetroArch 32 - frodo`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1259,10 +1671,16 @@ c64 - RetroArch 32 - frodo|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-c64 - RetroArch 32 - x64sdl|True
+`c64 - RetroArch 32 - x64sdl`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1278,10 +1696,16 @@ c64 - RetroArch 32 - x64sdl|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-c64 - RetroArch 32 - vice_x64|True
+`c64 - RetroArch 32 - vice_x64`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1297,10 +1721,16 @@ c64 - RetroArch 32 - vice_x64|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-c64 - RetroArch 32 - vice_x64sc|True
+`c64 - RetroArch 32 - vice_x64sc`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1316,10 +1746,16 @@ c64 - RetroArch 32 - vice_x64sc|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-c64 - RetroArch - frodo|True
+`c64 - RetroArch - frodo`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1335,10 +1771,16 @@ c64 - RetroArch - frodo|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-c64 - RetroArch - x64sdl|True
+`c64 - RetroArch - x64sdl`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1354,10 +1796,16 @@ c64 - RetroArch - x64sdl|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-c64 - RetroArch - vice_x64|True
+`c64 - RetroArch - vice_x64`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1373,10 +1821,16 @@ c64 - RetroArch - vice_x64|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-c64 - RetroArch - vice_x64sc|True
+`c64 - RetroArch - vice_x64sc`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1392,12 +1846,18 @@ c64 - RetroArch - vice_x64sc|True
 --activity-clear-top
 ```
 
+</details>
+
 # Commodore Amiga
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-amiga - RetroArch 64 - puae|True
+`amiga - RetroArch 64 - puae`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1413,10 +1873,16 @@ amiga - RetroArch 64 - puae|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-amiga - RetroArch 64 - puae2021|True
+`amiga - RetroArch 64 - puae2021`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1432,10 +1898,16 @@ amiga - RetroArch 64 - puae2021|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-amiga - RetroArch 32 - puae|True
+`amiga - RetroArch 32 - puae`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1451,10 +1923,16 @@ amiga - RetroArch 32 - puae|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-amiga - RetroArch 32 - puae2021|True
+`amiga - RetroArch 32 - puae2021`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1470,10 +1948,16 @@ amiga - RetroArch 32 - puae2021|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-amiga - RetroArch - puae|True
+`amiga - RetroArch - puae`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1489,10 +1973,16 @@ amiga - RetroArch - puae|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-amiga - RetroArch - puae2021|True
+`amiga - RetroArch - puae2021`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1508,12 +1998,18 @@ amiga - RetroArch - puae2021|True
 --activity-clear-top
 ```
 
+</details>
+
 # Commodore PET
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pet - RetroArch 64 - vice xpet|False
+`pet - RetroArch 64 - vice xpet`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1529,10 +2025,16 @@ pet - RetroArch 64 - vice xpet|False
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pet - RetroArch 32 - vice xpet|True
+`pet - RetroArch 32 - vice xpet`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1548,10 +2050,16 @@ pet - RetroArch 32 - vice xpet|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pet - RetroArch - vice xpet|True
+`pet - RetroArch - vice xpet`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1567,12 +2075,18 @@ pet - RetroArch - vice xpet|True
 --activity-clear-top
 ```
 
+</details>
+
 # Commodore Plus4
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-plus4 - RetroArch 64 - vice xplus4|False
+`plus4 - RetroArch 64 - vice xplus4`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1588,10 +2102,16 @@ plus4 - RetroArch 64 - vice xplus4|False
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-plus4 - RetroArch 32 - vice xplus4|True
+`plus4 - RetroArch 32 - vice xplus4`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1607,10 +2127,16 @@ plus4 - RetroArch 32 - vice xplus4|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-plus4 - RetroArch 32 - vice xplus4|True
+`plus4 - RetroArch 32 - vice xplus4`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1626,22 +2152,34 @@ plus4 - RetroArch 32 - vice xplus4|True
 --activity-clear-top
 ```
 
+</details>
+
 # CPS1
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps1 - NEO.EMU|False
+`cps1 - NEO.EMU`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.explusalpha.neoemu/com.imagine.BaseActivity
 -d {file.path}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps1 - RetroArch 64 - fbneo|True
+`cps1 - RetroArch 64 - fbneo`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1657,10 +2195,16 @@ cps1 - RetroArch 64 - fbneo|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps1 - RetroArch 64 - fbalpha2012|True
+`cps1 - RetroArch 64 - fbalpha2012`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1676,10 +2220,16 @@ cps1 - RetroArch 64 - fbalpha2012|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps1 - RetroArch 64 - fbalpha2012_cps1|True
+`cps1 - RetroArch 64 - fbalpha2012_cps1`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1695,10 +2245,16 @@ cps1 - RetroArch 64 - fbalpha2012_cps1|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps1 - RetroArch 32 - fbneo|True
+`cps1 - RetroArch 32 - fbneo`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1714,10 +2270,16 @@ cps1 - RetroArch 32 - fbneo|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps1 - RetroArch 32 - fbalpha2012|True
+`cps1 - RetroArch 32 - fbalpha2012`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1733,10 +2295,16 @@ cps1 - RetroArch 32 - fbalpha2012|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps1 - RetroArch 32 - fbalpha2012_cps1|True
+`cps1 - RetroArch 32 - fbalpha2012_cps1`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1752,10 +2320,16 @@ cps1 - RetroArch 32 - fbalpha2012_cps1|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps1 - RetroArch 32 - fbalpha|True
+`cps1 - RetroArch 32 - fbalpha`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1771,10 +2345,16 @@ cps1 - RetroArch 32 - fbalpha|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps1 - RetroArch - fbneo|True
+`cps1 - RetroArch - fbneo`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1790,10 +2370,16 @@ cps1 - RetroArch - fbneo|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps1 - RetroArch - fbalpha2012|True
+`cps1 - RetroArch - fbalpha2012`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1809,10 +2395,16 @@ cps1 - RetroArch - fbalpha2012|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps1 - RetroArch - fbalpha2012_cps1|True
+`cps1 - RetroArch - fbalpha2012_cps1`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1828,22 +2420,34 @@ cps1 - RetroArch - fbalpha2012_cps1|True
 --activity-clear-top
 ```
 
+</details>
+
 # CPS2
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps2 - NEO.EMU|False
+`cps2 - NEO.EMU`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.explusalpha.neoemu/com.imagine.BaseActivity
 -d {file.path}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps2 - RetroArch 64 - fbneo|True
+`cps2 - RetroArch 64 - fbneo`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1859,10 +2463,16 @@ cps2 - RetroArch 64 - fbneo|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps2 - RetroArch 64 - fbalpha2012|True
+`cps2 - RetroArch 64 - fbalpha2012`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1878,10 +2488,16 @@ cps2 - RetroArch 64 - fbalpha2012|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps2 - RetroArch 64 - fbalpha2012_cps2|True
+`cps2 - RetroArch 64 - fbalpha2012_cps2`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1897,10 +2513,16 @@ cps2 - RetroArch 64 - fbalpha2012_cps2|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps1 - RetroArch 32 - fbneo|True
+`cps1 - RetroArch 32 - fbneo`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1916,10 +2538,16 @@ cps1 - RetroArch 32 - fbneo|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps2 - RetroArch 32 - fbalpha2012|True
+`cps2 - RetroArch 32 - fbalpha2012`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1935,10 +2563,16 @@ cps2 - RetroArch 32 - fbalpha2012|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps2 - RetroArch 32 - fbalpha2012_cps2|True
+`cps2 - RetroArch 32 - fbalpha2012_cps2`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1954,10 +2588,16 @@ cps2 - RetroArch 32 - fbalpha2012_cps2|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps2 - RetroArch - fbneo|True
+`cps2 - RetroArch - fbneo`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1973,10 +2613,16 @@ cps2 - RetroArch - fbneo|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps2 - RetroArch - fbalpha2012|True
+`cps2 - RetroArch - fbalpha2012`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -1992,10 +2638,16 @@ cps2 - RetroArch - fbalpha2012|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps2 - RetroArch - fbalpha2012_cps2|True
+`cps2 - RetroArch - fbalpha2012_cps2`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2011,22 +2663,34 @@ cps2 - RetroArch - fbalpha2012_cps2|True
 --activity-clear-top
 ```
 
+</details>
+
 # CPS3
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps3 - NEO.EMU|False
+`cps3 - NEO.EMU`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.explusalpha.neoemu/com.imagine.BaseActivity
 -d {file.path}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps3 - RetroArch 64 - fbneo|True
+`cps3 - RetroArch 64 - fbneo`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2042,10 +2706,16 @@ cps3 - RetroArch 64 - fbneo|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps3 - RetroArch 64 - fbalpha2012|True
+`cps3 - RetroArch 64 - fbalpha2012`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2061,10 +2731,16 @@ cps3 - RetroArch 64 - fbalpha2012|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps3 - RetroArch 64 - fbalpha2012_cps3|True
+`cps3 - RetroArch 64 - fbalpha2012_cps3`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2080,10 +2756,16 @@ cps3 - RetroArch 64 - fbalpha2012_cps3|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps3 - RetroArch 32 - fbneo|True
+`cps3 - RetroArch 32 - fbneo`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2099,10 +2781,16 @@ cps3 - RetroArch 32 - fbneo|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps3 - RetroArch 32 - fbalpha2012|True
+`cps3 - RetroArch 32 - fbalpha2012`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2118,10 +2806,16 @@ cps3 - RetroArch 32 - fbalpha2012|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps3 - RetroArch 32 - fbalpha2012_cps3|True
+`cps3 - RetroArch 32 - fbalpha2012_cps3`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2137,10 +2831,16 @@ cps3 - RetroArch 32 - fbalpha2012_cps3|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps3 - RetroArch - fbneo|True
+`cps3 - RetroArch - fbneo`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2156,10 +2856,16 @@ cps3 - RetroArch - fbneo|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps3 - RetroArch - fbalpha2012|True
+`cps3 - RetroArch - fbalpha2012`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2175,10 +2881,16 @@ cps3 - RetroArch - fbalpha2012|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cps3 - RetroArch - fbalpha2012_cps3|True
+`cps3 - RetroArch - fbalpha2012_cps3`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2194,12 +2906,18 @@ cps3 - RetroArch - fbalpha2012_cps3|True
 --activity-clear-top
 ```
 
+</details>
+
 # DOOM Game Engine
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-doom - RetroArch 64 - prboom|True
+`doom - RetroArch 64 - prboom`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2210,10 +2928,16 @@ doom - RetroArch 64 - prboom|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-doom - RetroArch 32 - prboom|True
+`doom - RetroArch 32 - prboom`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2224,10 +2948,16 @@ doom - RetroArch 32 - prboom|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-doom - RetroArch - prboom|True
+`doom - RetroArch - prboom`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2238,12 +2968,18 @@ doom - RetroArch - prboom|True
 --activity-clear-top
 ```
 
+</details>
+
 # DOS
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-dos - RetroArch 64 - dosbox_pure|True
+`dos - RetroArch 64 - dosbox_pure`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2259,10 +2995,16 @@ dos - RetroArch 64 - dosbox_pure|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-dos - RetroArch 64 - dosbox_svn|True
+`dos - RetroArch 64 - dosbox_svn`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2278,10 +3020,16 @@ dos - RetroArch 64 - dosbox_svn|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-dos - RetroArch 64 - dosbox_core|True
+`dos - RetroArch 64 - dosbox_core`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2297,10 +3045,16 @@ dos - RetroArch 64 - dosbox_core|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-dos - RetroArch 32 - dosbox_pure|True
+`dos - RetroArch 32 - dosbox_pure`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2316,10 +3070,16 @@ dos - RetroArch 32 - dosbox_pure|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-dos - RetroArch 32 - dosbox_svn|True
+`dos - RetroArch 32 - dosbox_svn`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2335,10 +3095,16 @@ dos - RetroArch 32 - dosbox_svn|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-dos - RetroArch 32 - dosbox_core|True
+`dos - RetroArch 32 - dosbox_core`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2354,10 +3120,16 @@ dos - RetroArch 32 - dosbox_core|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-dos - RetroArch - dosbox_pure|True
+`dos - RetroArch - dosbox_pure`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2373,10 +3145,16 @@ dos - RetroArch - dosbox_pure|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-dos - RetroArch - dosbox_svn|True
+`dos - RetroArch - dosbox_svn`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2392,10 +3170,16 @@ dos - RetroArch - dosbox_svn|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-dos - RetroArch - dosbox_core|True
+`dos - RetroArch - dosbox_core`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2411,12 +3195,18 @@ dos - RetroArch - dosbox_core|True
 --activity-clear-top
 ```
 
+</details>
+
 # Dreamcast
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-dreamcast - io.recompiled.redream|False
+`dreamcast - io.recompiled.redream`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n io.recompiled.redream/.MainActivity
@@ -2424,10 +3214,16 @@ dreamcast - io.recompiled.redream|False
 -d {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-dreamcast - com.reicast.emulator|False
+`dreamcast - com.reicast.emulator`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.reicast.emulator/.MainActivity
@@ -2435,10 +3231,16 @@ dreamcast - com.reicast.emulator|False
 -d {file.path}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-dreamcast - com.flycast.emulator|False
+`dreamcast - com.flycast.emulator`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.flycast.emulator/com.reicast.emulator.MainActivity
@@ -2446,10 +3248,16 @@ dreamcast - com.flycast.emulator|False
 -d {file.path}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-dreamcast - RetroArch 64 - flycast|True
+`dreamcast - RetroArch 64 - flycast`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2465,10 +3273,16 @@ dreamcast - RetroArch 64 - flycast|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-dreamcast - RetroArch 32 - flycast|True
+`dreamcast - RetroArch 32 - flycast`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2484,10 +3298,16 @@ dreamcast - RetroArch 32 - flycast|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-dreamcast - RetroArch - flycast|True
+`dreamcast - RetroArch - flycast`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2503,12 +3323,18 @@ dreamcast - RetroArch - flycast|True
 --activity-clear-top
 ```
 
+</details>
+
 # Fairchild ChannelF
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-channelf - RetroArch 64 - freechaf|True
+`channelf - RetroArch 64 - freechaf`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2524,10 +3350,16 @@ channelf - RetroArch 64 - freechaf|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-channelf - RetroArch 32 - freechaf|True
+`channelf - RetroArch 32 - freechaf`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2543,10 +3375,16 @@ channelf - RetroArch 32 - freechaf|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-channelf - RetroArch - freechaf|True
+`channelf - RetroArch - freechaf`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2562,12 +3400,18 @@ channelf - RetroArch - freechaf|True
 --activity-clear-top
 ```
 
+</details>
+
 # Famicom Disk System
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-fds - com.explusalpha.NesEmu|False
+`fds - com.explusalpha.NesEmu`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.explusalpha.NesEmu/com.imagine.BaseActivity
@@ -2575,10 +3419,16 @@ fds - com.explusalpha.NesEmu|False
 -d {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-fds - com.androidemu.nes|False
+`fds - com.androidemu.nes`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.androidemu.nes/.EmulatorActivity
@@ -2586,10 +3436,16 @@ fds - com.androidemu.nes|False
 -d {file.path}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-fds - RetroArch 64 - nestopia|True
+`fds - RetroArch 64 - nestopia`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2605,10 +3461,16 @@ fds - RetroArch 64 - nestopia|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-fds - RetroArch 64 - fceumm|True
+`fds - RetroArch 64 - fceumm`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2624,10 +3486,16 @@ fds - RetroArch 64 - fceumm|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-fds - RetroArch 64 - mesen|True
+`fds - RetroArch 64 - mesen`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2643,10 +3511,16 @@ fds - RetroArch 64 - mesen|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-fds - RetroArch 32 - nestopia|True
+`fds - RetroArch 32 - nestopia`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2662,10 +3536,16 @@ fds - RetroArch 32 - nestopia|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-fds - RetroArch 32 - fceumm|True
+`fds - RetroArch 32 - fceumm`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2681,10 +3561,16 @@ fds - RetroArch 32 - fceumm|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-fds - RetroArch 32 - mesen|True
+`fds - RetroArch 32 - mesen`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2700,10 +3586,16 @@ fds - RetroArch 32 - mesen|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-fds - RetroArch - nestopia|True
+`fds - RetroArch - nestopia`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2719,10 +3611,16 @@ fds - RetroArch - nestopia|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-fds - RetroArch - fceumm|True
+`fds - RetroArch - fceumm`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2738,10 +3636,16 @@ fds - RetroArch - fceumm|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-fds - RetroArch - mesen|True
+`fds - RetroArch - mesen`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2757,12 +3661,18 @@ fds - RetroArch - mesen|True
 --activity-clear-top
 ```
 
+</details>
+
 # Final Burn Neo
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-fbneo - RetroArch 64 - fbneo|True
+`fbneo - RetroArch 64 - fbneo`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2778,10 +3688,16 @@ fbneo - RetroArch 64 - fbneo|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-fbneo - RetroArch 64 - fbalpha 2012|True
+`fbneo - RetroArch 64 - fbalpha 2012`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2797,10 +3713,16 @@ fbneo - RetroArch 64 - fbalpha 2012|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-fbneo - RetroArch 32 - fbneo|True
+`fbneo - RetroArch 32 - fbneo`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2816,10 +3738,16 @@ fbneo - RetroArch 32 - fbneo|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-fbneo - RetroArch 32 - fbalpha 2012|True
+`fbneo - RetroArch 32 - fbalpha 2012`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2835,10 +3763,16 @@ fbneo - RetroArch 32 - fbalpha 2012|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-fbneo - RetroArch - fbneo|True
+`fbneo - RetroArch - fbneo`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2854,10 +3788,16 @@ fbneo - RetroArch - fbneo|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-fbneo - RetroArch - fbalpha 2012|True
+`fbneo - RetroArch - fbalpha 2012`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2873,12 +3813,18 @@ fbneo - RetroArch - fbalpha 2012|True
 --activity-clear-top
 ```
 
+</details>
+
 # Flashback Game Engine
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-flashback - RetroArch 64 - reminiscence|True
+`flashback - RetroArch 64 - reminiscence`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2894,10 +3840,16 @@ flashback - RetroArch 64 - reminiscence|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-flashback - RetroArch 32 - reminiscence|True
+`flashback - RetroArch 32 - reminiscence`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2913,10 +3865,16 @@ flashback - RetroArch 32 - reminiscence|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-flashback - RetroArch - reminiscence|True
+`flashback - RetroArch - reminiscence`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2932,12 +3890,18 @@ flashback - RetroArch - reminiscence|True
 --activity-clear-top
 ```
 
+</details>
+
 # Game & Watch
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gw - RetroArch 64 - gw|True
+`gw - RetroArch 64 - gw`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2953,10 +3917,16 @@ gw - RetroArch 64 - gw|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gw - RetroArch 32 - gw|True
+`gw - RetroArch 32 - gw`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2972,10 +3942,16 @@ gw - RetroArch 32 - gw|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gw - RetroArch - gw|True
+`gw - RetroArch - gw`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -2991,12 +3967,18 @@ gw - RetroArch - gw|True
 --activity-clear-top
 ```
 
+</details>
+
 # Game Boy
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - Pizza Boy Basic|False
+`gb - Pizza Boy Basic`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n it.dbtecno.pizzaboy/it.dbtecno.pizzaboy.MainActivity
@@ -3005,10 +3987,16 @@ gb - Pizza Boy Basic|False
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - Pizza Boy Pro|False
+`gb - Pizza Boy Pro`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n it.dbtecno.pizzaboypro/it.dbtecno.pizzaboypro.MainActivity
@@ -3017,10 +4005,16 @@ gb - Pizza Boy Pro|False
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - SkyEmu|False
+`gb - SkyEmu`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.sky.SkyEmu/.EnhancedNativeActivity
@@ -3030,10 +4024,16 @@ gb - SkyEmu|False
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - com.explusalpha.GbcEmu|False
+`gb - com.explusalpha.GbcEmu`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.explusalpha.GbcEmu/com.imagine.BaseActivity
@@ -3042,10 +4042,16 @@ gb - com.explusalpha.GbcEmu|False
 -t application/zip
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - com.fastemulator.gbcfree|False
+`gb - com.fastemulator.gbcfree`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.fastemulator.gbcfree/.EmulatorActivity
@@ -3053,10 +4059,16 @@ gb - com.fastemulator.gbcfree|False
 -d {file.path}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - com.fastemulator.gbc|False
+`gb - com.fastemulator.gbc`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.fastemulator.gbc/.EmulatorActivity
@@ -3064,10 +4076,16 @@ gb - com.fastemulator.gbc|False
 -d {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - RetroArch 64 - gambatte|True
+`gb - RetroArch 64 - gambatte`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3083,10 +4101,16 @@ gb - RetroArch 64 - gambatte|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - RetroArch 64 - gearboy|True
+`gb - RetroArch 64 - gearboy`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3102,10 +4126,16 @@ gb - RetroArch 64 - gearboy|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - RetroArch 64 - sameboy|True
+`gb - RetroArch 64 - sameboy`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3121,10 +4151,16 @@ gb - RetroArch 64 - sameboy|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - RetroArch 64 - tgbdual|True
+`gb - RetroArch 64 - tgbdual`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3140,9 +4176,15 @@ gb - RetroArch 64 - tgbdual|True
 --activity-clear-top
 ```
 
+</details>
+
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - RetroArch 64 - doublecherrygb|True
+`gb - RetroArch 64 - doublecherrygb`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3158,10 +4200,16 @@ gb - RetroArch 64 - doublecherrygb|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - RetroArch 64 - mesen-s|True
+`gb - RetroArch 64 - mesen-s`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3177,10 +4225,16 @@ gb - RetroArch 64 - mesen-s|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - RetroArch 32 - gambatte|True
+`gb - RetroArch 32 - gambatte`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3196,10 +4250,16 @@ gb - RetroArch 32 - gambatte|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - RetroArch 32 - gearboy|True
+`gb - RetroArch 32 - gearboy`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3215,10 +4275,16 @@ gb - RetroArch 32 - gearboy|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - RetroArch 32 - sameboy|True
+`gb - RetroArch 32 - sameboy`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3234,10 +4300,16 @@ gb - RetroArch 32 - sameboy|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - RetroArch 32 - tgbdual|True
+`gb - RetroArch 32 - tgbdual`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3253,9 +4325,15 @@ gb - RetroArch 32 - tgbdual|True
 --activity-clear-top
 ```
 
+</details>
+
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - RetroArch 32 - doublecherrygb|True
+`gb - RetroArch 32 - doublecherrygb`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3271,10 +4349,16 @@ gb - RetroArch 32 - doublecherrygb|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - RetroArch 32 - mesen-s|True
+`gb - RetroArch 32 - mesen-s`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3290,10 +4374,16 @@ gb - RetroArch 32 - mesen-s|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - RetroArch - gambatte|True
+`gb - RetroArch - gambatte`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3309,10 +4399,16 @@ gb - RetroArch - gambatte|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - RetroArch - gearboy|True
+`gb - RetroArch - gearboy`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3328,10 +4424,16 @@ gb - RetroArch - gearboy|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - RetroArch - sameboy|True
+`gb - RetroArch - sameboy`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3347,10 +4449,16 @@ gb - RetroArch - sameboy|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - RetroArch - tgbdual|True
+`gb - RetroArch - tgbdual`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3366,9 +4474,15 @@ gb - RetroArch - tgbdual|True
 --activity-clear-top
 ```
 
+</details>
+
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - RetroArch - doublecherrygb|True
+`gb - RetroArch - doublecherrygb`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3384,9 +4498,15 @@ gb - RetroArch - doublecherrygb|True
 --activity-clear-top
 ```
 
+</details>
+
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - RetroArch - mesen-s|True
+`gb - RetroArch - mesen-s`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3402,12 +4522,18 @@ gb - RetroArch - mesen-s|True
 --activity-clear-top
 ```
 
+</details>
+
 # Game Boy Advance
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - Pizza Boy GBA Basic|False
+`gba - Pizza Boy GBA Basic`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n it.dbtecno.pizzaboygba/it.dbtecno.pizzaboygba.MainActivity
@@ -3416,10 +4542,16 @@ gba - Pizza Boy GBA Basic|False
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - Pizza Boy GBA Pro|False
+`gba - Pizza Boy GBA Pro`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n it.dbtecno.pizzaboygbapro/it.dbtecno.pizzaboygbapro.MainActivity
@@ -3428,10 +4560,16 @@ gba - Pizza Boy GBA Pro|False
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - SkyEmu|False
+`gba - SkyEmu`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.sky.SkyEmu/.EnhancedNativeActivity
@@ -3441,10 +4579,16 @@ gba - SkyEmu|False
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - com.explusalpha.GbaEmu|False
+`gba - com.explusalpha.GbaEmu`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.explusalpha.GbaEmu/com.imagine.BaseActivity
@@ -3453,10 +4597,16 @@ gba - com.explusalpha.GbaEmu|False
 -t application/zip
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - com.fastemulator.gbafree|False
+`gba - com.fastemulator.gbafree`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.fastemulator.gbafree/com.fastemulator.gba.EmulatorActivity
@@ -3464,10 +4614,16 @@ gba - com.fastemulator.gbafree|False
 -d {file.path}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - com.fastemulator.gba|False
+`gba - com.fastemulator.gba`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.fastemulator.gba/.EmulatorActivity
@@ -3475,10 +4631,16 @@ gba - com.fastemulator.gba|False
 -d {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - RetroArch 64 - vba_next|True
+`gba - RetroArch 64 - vba_next`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3494,10 +4656,16 @@ gba - RetroArch 64 - vba_next|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - RetroArch 64 - vbam|True
+`gba - RetroArch 64 - vbam`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3513,10 +4681,16 @@ gba - RetroArch 64 - vbam|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - RetroArch 64 - mgba|True
+`gba - RetroArch 64 - mgba`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3532,10 +4706,16 @@ gba - RetroArch 64 - mgba|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - RetroArch 64 - mednafen_gba|True
+`gba - RetroArch 64 - mednafen_gba`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3551,10 +4731,16 @@ gba - RetroArch 64 - mednafen_gba|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - RetroArch 64 - meteor|True
+`gba - RetroArch 64 - meteor`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3570,10 +4756,16 @@ gba - RetroArch 64 - meteor|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - RetroArch 64 - gpsp|True
+`gba - RetroArch 64 - gpsp`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3589,10 +4781,16 @@ gba - RetroArch 64 - gpsp|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - RetroArch 32 - vba_next|True
+`gba - RetroArch 32 - vba_next`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3608,10 +4806,16 @@ gba - RetroArch 32 - vba_next|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - RetroArch 32 - vbam|True
+`gba - RetroArch 32 - vbam`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3627,10 +4831,16 @@ gba - RetroArch 32 - vbam|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - RetroArch 32 - mgba|True
+`gba - RetroArch 32 - mgba`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3646,10 +4856,16 @@ gba - RetroArch 32 - mgba|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - RetroArch 32 - mednafen_gba|True
+`gba - RetroArch 32 - mednafen_gba`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3665,10 +4881,16 @@ gba - RetroArch 32 - mednafen_gba|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - RetroArch 32 - meteor|True
+`gba - RetroArch 32 - meteor`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3684,10 +4906,16 @@ gba - RetroArch 32 - meteor|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - RetroArch 32 - gpsp|True
+`gba - RetroArch 32 - gpsp`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3703,10 +4931,16 @@ gba - RetroArch 32 - gpsp|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - RetroArch - vba_next|True
+`gba - RetroArch - vba_next`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3722,10 +4956,16 @@ gba - RetroArch - vba_next|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - RetroArch - vbam|True
+`gba - RetroArch - vbam`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3741,10 +4981,16 @@ gba - RetroArch - vbam|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - RetroArch - mgba|True
+`gba - RetroArch - mgba`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3760,10 +5006,16 @@ gba - RetroArch - mgba|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - RetroArch - mednafen_gba|True
+`gba - RetroArch - mednafen_gba`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3779,10 +5031,16 @@ gba - RetroArch - mednafen_gba|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - RetroArch - gpsp|True
+`gba - RetroArch - gpsp`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3798,10 +5056,16 @@ gba - RetroArch - gpsp|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gba - RetroArch - meteor|True
+`gba - RetroArch - meteor`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3817,12 +5081,18 @@ gba - RetroArch - meteor|True
 --activity-clear-top
 ```
 
+</details>
+
 # Game Boy Color
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gbc - Pizza Boy Basic|False
+`gbc - Pizza Boy Basic`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n it.dbtecno.pizzaboy/it.dbtecno.pizzaboy.MainActivity
@@ -3831,10 +5101,16 @@ gbc - Pizza Boy Basic|False
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gbc - Pizza Boy Pro|False
+`gbc - Pizza Boy Pro`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n it.dbtecno.pizzaboypro/it.dbtecno.pizzaboypro.MainActivity
@@ -3843,10 +5119,16 @@ gbc - Pizza Boy Pro|False
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gbc - SkyEmu|False
+`gbc - SkyEmu`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.sky.SkyEmu/.EnhancedNativeActivity
@@ -3856,10 +5138,16 @@ gbc - SkyEmu|False
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gbc - com.explusalpha.GbcEmu|False
+`gbc - com.explusalpha.GbcEmu`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.explusalpha.GbcEmu/com.imagine.BaseActivity
@@ -3868,10 +5156,16 @@ gbc - com.explusalpha.GbcEmu|False
 -t application/zip
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - com.fastemulator.gbcfree|False
+`gb - com.fastemulator.gbcfree`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.fastemulator.gbcfree/.EmulatorActivity
@@ -3879,10 +5173,16 @@ gb - com.fastemulator.gbcfree|False
 -d {file.path}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gb - com.fastemulator.gbc|False
+`gb - com.fastemulator.gbc`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.fastemulator.gbc/.EmulatorActivity
@@ -3890,10 +5190,16 @@ gb - com.fastemulator.gbc|False
 -d {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gbc - RetroArch 64 - gambatte|True
+`gbc - RetroArch 64 - gambatte`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3909,10 +5215,16 @@ gbc - RetroArch 64 - gambatte|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gbc - RetroArch 64 - gearboy|True
+`gbc - RetroArch 64 - gearboy`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3928,10 +5240,16 @@ gbc - RetroArch 64 - gearboy|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gbc - RetroArch 64 - sameboy|True
+`gbc - RetroArch 64 - sameboy`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3947,10 +5265,16 @@ gbc - RetroArch 64 - sameboy|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gbc - RetroArch 64 - tgbdual|True
+`gbc - RetroArch 64 - tgbdual`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3966,10 +5290,16 @@ gbc - RetroArch 64 - tgbdual|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gbc - RetroArch 64 - doublecherrygb|True
+`gbc - RetroArch 64 - doublecherrygb`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -3985,9 +5315,15 @@ gbc - RetroArch 64 - doublecherrygb|True
 --activity-clear-top
 ```
 
+</details>
+
 Name                      |Kill process|
 :-------------------------|:-----------|
-gbc - RetroArch 64 - mesen-s|True
+`gbc - RetroArch 64 - mesen-s`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4003,10 +5339,16 @@ gbc - RetroArch 64 - mesen-s|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gbc - RetroArch 32 - gambatte|True
+`gbc - RetroArch 32 - gambatte`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4022,10 +5364,16 @@ gbc - RetroArch 32 - gambatte|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gbc - RetroArch 32 - gearboy|True
+`gbc - RetroArch 32 - gearboy`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4041,10 +5389,16 @@ gbc - RetroArch 32 - gearboy|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gbc - RetroArch 32 - sameboy|True
+`gbc - RetroArch 32 - sameboy`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4060,10 +5414,16 @@ gbc - RetroArch 32 - sameboy|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gbc - RetroArch 32 - tgbdual|True
+`gbc - RetroArch 32 - tgbdual`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4079,9 +5439,15 @@ gbc - RetroArch 32 - tgbdual|True
 --activity-clear-top
 ```
 
+</details>
+
 Name                      |Kill process|
 :-------------------------|:-----------|
-gbc - RetroArch 32 - doublecherrygb|True
+`gbc - RetroArch 32 - doublecherrygb`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4097,9 +5463,15 @@ gbc - RetroArch 32 - doublecherrygb|True
 --activity-clear-top
 ```
 
+</details>
+
 Name                      |Kill process|
 :-------------------------|:-----------|
-gbc - RetroArch 32 - mesen-s|True
+`gbc - RetroArch 32 - mesen-s`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4115,10 +5487,16 @@ gbc - RetroArch 32 - mesen-s|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gbc - RetroArch - gambatte|True
+`gbc - RetroArch - gambatte`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4134,10 +5512,16 @@ gbc - RetroArch - gambatte|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gbc - RetroArch - gearboy|True
+`gbc - RetroArch - gearboy`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4153,10 +5537,16 @@ gbc - RetroArch - gearboy|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gbc - RetroArch - sameboy|True
+`gbc - RetroArch - sameboy`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4172,10 +5562,16 @@ gbc - RetroArch - sameboy|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gbc - RetroArch - tgbdual|True
+`gbc - RetroArch - tgbdual`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4190,9 +5586,15 @@ gbc - RetroArch - tgbdual|True
 --activity-clear-task
 --activity-clear-top
 ```
+
+</details>
 Name                      |Kill process|
 :-------------------------|:-----------|
-gbc - RetroArch - doublecherrygb|True
+`gbc - RetroArch - doublecherrygb`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4208,9 +5610,15 @@ gbc - RetroArch - doublecherrygb|True
 --activity-clear-top
 ```
 
+</details>
+
 Name                      |Kill process|
 :-------------------------|:-----------|
-gbc - RetroArch - mesen-s|True
+`gbc - RetroArch - mesen-s`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4226,12 +5634,18 @@ gbc - RetroArch - mesen-s|True
 --activity-clear-top
 ```
 
+</details>
+
 # GameCube
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gc - Dolphin handheld|False
+`gc - Dolphin handheld`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.dolphinemu.handheld/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -4239,10 +5653,16 @@ gc - Dolphin handheld|False
 -e AutoStartFile {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gc - Dolphin org.mm.jr fork|False
+`gc - Dolphin org.mm.jr fork`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.mm.jr/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -4250,10 +5670,16 @@ gc - Dolphin org.mm.jr fork|False
 -e AutoStartFile {file.path}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gc - Dolphin org.mm.j fork|False
+`gc - Dolphin org.mm.j fork`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.mm.j/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -4261,10 +5687,16 @@ gc - Dolphin org.mm.j fork|False
 -e AutoStartFile {file.path}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gc - Dolphin mmjr|False
+`gc - Dolphin mmjr`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.dolphinemu.mmjr/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -4272,10 +5704,16 @@ gc - Dolphin mmjr|False
 -e AutoStartFile {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gc - org.dolphinemu.dolphinemu|False
+`gc - org.dolphinemu.dolphinemu`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.dolphinemu.dolphinemu/.ui.main.MainActivity
@@ -4283,10 +5721,16 @@ gc - org.dolphinemu.dolphinemu|False
 -e AutoStartFile {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gc - Dolphin mmjr3|False
+`gc - Dolphin mmjr3`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.dolphinemu.mmjr3/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -4294,10 +5738,16 @@ gc - Dolphin mmjr3|False
 -e AutoStartFile {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gc - Dolphin Ishiiruka|False
+`gc - Dolphin Ishiiruka`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.dolphin.ishiirukadark/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -4305,12 +5755,18 @@ gc - Dolphin Ishiiruka|False
 -e AutoStartFile {file.path}
 ```
 
+</details>
+
 # Intellivision
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-intellivision - RetroArch 64 - freeintv|True
+`intellivision - RetroArch 64 - freeintv`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4326,10 +5782,16 @@ intellivision - RetroArch 64 - freeintv|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-intellivision - RetroArch 32 - freeintv|True
+`intellivision - RetroArch 32 - freeintv`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4345,10 +5807,16 @@ intellivision - RetroArch 32 - freeintv|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-intellivision - RetroArch - freeintv|True
+`intellivision - RetroArch - freeintv`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4364,12 +5832,18 @@ intellivision - RetroArch - freeintv|True
 --activity-clear-top
 ```
 
+</details>
+
 # JavaMe
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-j2me - ru.playsoftware.j2meloader|False
+`j2me - ru.playsoftware.j2meloader`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n ru.playsoftware.j2meloader/ru.playsoftware.j2meloader.MainActivity
@@ -4377,10 +5851,16 @@ j2me - ru.playsoftware.j2meloader|False
 -d {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-j2me - RetroArch 64 - squirreljme|True
+`j2me - RetroArch 64 - squirreljme`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4396,10 +5876,16 @@ j2me - RetroArch 64 - squirreljme|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-j2me - RetroArch 32 - squirreljme|True
+`j2me - RetroArch 32 - squirreljme`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4415,10 +5901,16 @@ j2me - RetroArch 32 - squirreljme|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-j2me - RetroArch - squirreljme|True
+`j2me - RetroArch - squirreljme`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4434,12 +5926,18 @@ j2me - RetroArch - squirreljme|True
 --activity-clear-top
 ```
 
+</details>
+
 # LowRes NX
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-lowresnx - RetroArch 64 - lowresnx|True
+`lowresnx - RetroArch 64 - lowresnx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4455,10 +5953,16 @@ lowresnx - RetroArch 64 - lowresnx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-lowresnx - RetroArch 32 - lowresnx|True
+`lowresnx - RetroArch 32 - lowresnx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4474,10 +5978,16 @@ lowresnx - RetroArch 32 - lowresnx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-lowresnx - RetroArch - lowresnx|True
+`lowresnx - RetroArch - lowresnx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4493,12 +6003,18 @@ lowresnx - RetroArch - lowresnx|True
 --activity-clear-top
 ```
 
+</details>
+
 # Magnavox Odyssey 2
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-odyssey2 - RetroArch 64 - o2em|True
+`odyssey2 - RetroArch 64 - o2em`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4514,10 +6030,16 @@ odyssey2 - RetroArch 64 - o2em|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-odyssey2 - RetroArch 32 - o2em|True
+`odyssey2 - RetroArch 32 - o2em`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4533,10 +6055,16 @@ odyssey2 - RetroArch 32 - o2em|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-odyssey2 - RetroArch - o2em|True
+`odyssey2 - RetroArch - o2em`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4552,12 +6080,18 @@ odyssey2 - RetroArch - o2em|True
 --activity-clear-top
 ```
 
+</details>
+
 # MAME
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-mame - com.seleuco.mame4droid|False
+`mame - com.seleuco.mame4droid`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.seleuco.mame4droid/.MAME4droid
@@ -4567,10 +6101,16 @@ mame - com.seleuco.mame4droid|False
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-mame - com.seleuco.mame4droid 2024|False
+`mame - com.seleuco.mame4droid 2024`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.seleuco.mame4d2024/com.seleuco.mame4droid.MAME4droid
@@ -4580,10 +6120,16 @@ mame - com.seleuco.mame4droid 2024|False
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-mame - RetroArch 64 - mame2003|True
+`mame - RetroArch 64 - mame2003`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4599,10 +6145,16 @@ mame - RetroArch 64 - mame2003|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-mame - RetroArch 64 - mame2003_midway|True
+`mame - RetroArch 64 - mame2003_midway`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4618,10 +6170,16 @@ mame - RetroArch 64 - mame2003_midway|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-mame - RetroArch 64 - mame2003_plus|True
+`mame - RetroArch 64 - mame2003_plus`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4637,10 +6195,16 @@ mame - RetroArch 64 - mame2003_plus|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-mame - RetroArch 64 - mame|True
+`mame - RetroArch 64 - mame`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4656,10 +6220,16 @@ mame - RetroArch 64 - mame|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-mame - RetroArch 64 - mame2000|True
+`mame - RetroArch 64 - mame2000`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4675,10 +6245,16 @@ mame - RetroArch 64 - mame2000|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-mame - RetroArch 64 - mame2010|True
+`mame - RetroArch 64 - mame2010`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4694,10 +6270,16 @@ mame - RetroArch 64 - mame2010|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-mame - RetroArch 32 - mame2003|True
+`mame - RetroArch 32 - mame2003`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4713,10 +6295,16 @@ mame - RetroArch 32 - mame2003|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-mame - RetroArch 32 - mame2003_midway|True
+`mame - RetroArch 32 - mame2003_midway`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4732,10 +6320,16 @@ mame - RetroArch 32 - mame2003_midway|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-mame - RetroArch 32 - mame2003_plus|True
+`mame - RetroArch 32 - mame2003_plus`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4751,10 +6345,16 @@ mame - RetroArch 32 - mame2003_plus|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-mame - RetroArch 32 - mame|True
+`mame - RetroArch 32 - mame`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4770,10 +6370,16 @@ mame - RetroArch 32 - mame|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-mame - RetroArch 32 - mame2000|True
+`mame - RetroArch 32 - mame2000`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4789,10 +6395,16 @@ mame - RetroArch 32 - mame2000|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-mame - RetroArch 32 - mame2010|True
+`mame - RetroArch 32 - mame2010`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4808,10 +6420,16 @@ mame - RetroArch 32 - mame2010|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-mame - RetroArch - mame2003|True
+`mame - RetroArch - mame2003`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4827,10 +6445,16 @@ mame - RetroArch - mame2003|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-mame - RetroArch - mame2003_midway|True
+`mame - RetroArch - mame2003_midway`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4846,10 +6470,16 @@ mame - RetroArch - mame2003_midway|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-mame - RetroArch - mame2003_plus|True
+`mame - RetroArch - mame2003_plus`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4865,10 +6495,16 @@ mame - RetroArch - mame2003_plus|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-mame - RetroArch - mame|True
+`mame - RetroArch - mame`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4884,10 +6520,16 @@ mame - RetroArch - mame|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-mame - RetroArch - mame2000|True
+`mame - RetroArch - mame2000`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4903,10 +6545,16 @@ mame - RetroArch - mame2000|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-mame - RetroArch - mame2010|True
+`mame - RetroArch - mame2010`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4922,12 +6570,18 @@ mame - RetroArch - mame2010|True
 --activity-clear-top
 ```
 
+</details>
+
 # MegaDuck
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-megaduck - RetroArch 64 - sameduck|True
+`megaduck - RetroArch 64 - sameduck`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4943,10 +6597,16 @@ megaduck - RetroArch 64 - sameduck|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-megaduck - RetroArch 32 - sameduck|True
+`megaduck - RetroArch 32 - sameduck`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4962,10 +6622,16 @@ megaduck - RetroArch 32 - sameduck|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-megaduck - RetroArch - sameduck|True
+`megaduck - RetroArch - sameduck`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -4981,12 +6647,18 @@ megaduck - RetroArch - sameduck|True
 --activity-clear-top
 ```
 
+</details>
+
 # MSX
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-msx - com.explusalpha.MsxEmu|False
+`msx - com.explusalpha.MsxEmu`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.explusalpha.MsxEmu/com.imagine.BaseActivity
@@ -4995,10 +6667,16 @@ msx - com.explusalpha.MsxEmu|False
 -t application/zip
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-msx - RetroArch 64 - fmsx|True
+`msx - RetroArch 64 - fmsx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5009,10 +6687,16 @@ msx - RetroArch 64 - fmsx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-msx - RetroArch 64 - bluemsx|True
+`msx - RetroArch 64 - bluemsx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5023,10 +6707,16 @@ msx - RetroArch 64 - bluemsx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-msx - RetroArch 32 - fmsx|True
+`msx - RetroArch 32 - fmsx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5037,10 +6727,16 @@ msx - RetroArch 32 - fmsx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-msx - RetroArch 32 - bluemsx|True
+`msx - RetroArch 32 - bluemsx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5051,10 +6747,16 @@ msx - RetroArch 32 - bluemsx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-msx - RetroArch - fmsx|True
+`msx - RetroArch - fmsx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5065,10 +6767,16 @@ msx - RetroArch - fmsx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-msx - RetroArch - bluemsx|True
+`msx - RetroArch - bluemsx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5079,12 +6787,18 @@ msx - RetroArch - bluemsx|True
 --activity-clear-top
 ```
 
+</details>
+
 # NeoGeo
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-neogeo - NEO.EMU|False
+`neogeo - NEO.EMU`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.explusalpha.NeoEmu/com.imagine.BaseActivity
@@ -5092,10 +6806,16 @@ neogeo - NEO.EMU|False
 -t application/zip
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-neogeo - RetroArch 64 - fbneo|True
+`neogeo - RetroArch 64 - fbneo`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5111,10 +6831,16 @@ neogeo - RetroArch 64 - fbneo|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-neogeo - RetroArch 64 - fbalpha 2012|True
+`neogeo - RetroArch 64 - fbalpha 2012`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5130,10 +6856,16 @@ neogeo - RetroArch 64 - fbalpha 2012|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-neogeo - RetroArch 64 - geolith|True
+`neogeo - RetroArch 64 - geolith`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5149,10 +6881,16 @@ neogeo - RetroArch 64 - geolith|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-neogeo - RetroArch 32 - fbneo|True
+`neogeo - RetroArch 32 - fbneo`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5168,10 +6906,16 @@ neogeo - RetroArch 32 - fbneo|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-neogeo - RetroArch 32 - fbalpha 2012|True
+`neogeo - RetroArch 32 - fbalpha 2012`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5187,10 +6931,16 @@ neogeo - RetroArch 32 - fbalpha 2012|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-neogeo - RetroArch 32 - geolith|True
+`neogeo - RetroArch 32 - geolith`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5206,10 +6956,16 @@ neogeo - RetroArch 32 - geolith|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-neogeo - RetroArch - fbneo|True
+`neogeo - RetroArch - fbneo`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5225,10 +6981,16 @@ neogeo - RetroArch - fbneo|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-neogeo - RetroArch - fbalpha 2012|True
+`neogeo - RetroArch - fbalpha 2012`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5244,10 +7006,16 @@ neogeo - RetroArch - fbalpha 2012|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-neogeo - RetroArch - geolith|True
+`neogeo - RetroArch - geolith`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5263,12 +7031,18 @@ neogeo - RetroArch - geolith|True
 --activity-clear-top
 ```
 
+</details>
+
 # NeoGeo CD
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-neogeocd - RetroArch 64 - neocd|True
+`neogeocd - RetroArch 64 - neocd`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5284,10 +7058,16 @@ neogeocd - RetroArch 64 - neocd|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-neogeocd - RetroArch 64 - fbneo|True
+`neogeocd - RetroArch 64 - fbneo`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5303,10 +7083,16 @@ neogeocd - RetroArch 64 - fbneo|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-neogeocd - RetroArch 32 - neocd|True
+`neogeocd - RetroArch 32 - neocd`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5322,10 +7108,16 @@ neogeocd - RetroArch 32 - neocd|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-neogeocd - RetroArch 32 - fbneo|True
+`neogeocd - RetroArch 32 - fbneo`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5341,10 +7133,16 @@ neogeocd - RetroArch 32 - fbneo|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-neogeocd - RetroArch - neocd|True
+`neogeocd - RetroArch - neocd`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5360,10 +7158,16 @@ neogeocd - RetroArch - neocd|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-neogeocd - RetroArch - fbneo|True
+`neogeocd - RetroArch - fbneo`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5379,12 +7183,18 @@ neogeocd - RetroArch - fbneo|True
 --activity-clear-top
 ```
 
+</details>
+
 # NeoGeo Pocket
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-ngp - NGP.EMU|False
+`ngp - NGP.EMU`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.explusalpha.NgpEmu/com.imagine.BaseActivity
@@ -5392,10 +7202,16 @@ ngp - NGP.EMU|False
 -t application/zip
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-ngp - RetroArch 64 - Beetle NeoPop|True
+`ngp - RetroArch 64 - Beetle NeoPop`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5411,10 +7227,16 @@ ngp - RetroArch 64 - Beetle NeoPop|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-ngp - RetroArch 64 - RACE|True
+`ngp - RetroArch 64 - RACE`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5430,10 +7252,16 @@ ngp - RetroArch 64 - RACE|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-ngp - RetroArch 32 - Beetle NeoPop|True
+`ngp - RetroArch 32 - Beetle NeoPop`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5449,10 +7277,16 @@ ngp - RetroArch 32 - Beetle NeoPop|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-ngp - RetroArch 32 - RACE|True
+`ngp - RetroArch 32 - RACE`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5468,10 +7302,16 @@ ngp - RetroArch 32 - RACE|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-ngp - RetroArch - Beetle NeoPop|True
+`ngp - RetroArch - Beetle NeoPop`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5487,10 +7327,16 @@ ngp - RetroArch - Beetle NeoPop|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-ngp - RetroArch - RACE|True
+`ngp - RetroArch - RACE`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5505,23 +7351,35 @@ ngp - RetroArch - RACE|True
 --activity-clear-task
 --activity-clear-top
 ```
+
+</details>
 
 # NeoGeo Pocket Color
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-ngpc - NGP.EMU|False
+`ngpc - NGP.EMU`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.explusalpha.NgpEmu/com.imagine.BaseActivity
 -d {file.path}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-ngpc - RetroArch 64 - Beetle NeoPop|True
+`ngpc - RetroArch 64 - Beetle NeoPop`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5537,10 +7395,16 @@ ngpc - RetroArch 64 - Beetle NeoPop|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-ngpc - RetroArch 64 - RACE|True
+`ngpc - RetroArch 64 - RACE`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5556,10 +7420,16 @@ ngpc - RetroArch 64 - RACE|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-ngpc - RetroArch 32 - Beetle NeoPop|True
+`ngpc - RetroArch 32 - Beetle NeoPop`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5575,10 +7445,16 @@ ngpc - RetroArch 32 - Beetle NeoPop|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-ngpc - RetroArch 32 - RACE|True
+`ngpc - RetroArch 32 - RACE`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5594,10 +7470,16 @@ ngpc - RetroArch 32 - RACE|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-ngpc - RetroArch - Beetle NeoPop|True
+`ngpc - RetroArch - Beetle NeoPop`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5613,10 +7495,16 @@ ngpc - RetroArch - Beetle NeoPop|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-ngpc - RetroArch - RACE|True
+`ngpc - RetroArch - RACE`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5632,12 +7520,18 @@ ngpc - RetroArch - RACE|True
 --activity-clear-top
 ```
 
+</details>
+
 # Nintendo 3DS
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-3ds - Citra Nightly|False
+`3ds - Citra Nightly`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.citra.citra_emu/org.citra.citra_emu.activities.EmulationActivity
@@ -5647,10 +7541,16 @@ Name                      |Kill process|
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-3ds - Citra Canary|False
+`3ds - Citra Canary`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.citra.citra_emu.canary/org.citra.citra_emu.activities.EmulationActivity
@@ -5660,10 +7560,16 @@ Name                      |Kill process|
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-3ds - org.citra.emu - antutu|False
+`3ds - org.citra.emu - antutu`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.antutu.ABenchMark/org.citra.emu.ui.EmulationActivity
@@ -5673,10 +7579,16 @@ Name                      |Kill process|
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-3ds - org.citra.emu - storage access antutu|False
+`3ds - org.citra.emu - storage access antutu`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.antutu.ABenchMark/org.citra.emu.ui.EmulationActivity
@@ -5686,10 +7598,16 @@ Name                      |Kill process|
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-3ds - org.citra.emu|False
+`3ds - org.citra.emu`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.citra.emu/org.citra.emu.ui.EmulationActivity
@@ -5699,10 +7617,16 @@ Name                      |Kill process|
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-3ds - org.citra.citra_emu|False
+`3ds - org.citra.citra_emu`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.citra.citra_emu/org.citra.citra_emu.ui.EmulationActivity
@@ -5712,9 +7636,15 @@ Name                      |Kill process|
 --activity-clear-top
 ```
 
+</details>
+
 Name                      |Kill process|
 :-------------------------|:-----------|
-3ds - Lemonade Alpha|False
+`3ds - Lemonade Alpha`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.gamerytb.lemonade.canary/org.citra.citra_emu.activities.EmulationActivity
@@ -5724,9 +7654,15 @@ Name                      |Kill process|
 --activity-clear-top
 ```
 
+</details>
+
 Name                      |Kill process|
 :-------------------------|:-----------|
-3ds - Lime 3DS|False
+`3ds - Lime 3DS`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n io.github.lime3ds.android/.activities.EmulationActivity
@@ -5736,10 +7672,16 @@ Name                      |Kill process|
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-3ds - RetroArch 64 - citra2018|True
+`3ds - RetroArch 64 - citra2018`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5750,10 +7692,16 @@ Name                      |Kill process|
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-3ds - RetroArch 64 - citra_canary|True
+`3ds - RetroArch 64 - citra_canary`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5764,10 +7712,16 @@ Name                      |Kill process|
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-3ds - RetroArch 64 - citra|True
+`3ds - RetroArch 64 - citra`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5778,10 +7732,16 @@ Name                      |Kill process|
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-3ds - RetroArch 32 - citra2018|True
+`3ds - RetroArch 32 - citra2018`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5792,10 +7752,16 @@ Name                      |Kill process|
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-3ds - RetroArch 32 - citra_canary|True
+`3ds - RetroArch 32 - citra_canary`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5806,10 +7772,16 @@ Name                      |Kill process|
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-3ds - RetroArch 32 - citra|True
+`3ds - RetroArch 32 - citra`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5820,10 +7792,16 @@ Name                      |Kill process|
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-3ds - RetroArch - citra2018|True
+`3ds - RetroArch - citra2018`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5834,10 +7812,16 @@ Name                      |Kill process|
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-3ds - RetroArch - citra_canary|True
+`3ds - RetroArch - citra_canary`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5848,10 +7832,16 @@ Name                      |Kill process|
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-3ds - RetroArch - citra|True
+`3ds - RetroArch - citra`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5862,12 +7852,18 @@ Name                      |Kill process|
 --activity-clear-top
 ```
 
+</details>
+
 # Nintendo 64
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-n64 - org.mupen64plusae.v3.fzurita|False
+`n64 - org.mupen64plusae.v3.fzurita`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.mupen64plusae.v3.fzurita/paulscode.android.mupen64plusae.SplashActivity
@@ -5875,10 +7871,16 @@ n64 - org.mupen64plusae.v3.fzurita|False
 -d {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-n64 - org.mupen64plusae.v3.alpha|False
+`n64 - org.mupen64plusae.v3.alpha`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.mupen64plusae.v3.alpha/paulscode.android.mupen64plusae.SplashActivity
@@ -5886,10 +7888,16 @@ n64 - org.mupen64plusae.v3.alpha|False
 -d {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-n64 - org.mupen64plusae.v3.fzurita.pro|False
+`n64 - org.mupen64plusae.v3.fzurita.pro`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.mupen64plusae.v3.fzurita.pro/paulscode.android.mupen64plusae.SplashActivity
@@ -5897,10 +7905,16 @@ n64 - org.mupen64plusae.v3.fzurita.pro|False
 -d {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-n64 - paulscode.android.mupen64plusae|False
+`n64 - paulscode.android.mupen64plusae`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n paulscode.android.mupen64plusae/.MainActivity
@@ -5908,10 +7922,16 @@ n64 - paulscode.android.mupen64plusae|False
 -d {file.path}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-n64 - RetroArch 64 - mupen64plus_next_gles3|True
+`n64 - RetroArch 64 - mupen64plus_next_gles3`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5927,10 +7947,16 @@ n64 - RetroArch 64 - mupen64plus_next_gles3|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-n64 - RetroArch 64 - mupen64plus_next_gles2|True
+`n64 - RetroArch 64 - mupen64plus_next_gles2`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5946,10 +7972,16 @@ n64 - RetroArch 64 - mupen64plus_next_gles2|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-n64 - RetroArch 64 - parallel_n64|True
+`n64 - RetroArch 64 - parallel_n64`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5965,10 +7997,16 @@ n64 - RetroArch 64 - parallel_n64|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-n64 - RetroArch 32 - mupen64plus_next_gles3|True
+`n64 - RetroArch 32 - mupen64plus_next_gles3`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -5984,10 +8022,16 @@ n64 - RetroArch 32 - mupen64plus_next_gles3|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-n64 - RetroArch 32 - mupen64plus_next_gles2|True
+`n64 - RetroArch 32 - mupen64plus_next_gles2`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6003,10 +8047,16 @@ n64 - RetroArch 32 - mupen64plus_next_gles2|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-n64 - RetroArch 32 - parallel_n64|True
+`n64 - RetroArch 32 - parallel_n64`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6022,10 +8072,16 @@ n64 - RetroArch 32 - parallel_n64|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-n64 - RetroArch - mupen64plus_next_gles3|True
+`n64 - RetroArch - mupen64plus_next_gles3`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6041,10 +8097,16 @@ n64 - RetroArch - mupen64plus_next_gles3|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-n64 - RetroArch - mupen64plus_next_gles2|True
+`n64 - RetroArch - mupen64plus_next_gles2`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6060,10 +8122,16 @@ n64 - RetroArch - mupen64plus_next_gles2|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-n64 - RetroArch - parallel_n64|True
+`n64 - RetroArch - parallel_n64`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6079,12 +8147,18 @@ n64 - RetroArch - parallel_n64|True
 --activity-clear-top
 ```
 
+</details>
+
 # Nintendo DS
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nds - Drastic|False
+`nds - Drastic`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.dsemu.drastic/.DraSticActivity
@@ -6093,10 +8167,16 @@ nds - Drastic|False
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nds - MelonDS|False
+`nds - MelonDS`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -a me.magnum.melonds.LAUNCH_ROM
@@ -6104,10 +8184,16 @@ nds - MelonDS|False
 -e uri {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nds - MelonDS Nightly|True
+`nds - MelonDS Nightly`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -a me.magnum.melonds.nightly.LAUNCH_ROM
@@ -6115,18 +8201,30 @@ nds - MelonDS Nightly|True
 -e uri {file.uri}
 ```
 
+</details>
+
 Name                      |Kill process|
 :-------------------------|:-----------|
-nds - NooDS|False
+`nds - NooDS`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.hydra.noods/.FileBrowser
 -e LaunchPath {file.path}
 ```
 
+</details>
+
 Name                      |Kill process|
 :-------------------------|:-----------|
-nds - RetroArch 64 - melonds|True
+`nds - RetroArch 64 - melonds`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6142,10 +8240,16 @@ nds - RetroArch 64 - melonds|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nds - RetroArch 64 - melonds ds|True
+`nds - RetroArch 64 - melonds ds`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6161,10 +8265,16 @@ nds - RetroArch 64 - melonds ds|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nds - RetroArch 64 - desmume|True
+`nds - RetroArch 64 - desmume`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6180,10 +8290,16 @@ nds - RetroArch 64 - desmume|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nds - RetroArch 64 - desmume2015|True
+`nds - RetroArch 64 - desmume2015`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6199,10 +8315,16 @@ nds - RetroArch 64 - desmume2015|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nds - RetroArch 32 - melonds|True
+`nds - RetroArch 32 - melonds`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6218,10 +8340,16 @@ nds - RetroArch 32 - melonds|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nds - RetroArch 32 - desmume|True
+`nds - RetroArch 32 - desmume`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6237,10 +8365,16 @@ nds - RetroArch 32 - desmume|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nds - RetroArch 32 - desmume2015|True
+`nds - RetroArch 32 - desmume2015`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6256,10 +8390,16 @@ nds - RetroArch 32 - desmume2015|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nds - RetroArch - melonds|True
+`nds - RetroArch - melonds`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6275,10 +8415,16 @@ nds - RetroArch - melonds|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nds - RetroArch - melonds ds|True
+`nds - RetroArch - melonds ds`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6294,10 +8440,16 @@ nds - RetroArch - melonds ds|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nds - RetroArch - desmume|True
+`nds - RetroArch - desmume`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6313,10 +8465,16 @@ nds - RetroArch - desmume|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nds - RetroArch - desmume2015|True
+`nds - RetroArch - desmume2015`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6332,12 +8490,18 @@ nds - RetroArch - desmume2015|True
 --activity-clear-top
 ```
 
+</details>
+
 # Nintendo Entertainment System
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nes - com.explusalpha.NesEmu|False
+`nes - com.explusalpha.NesEmu`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.explusalpha.NesEmu/com.imagine.BaseActivity
@@ -6346,10 +8510,16 @@ nes - com.explusalpha.NesEmu|False
 -t application/zip
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nes - com.androidemu.nes|False
+`nes - com.androidemu.nes`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.androidemu.nes/.EmulatorActivity
@@ -6357,10 +8527,16 @@ nes - com.androidemu.nes|False
 -d {file.path}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nes - RetroArch 64 - nestopia|True
+`nes - RetroArch 64 - nestopia`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6376,10 +8552,16 @@ nes - RetroArch 64 - nestopia|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nes - RetroArch 64 - fceumm|True
+`nes - RetroArch 64 - fceumm`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6395,10 +8577,16 @@ nes - RetroArch 64 - fceumm|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nes - RetroArch 64 - mesen|True
+`nes - RetroArch 64 - mesen`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6414,10 +8602,16 @@ nes - RetroArch 64 - mesen|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nes - RetroArch 64 - quicknes|True
+`nes - RetroArch 64 - quicknes`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6433,10 +8627,16 @@ nes - RetroArch 64 - quicknes|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nes - RetroArch 64 - bnes|True
+`nes - RetroArch 64 - bnes`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6452,10 +8652,16 @@ nes - RetroArch 64 - bnes|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nes - RetroArch 32 - nestopia|True
+`nes - RetroArch 32 - nestopia`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6471,10 +8677,16 @@ nes - RetroArch 32 - nestopia|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nes - RetroArch 32 - fceumm|True
+`nes - RetroArch 32 - fceumm`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6490,10 +8702,16 @@ nes - RetroArch 32 - fceumm|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nes - RetroArch 32 - mesen|True
+`nes - RetroArch 32 - mesen`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6509,10 +8727,16 @@ nes - RetroArch 32 - mesen|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nes - RetroArch 32 - quicknes|True
+`nes - RetroArch 32 - quicknes`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6528,10 +8752,16 @@ nes - RetroArch 32 - quicknes|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nes - RetroArch 32 - bnes|True
+`nes - RetroArch 32 - bnes`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6547,10 +8777,16 @@ nes - RetroArch 32 - bnes|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nes - RetroArch - nestopia|True
+`nes - RetroArch - nestopia`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6566,10 +8802,16 @@ nes - RetroArch - nestopia|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nes - RetroArch - fceumm|True
+`nes - RetroArch - fceumm`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6585,10 +8827,16 @@ nes - RetroArch - fceumm|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nes - RetroArch - mesen|True
+`nes - RetroArch - mesen`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6604,10 +8852,16 @@ nes - RetroArch - mesen|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nes - RetroArch - quicknes|True
+`nes - RetroArch - quicknes`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6623,10 +8877,16 @@ nes - RetroArch - quicknes|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-nes - RetroArch - bnes|True
+`nes - RetroArch - bnes`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6642,12 +8902,18 @@ nes - RetroArch - bnes|True
 --activity-clear-top
 ```
 
+</details>
+
 # Nintendo Satellaview
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - com.explusalpha.Snes9xPlus|False
+`satellaview - com.explusalpha.Snes9xPlus`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.explusalpha.Snes9xPlus/com.imagine.BaseActivity
@@ -6656,10 +8922,16 @@ satellaview - com.explusalpha.Snes9xPlus|False
 -t application/zip
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - RetroArch 64 - snes9x|True
+`satellaview - RetroArch 64 - snes9x`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6675,10 +8947,16 @@ satellaview - RetroArch 64 - snes9x|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - RetroArch 64 - mednafen_supafaust|True
+`satellaview - RetroArch 64 - mednafen_supafaust`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6694,10 +8972,16 @@ satellaview - RetroArch 64 - mednafen_supafaust|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - RetroArch 64 - mednafen_snes|True
+`satellaview - RetroArch 64 - mednafen_snes`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6713,10 +8997,16 @@ satellaview - RetroArch 64 - mednafen_snes|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - RetroArch 64 - snes9x2002|True
+`satellaview - RetroArch 64 - snes9x2002`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6732,10 +9022,16 @@ satellaview - RetroArch 64 - snes9x2002|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - RetroArch 64 - snes9x2005_plus|True
+`satellaview - RetroArch 64 - snes9x2005_plus`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6751,10 +9047,16 @@ satellaview - RetroArch 64 - snes9x2005_plus|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - RetroArch 64 - snes9x2005|True
+`satellaview - RetroArch 64 - snes9x2005`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6770,10 +9072,16 @@ satellaview - RetroArch 64 - snes9x2005|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - RetroArch 64 - snes9x2010|True
+`satellaview - RetroArch 64 - snes9x2010`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6789,10 +9097,16 @@ satellaview - RetroArch 64 - snes9x2010|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - RetroArch 64 - bsnes|True
+`satellaview - RetroArch 64 - bsnes`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6808,10 +9122,16 @@ satellaview - RetroArch 64 - bsnes|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - RetroArch 64 - mesen-s|True
+`satellaview - RetroArch 64 - mesen-s`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6827,10 +9147,16 @@ satellaview - RetroArch 64 - mesen-s|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - RetroArch 32 - snes9x|True
+`satellaview - RetroArch 32 - snes9x`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6846,10 +9172,16 @@ satellaview - RetroArch 32 - snes9x|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - RetroArch 32 - mednafen_supafaust|True
+`satellaview - RetroArch 32 - mednafen_supafaust`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6865,10 +9197,16 @@ satellaview - RetroArch 32 - mednafen_supafaust|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - RetroArch 32 - mednafen_snes|True
+`satellaview - RetroArch 32 - mednafen_snes`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6884,10 +9222,16 @@ satellaview - RetroArch 32 - mednafen_snes|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - RetroArch 32 - snes9x2002|True
+`satellaview - RetroArch 32 - snes9x2002`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6903,10 +9247,16 @@ satellaview - RetroArch 32 - snes9x2002|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - RetroArch 32 - snes9x2005_plus|True
+`satellaview - RetroArch 32 - snes9x2005_plus`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6922,10 +9272,16 @@ satellaview - RetroArch 32 - snes9x2005_plus|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - RetroArch 32 - snes9x2005|True
+`satellaview - RetroArch 32 - snes9x2005`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6941,10 +9297,16 @@ satellaview - RetroArch 32 - snes9x2005|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - RetroArch 32 - snes9x2010|True
+`satellaview - RetroArch 32 - snes9x2010`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6960,10 +9322,16 @@ satellaview - RetroArch 32 - snes9x2010|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - RetroArch 32 - bsnes|True
+`satellaview - RetroArch 32 - bsnes`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6979,10 +9347,16 @@ satellaview - RetroArch 32 - bsnes|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - RetroArch 32 - mesen-s|True
+`satellaview - RetroArch 32 - mesen-s`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -6998,10 +9372,16 @@ satellaview - RetroArch 32 - mesen-s|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - RetroArch - snes9x|True
+`satellaview - RetroArch - snes9x`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7017,10 +9397,16 @@ satellaview - RetroArch - snes9x|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - RetroArch - mednafen_supafaust|True
+`satellaview - RetroArch - mednafen_supafaust`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7036,10 +9422,16 @@ satellaview - RetroArch - mednafen_supafaust|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - RetroArch - mednafen_snes|True
+`satellaview - RetroArch - mednafen_snes`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7055,10 +9447,16 @@ satellaview - RetroArch - mednafen_snes|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - RetroArch - snes9x2002|True
+`satellaview - RetroArch - snes9x2002`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7074,10 +9472,16 @@ satellaview - RetroArch - snes9x2002|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - RetroArch - snes9x2005_plus|True
+`satellaview - RetroArch - snes9x2005_plus`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7093,10 +9497,16 @@ satellaview - RetroArch - snes9x2005_plus|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - RetroArch - snes9x2005|True
+`satellaview - RetroArch - snes9x2005`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7112,10 +9522,16 @@ satellaview - RetroArch - snes9x2005|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - RetroArch - snes9x2010|True
+`satellaview - RetroArch - snes9x2010`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7131,10 +9547,16 @@ satellaview - RetroArch - snes9x2010|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - RetroArch - bsnes|True
+`satellaview - RetroArch - bsnes`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7150,10 +9572,16 @@ satellaview - RetroArch - bsnes|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-satellaview - RetroArch - mesen-s|True
+`satellaview - RetroArch - mesen-s`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7169,12 +9597,18 @@ satellaview - RetroArch - mesen-s|True
 --activity-clear-top
 ```
 
+</details>
+
 # Nintendo Switch
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-switch - Skyline|False
+`switch - Skyline`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n skyline.emu/emu.skyline.EmulationActivity
@@ -7182,10 +9616,16 @@ switch - Skyline|False
 -d {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-switch - Strato|False
+`switch - Strato`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n strato.yosho/emu.skyline.EmulationActivity
@@ -7193,10 +9633,16 @@ switch - Strato|False
 -d {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-switch - Yuzu|False
+`switch - Yuzu`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.yuzu.yuzu_emu/org.yuzu.yuzu_emu.activities.EmulationActivity
@@ -7204,10 +9650,16 @@ switch - Yuzu|False
 -d {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-switch - Yuzu (early access)|False
+`switch - Yuzu (early access)`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.yuzu.yuzu_emu.ea/org.yuzu.yuzu_emu.activities.EmulationActivity
@@ -7215,9 +9667,15 @@ switch - Yuzu (early access)|False
 -d {file.uri}
 ```
 
+</details>
+
 Name                      |Kill process|
 :-------------------------|:-----------|
-switch - Suyu|False
+`switch - Suyu`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n dev.suyu.suyu_emu.relWithDebInfo/dev.suyu.suyu_emu.activities.EmulationActivity
@@ -7225,9 +9683,15 @@ switch - Suyu|False
 -d {file.uri}
 ```
 
+</details>
+
 Name                      |Kill process|
 :-------------------------|:-----------|
-switch - Sudachi|False
+`switch - Sudachi`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.sudachi.sudachi_emu.ea/org.sudachi.sudachi_emu.activities.EmulationActivity
@@ -7235,12 +9699,18 @@ switch - Sudachi|False
 -d {file.uri}
 ```
 
+</details>
+
 # Nintendo Wii
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gc - Dolphin handheld|False
+`gc - Dolphin handheld`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.dolphinemu.handheld/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -7248,10 +9718,16 @@ gc - Dolphin handheld|False
 -e AutoStartFile {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wii - Dolphin org.mm.jr fork|False
+`wii - Dolphin org.mm.jr fork`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.mm.jr/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -7259,10 +9735,16 @@ wii - Dolphin org.mm.jr fork|False
 -e AutoStartFile {file.path}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wii - Dolphin org.mm.j fork|False
+`wii - Dolphin org.mm.j fork`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.mm.j/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -7270,10 +9752,16 @@ wii - Dolphin org.mm.j fork|False
 -e AutoStartFile {file.path}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wii - Dolphin mmjr|False
+`wii - Dolphin mmjr`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.dolphinemu.mmjr/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -7281,10 +9769,16 @@ wii - Dolphin mmjr|False
 -e AutoStartFile {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wii - org.dolphinemu.dolphinemu|False
+`wii - org.dolphinemu.dolphinemu`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.dolphinemu.dolphinemu/.ui.main.MainActivity
@@ -7292,10 +9786,16 @@ wii - org.dolphinemu.dolphinemu|False
 -e AutoStartFile {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wii - Dolphin mmjr3|False
+`wii - Dolphin mmjr3`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.dolphinemu.mmjr3/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -7303,23 +9803,35 @@ wii - Dolphin mmjr3|False
 -e AutoStartFile {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wii - Dolphin Ishiiruka|False
+`wii - Dolphin Ishiiruka`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.dolphin.ishiirukadark/org.dolphinemu.dolphinemu.ui.main.MainActivity
 -a android.intent.action.VIEW
 -e AutoStartFile {file.path}
 ```
+
+</details>
 
 # Nintendo WiiWare
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wiiware - Dolphin handheld|False
+`wiiware - Dolphin handheld`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.dolphinemu.handheld/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -7327,10 +9839,16 @@ wiiware - Dolphin handheld|False
 -e AutoStartFile {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wiiware - Dolphin org.mm.jr fork|False
+`wiiware - Dolphin org.mm.jr fork`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.mm.jr/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -7338,10 +9856,16 @@ wiiware - Dolphin org.mm.jr fork|False
 -e AutoStartFile {file.path}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wiiware - Dolphin org.mm.j fork|False
+`wiiware - Dolphin org.mm.j fork`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.mm.j/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -7349,10 +9873,16 @@ wiiware - Dolphin org.mm.j fork|False
 -e AutoStartFile {file.path}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wiiware - Dolphin mmjr|False
+`wiiware - Dolphin mmjr`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.dolphinemu.mmjr/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -7360,10 +9890,16 @@ wiiware - Dolphin mmjr|False
 -e AutoStartFile {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wiiware - org.dolphinemu.dolphinemu|False
+`wiiware - org.dolphinemu.dolphinemu`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.dolphinemu.dolphinemu/.ui.main.MainActivity
@@ -7371,10 +9907,16 @@ wiiware - org.dolphinemu.dolphinemu|False
 -e AutoStartFile {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wiiware - Dolphin mmjr3|False
+`wiiware - Dolphin mmjr3`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.dolphinemu.mmjr3/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -7382,10 +9924,16 @@ wiiware - Dolphin mmjr3|False
 -e AutoStartFile {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wiiware - Dolphin Ishiiruka|False
+`wiiware - Dolphin Ishiiruka`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.dolphin.ishiirukadark/org.dolphinemu.dolphinemu.ui.main.MainActivity
@@ -7393,12 +9941,38 @@ wiiware - Dolphin Ishiiruka|False
 -e AutoStartFile {file.path}
 ```
 
+</details>
+
+# Nokia N-Gage
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`ngage - eka2l1`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n com.github.eka2l1/.emu.EmulatorActivity
+-a android.intent.action.VIEW
+--activity-clear-task
+--activity-clear-top
+-d {file.uri}
+```
+
+</details>
+
 # PalmOS
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-palm - RetroArch 64 - mu|True
+`palm - RetroArch 64 - mu`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7414,10 +9988,16 @@ palm - RetroArch 64 - mu|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-palm - RetroArch 32 - mu|True
+`palm - RetroArch 32 - mu`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7433,10 +10013,16 @@ palm - RetroArch 32 - mu|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-palm - RetroArch - mu|True
+`palm - RetroArch - mu`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7452,12 +10038,18 @@ palm - RetroArch - mu|True
 --activity-clear-top
 ```
 
+</details>
+
 # PC88
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pc88 - Retroarch 64 - quasi88|True
+`pc88 - Retroarch 64 - quasi88`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7473,10 +10065,16 @@ pc88 - Retroarch 64 - quasi88|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pc88 - Retroarch 32 - quasi88|True
+`pc88 - Retroarch 32 - quasi88`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7492,10 +10090,16 @@ pc88 - Retroarch 32 - quasi88|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pc88 - Retroarch - quasi88|True
+`pc88 - Retroarch - quasi88`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7511,12 +10115,18 @@ pc88 - Retroarch - quasi88|True
 --activity-clear-top
 ```
 
+</details>
+
 # PC98
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pc98 - Retroarch 64 - np2kai|True
+`pc98 - Retroarch 64 - np2kai`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7532,10 +10142,16 @@ pc98 - Retroarch 64 - np2kai|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pc98 - Retroarch 64 - nekop2|True
+`pc98 - Retroarch 64 - nekop2`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7551,10 +10167,16 @@ pc98 - Retroarch 64 - nekop2|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pc98 - Retroarch 32 - np2kai|True
+`pc98 - Retroarch 32 - np2kai`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7570,10 +10192,16 @@ pc98 - Retroarch 32 - np2kai|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pc98 - Retroarch 32 - nekop2|True
+`pc98 - Retroarch 32 - nekop2`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7589,10 +10217,16 @@ pc98 - Retroarch 32 - nekop2|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pc98 - Retroarch - np2kai|True
+`pc98 - Retroarch - np2kai`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7608,10 +10242,16 @@ pc98 - Retroarch - np2kai|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pc98 - Retroarch - nekop2|True
+`pc98 - Retroarch - nekop2`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7627,12 +10267,18 @@ pc98 - Retroarch - nekop2|True
 --activity-clear-top
 ```
 
+</details>
+
 # PCFX
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pcfx - Retroarch 64 - beetle pcfx|True
+`pcfx - Retroarch 64 - beetle pcfx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7648,10 +10294,16 @@ pcfx - Retroarch 64 - beetle pcfx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pcfx - Retroarch 32 - beetle pcfx|True
+`pcfx - Retroarch 32 - beetle pcfx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7667,10 +10319,16 @@ pcfx - Retroarch 32 - beetle pcfx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pcfx - Retroarch - beetle pcfx|True
+`pcfx - Retroarch - beetle pcfx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7686,12 +10344,18 @@ pcfx - Retroarch - beetle pcfx|True
 --activity-clear-top
 ```
 
+</details>
+
 # Philips CDi
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cdi - Retroarch 64 - same_cdi|True
+`cdi - Retroarch 64 - same_cdi`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7707,10 +10371,16 @@ cdi - Retroarch 64 - same_cdi|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cdi - Retroarch 32 - same_cdi|True
+`cdi - Retroarch 32 - same_cdi`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7726,10 +10396,16 @@ cdi - Retroarch 32 - same_cdi|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-cdi - Retroarch - same_cdi|True
+`cdi - Retroarch - same_cdi`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7745,12 +10421,18 @@ cdi - Retroarch - same_cdi|True
 --activity-clear-top
 ```
 
+</details>
+
 # Philips Videopac G7400
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-g7400 - RetroArch 64 - o2em|True
+`g7400 - RetroArch 64 - o2em`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7766,10 +10448,16 @@ g7400 - RetroArch 64 - o2em|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-g7400 - RetroArch 32 - o2em|True
+`g7400 - RetroArch 32 - o2em`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7785,10 +10473,16 @@ g7400 - RetroArch 32 - o2em|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-g7400 - RetroArch - o2em|True
+`g7400 - RetroArch - o2em`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7804,12 +10498,18 @@ g7400 - RetroArch - o2em|True
 --activity-clear-top
 ```
 
+</details>
+
 # PICO8
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pico8 - RetroArch 64 - fake08-arm64|True
+`pico8 - RetroArch 64 - fake08-arm64`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7820,10 +10520,16 @@ pico8 - RetroArch 64 - fake08-arm64|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pico8 - RetroArch 64 - retro8|True
+`pico8 - RetroArch 64 - retro8`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7834,10 +10540,16 @@ pico8 - RetroArch 64 - retro8|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pico8 - RetroArch 32 - fake08-arm32|True
+`pico8 - RetroArch 32 - fake08-arm32`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7848,10 +10560,16 @@ pico8 - RetroArch 32 - fake08-arm32|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pico8 - RetroArch 32 - retro8|True
+`pico8 - RetroArch 32 - retro8`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7862,10 +10580,16 @@ pico8 - RetroArch 32 - retro8|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pico8 - RetroArch - fake08-arm64|True
+`pico8 - RetroArch - fake08-arm64`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7876,10 +10600,16 @@ pico8 - RetroArch - fake08-arm64|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pico8 - RetroArch - retro8|True
+`pico8 - RetroArch - retro8`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7890,12 +10620,18 @@ pico8 - RetroArch - retro8|True
 --activity-clear-top
 ```
 
+</details>
+
 # PlayStation Portable
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psp - PPSSPP|False
+`psp - PPSSPP`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.ppsspp.ppsspp/.PpssppActivity
@@ -7906,10 +10642,16 @@ psp - PPSSPP|False
 --activity-clear-task  --activity-clear-top  --activity-no-history
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psp - PPSSPP Gold|False
+`psp - PPSSPP Gold`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.ppsspp.ppssppgold/org.ppsspp.ppsspp.PpssppActivity
@@ -7920,10 +10662,16 @@ psp - PPSSPP Gold|False
 --activity-clear-task  --activity-clear-top  --activity-no-history
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psp - RetroArch 64 - ppsspp|True
+`psp - RetroArch 64 - ppsspp`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7939,10 +10687,16 @@ psp - RetroArch 64 - ppsspp|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psp - RetroArch 32 - ppsspp|True
+`psp - RetroArch 32 - ppsspp`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7958,10 +10712,16 @@ psp - RetroArch 32 - ppsspp|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psp - RetroArch - ppsspp|True
+`psp - RetroArch - ppsspp`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -7976,13 +10736,19 @@ psp - RetroArch - ppsspp|True
 --activity-clear-task
 --activity-clear-top
 ```
+
+</details>
 
 # PlayStation Portable Minis
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pspminis - PPSSPP|False
+`pspminis - PPSSPP`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.ppsspp.ppsspp/.PpssppActivity
@@ -7993,10 +10759,16 @@ pspminis - PPSSPP|False
 --activity-clear-task  --activity-clear-top  --activity-no-history
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pspminis - PPSSPP Gold|False
+`pspminis - PPSSPP Gold`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.ppsspp.ppssppgold/org.ppsspp.ppsspp.PpssppActivity
@@ -8007,10 +10779,16 @@ pspminis - PPSSPP Gold|False
 --activity-clear-task  --activity-clear-top  --activity-no-history
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pspminis - RetroArch 64 - ppsspp|True
+`pspminis - RetroArch 64 - ppsspp`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8026,10 +10804,16 @@ pspminis - RetroArch 64 - ppsspp|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pspminis - RetroArch 32 - ppsspp|True
+`pspminis - RetroArch 32 - ppsspp`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8045,10 +10829,16 @@ pspminis - RetroArch 32 - ppsspp|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pspminis - RetroArch - ppsspp|True
+`pspminis - RetroArch - ppsspp`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8064,12 +10854,18 @@ pspminis - RetroArch - ppsspp|True
 --activity-clear-top
 ```
 
+</details>
+
 # Pokemon Mini
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pokemini - RetroArch 64 - pokemini|True
+`pokemini - RetroArch 64 - pokemini`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8085,10 +10881,16 @@ pokemini - RetroArch 64 - pokemini|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pokemini - RetroArch 32 - pokemini|True
+`pokemini - RetroArch 32 - pokemini`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8104,10 +10906,16 @@ pokemini - RetroArch 32 - pokemini|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pokemini - RetroArch - pokemini|True
+`pokemini - RetroArch - pokemini`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8123,12 +10931,18 @@ pokemini - RetroArch - pokemini|True
 --activity-clear-top
 ```
 
+</details>
+
 # Quake
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-quake - RetroArch 64 - tyrquake|True
+`quake - RetroArch 64 - tyrquake`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8139,10 +10953,16 @@ quake - RetroArch 64 - tyrquake|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-quake - RetroArch 32 - tyrquake|True
+`quake - RetroArch 32 - tyrquake`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8153,10 +10973,16 @@ quake - RetroArch 32 - tyrquake|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-quake - RetroArch - tyrquake|True
+`quake - RetroArch - tyrquake`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8167,12 +10993,18 @@ quake - RetroArch - tyrquake|True
 --activity-clear-top
 ```
 
+</details>
+
 # Quake II
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-quake2 - RetroArch 64 - vitaquake2|True
+`quake2 - RetroArch 64 - vitaquake2`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8183,10 +11015,16 @@ quake2 - RetroArch 64 - vitaquake2|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-quake2 - RetroArch 64 - vitaquake2 rogue|True
+`quake2 - RetroArch 64 - vitaquake2 rogue`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8197,10 +11035,16 @@ quake2 - RetroArch 64 - vitaquake2 rogue|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-quake2 - RetroArch 64 - vitaquake2 xatrix|True
+`quake2 - RetroArch 64 - vitaquake2 xatrix`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8211,10 +11055,16 @@ quake2 - RetroArch 64 - vitaquake2 xatrix|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-quake2 - RetroArch 64 - vitaquake2 zaero|True
+`quake2 - RetroArch 64 - vitaquake2 zaero`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8225,10 +11075,16 @@ quake2 - RetroArch 64 - vitaquake2 zaero|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-quake2 - RetroArch 32 - vitaquake2|True
+`quake2 - RetroArch 32 - vitaquake2`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8239,10 +11095,16 @@ quake2 - RetroArch 32 - vitaquake2|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-quake2 - RetroArch 32 - vitaquake2 rogue|True
+`quake2 - RetroArch 32 - vitaquake2 rogue`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8253,10 +11115,16 @@ quake2 - RetroArch 32 - vitaquake2 rogue|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-quake2 - RetroArch 32 - vitaquake2 xatrix|True
+`quake2 - RetroArch 32 - vitaquake2 xatrix`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8267,10 +11135,16 @@ quake2 - RetroArch 32 - vitaquake2 xatrix|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-quake2 - RetroArch 32 - vitaquake2 zaero|True
+`quake2 - RetroArch 32 - vitaquake2 zaero`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8281,10 +11155,16 @@ quake2 - RetroArch 32 - vitaquake2 zaero|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-quake2 - RetroArch - vitaquake2|True
+`quake2 - RetroArch - vitaquake2`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8295,10 +11175,16 @@ quake2 - RetroArch - vitaquake2|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-quake2 - RetroArch - vitaquake2 rogue|True
+`quake2 - RetroArch - vitaquake2 rogue`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8309,10 +11195,16 @@ quake2 - RetroArch - vitaquake2 rogue|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-quake2 - RetroArch - vitaquake2 xatrix|True
+`quake2 - RetroArch - vitaquake2 xatrix`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8323,10 +11215,16 @@ quake2 - RetroArch - vitaquake2 xatrix|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-quake2 - RetroArch - vitaquake2 zaero|True
+`quake2 - RetroArch - vitaquake2 zaero`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8337,12 +11235,18 @@ quake2 - RetroArch - vitaquake2 zaero|True
 --activity-clear-top
 ```
 
+</details>
+
 # RPGMaker
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-rpgmaker - RetroArch 64 - easyrpg|True
+`rpgmaker - RetroArch 64 - easyrpg`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8358,10 +11262,16 @@ rpgmaker - RetroArch 64 - easyrpg|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-rpgmaker - RetroArch 32 - easyrpg|True
+`rpgmaker - RetroArch 32 - easyrpg`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8377,10 +11287,16 @@ rpgmaker - RetroArch 32 - easyrpg|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-rpgmaker - RetroArch - easyrpg|True
+`rpgmaker - RetroArch - easyrpg`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8396,12 +11312,18 @@ rpgmaker - RetroArch - easyrpg|True
 --activity-clear-top
 ```
 
+</details>
+
 # ScummVM
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-scummvm - RetroArch 64 - scummvm|True
+`scummvm - RetroArch 64 - scummvm`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8417,10 +11339,16 @@ scummvm - RetroArch 64 - scummvm|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-scummvm - RetroArch 32 - scummvm|True
+`scummvm - RetroArch 32 - scummvm`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8436,10 +11364,16 @@ scummvm - RetroArch 32 - scummvm|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-scummvm - RetroArch - scummvm|True
+`scummvm - RetroArch - scummvm`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8455,12 +11389,18 @@ scummvm - RetroArch - scummvm|True
 --activity-clear-top
 ```
 
+</details>
+
 # Sega 32X
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-sega32x - RetroArch 64 - picodrive|True
+`sega32x - RetroArch 64 - picodrive`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8476,10 +11416,16 @@ sega32x - RetroArch 64 - picodrive|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-sega32x - RetroArch 32 - picodrive|True
+`sega32x - RetroArch 32 - picodrive`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8495,10 +11441,16 @@ sega32x - RetroArch 32 - picodrive|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-sega32x - RetroArch - picodrive|True
+`sega32x - RetroArch - picodrive`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8514,12 +11466,18 @@ sega32x - RetroArch - picodrive|True
 --activity-clear-top
 ```
 
+</details>
+
 # Sega CD
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-segacd - com.explusalpha.MdEmu|False
+`segacd - com.explusalpha.MdEmu`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.explusalpha.MdEmu/com.imagine.BaseActivity
@@ -8527,10 +11485,16 @@ segacd - com.explusalpha.MdEmu|False
 -d {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-segacd - RetroArch 64 - genesis_plus_gx|True
+`segacd - RetroArch 64 - genesis_plus_gx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8546,10 +11510,16 @@ segacd - RetroArch 64 - genesis_plus_gx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-segacd - RetroArch 64 - genesis_plus_gx_wide|True
+`segacd - RetroArch 64 - genesis_plus_gx_wide`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8565,10 +11535,16 @@ segacd - RetroArch 64 - genesis_plus_gx_wide|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-segacd - RetroArch 64 - picodrive|True
+`segacd - RetroArch 64 - picodrive`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8584,10 +11560,16 @@ segacd - RetroArch 64 - picodrive|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-segacd - RetroArch 32 - genesis_plus_gx|True
+`segacd - RetroArch 32 - genesis_plus_gx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8603,10 +11585,16 @@ segacd - RetroArch 32 - genesis_plus_gx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-segacd - RetroArch 32 - genesis_plus_gx_wide|True
+`segacd - RetroArch 32 - genesis_plus_gx_wide`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8622,10 +11610,16 @@ segacd - RetroArch 32 - genesis_plus_gx_wide|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-segacd - RetroArch 32 - picodrive|True
+`segacd - RetroArch 32 - picodrive`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8641,10 +11635,16 @@ segacd - RetroArch 32 - picodrive|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-segacd - RetroArch - genesis_plus_gx|True
+`segacd - RetroArch - genesis_plus_gx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8660,10 +11660,16 @@ segacd - RetroArch - genesis_plus_gx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-segacd - RetroArch - genesis_plus_gx_wide|True
+`segacd - RetroArch - genesis_plus_gx_wide`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8679,10 +11685,16 @@ segacd - RetroArch - genesis_plus_gx_wide|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-segacd - RetroArch - picodrive|True
+`segacd - RetroArch - picodrive`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8698,12 +11710,18 @@ segacd - RetroArch - picodrive|True
 --activity-clear-top
 ```
 
+</details>
+
 # Sega Game Gear
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gamegear - com.androidemu.gg|False
+`gamegear - com.androidemu.gg`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.androidemu.gg/.EmulatorActivity
@@ -8713,10 +11731,16 @@ gamegear - com.androidemu.gg|False
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gamegear - MasterGear|False
+`gamegear - MasterGear`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.fms.mg/com.fms.emulib.MainActivity
@@ -8727,10 +11751,16 @@ gamegear - MasterGear|False
 --activity-no-history
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gamegear - RetroArch 64 - genesis_plus_gx|True
+`gamegear - RetroArch 64 - genesis_plus_gx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8746,10 +11776,16 @@ gamegear - RetroArch 64 - genesis_plus_gx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gamegear - RetroArch 64 - genesis_plus_gx_wide|True
+`gamegear - RetroArch 64 - genesis_plus_gx_wide`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8765,10 +11801,16 @@ gamegear - RetroArch 64 - genesis_plus_gx_wide|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gamegear - RetroArch 64 - smsplus|True
+`gamegear - RetroArch 64 - smsplus`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8784,10 +11826,16 @@ gamegear - RetroArch 64 - smsplus|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gamegear - RetroArch 64 - picodrive|True
+`gamegear - RetroArch 64 - picodrive`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8803,10 +11851,16 @@ gamegear - RetroArch 64 - picodrive|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gamegear - RetroArch 64 - gearsystem|True
+`gamegear - RetroArch 64 - gearsystem`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8822,10 +11876,16 @@ gamegear - RetroArch 64 - gearsystem|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gamegear - RetroArch 32 - genesis_plus_gx|True
+`gamegear - RetroArch 32 - genesis_plus_gx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8841,10 +11901,16 @@ gamegear - RetroArch 32 - genesis_plus_gx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gamegear - RetroArch 32 - genesis_plus_gx_wide|True
+`gamegear - RetroArch 32 - genesis_plus_gx_wide`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8860,10 +11926,16 @@ gamegear - RetroArch 32 - genesis_plus_gx_wide|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gamegear - RetroArch 32 - smsplus|True
+`gamegear - RetroArch 32 - smsplus`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8879,10 +11951,16 @@ gamegear - RetroArch 32 - smsplus|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gamegear - RetroArch 32 - picodrive|True
+`gamegear - RetroArch 32 - picodrive`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8898,10 +11976,16 @@ gamegear - RetroArch 32 - picodrive|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gamegear - RetroArch 32 - gearsystem|True
+`gamegear - RetroArch 32 - gearsystem`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8917,10 +12001,16 @@ gamegear - RetroArch 32 - gearsystem|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gamegear - RetroArch - genesis_plus_gx|True
+`gamegear - RetroArch - genesis_plus_gx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8936,10 +12026,16 @@ gamegear - RetroArch - genesis_plus_gx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gamegear - RetroArch - genesis_plus_gx_wide|True
+`gamegear - RetroArch - genesis_plus_gx_wide`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8955,10 +12051,16 @@ gamegear - RetroArch - genesis_plus_gx_wide|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gamegear - RetroArch - smsplus|True
+`gamegear - RetroArch - smsplus`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8974,10 +12076,16 @@ gamegear - RetroArch - smsplus|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gamegear - RetroArch - picodrive|True
+`gamegear - RetroArch - picodrive`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -8993,10 +12101,16 @@ gamegear - RetroArch - picodrive|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-gamegear - RetroArch - gearsystem|True
+`gamegear - RetroArch - gearsystem`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9012,12 +12126,18 @@ gamegear - RetroArch - gearsystem|True
 --activity-clear-top
 ```
 
+</details>
+
 # Sega Genesis
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-genesis - com.explusalpha.MdEmu|False
+`genesis - com.explusalpha.MdEmu`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.explusalpha.MdEmu/com.imagine.BaseActivity
@@ -9026,10 +12146,16 @@ genesis - com.explusalpha.MdEmu|False
 -t application/zip
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-genesis - com.androidemu.gens|False
+`genesis - com.androidemu.gens`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.androidemu.gens/.EmulatorActivity
@@ -9037,10 +12163,16 @@ genesis - com.androidemu.gens|False
 -d {file.path}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-genesis - RetroArch 64 - genesis_plus_gx|True
+`genesis - RetroArch 64 - genesis_plus_gx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9056,10 +12188,16 @@ genesis - RetroArch 64 - genesis_plus_gx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-genesis - RetroArch 64 - genesis_plus_gx_wide|True
+`genesis - RetroArch 64 - genesis_plus_gx_wide`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9075,10 +12213,16 @@ genesis - RetroArch 64 - genesis_plus_gx_wide|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-genesis - RetroArch 64 - picodrive|True
+`genesis - RetroArch 64 - picodrive`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9094,10 +12238,16 @@ genesis - RetroArch 64 - picodrive|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-genesis - RetroArch 32 - genesis_plus_gx|True
+`genesis - RetroArch 32 - genesis_plus_gx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9113,10 +12263,16 @@ genesis - RetroArch 32 - genesis_plus_gx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-genesis - RetroArch 32 - genesis_plus_gx_wide|True
+`genesis - RetroArch 32 - genesis_plus_gx_wide`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9132,10 +12288,16 @@ genesis - RetroArch 32 - genesis_plus_gx_wide|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-genesis - RetroArch 32 - picodrive|True
+`genesis - RetroArch 32 - picodrive`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9151,10 +12313,16 @@ genesis - RetroArch 32 - picodrive|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-genesis - RetroArch - genesis_plus_gx|True
+`genesis - RetroArch - genesis_plus_gx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9170,10 +12338,16 @@ genesis - RetroArch - genesis_plus_gx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-genesis - RetroArch - genesis_plus_gx_wide|True
+`genesis - RetroArch - genesis_plus_gx_wide`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9189,10 +12363,16 @@ genesis - RetroArch - genesis_plus_gx_wide|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-genesis - RetroArch - picodrive|True
+`genesis - RetroArch - picodrive`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9208,12 +12388,18 @@ genesis - RetroArch - picodrive|True
 --activity-clear-top
 ```
 
+</details>
+
 # Sega Genesis MSU
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-genesismsu - RetroArch 64 - genesis_plus_gx|True
+`genesismsu - RetroArch 64 - genesis_plus_gx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9229,10 +12415,16 @@ genesismsu - RetroArch 64 - genesis_plus_gx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-genesismsu - RetroArch 64 - genesis_plus_gx_wide|True
+`genesismsu - RetroArch 64 - genesis_plus_gx_wide`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9248,10 +12440,16 @@ genesismsu - RetroArch 64 - genesis_plus_gx_wide|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-genesismsu - RetroArch 32 - genesis_plus_gx|True
+`genesismsu - RetroArch 32 - genesis_plus_gx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9267,10 +12465,16 @@ genesismsu - RetroArch 32 - genesis_plus_gx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-genesismsu - RetroArch 32 - genesis_plus_gx_wide|True
+`genesismsu - RetroArch 32 - genesis_plus_gx_wide`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9286,10 +12490,16 @@ genesismsu - RetroArch 32 - genesis_plus_gx_wide|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-genesismsu - RetroArch - genesis_plus_gx|True
+`genesismsu - RetroArch - genesis_plus_gx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9305,10 +12515,16 @@ genesismsu - RetroArch - genesis_plus_gx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-genesismsu - RetroArch - genesis_plus_gx_wide|True
+`genesismsu - RetroArch - genesis_plus_gx_wide`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9324,12 +12540,18 @@ genesismsu - RetroArch - genesis_plus_gx_wide|True
 --activity-clear-top
 ```
 
+</details>
+
 # Sega Master System
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-master - com.explusalpha.MdEmu|False
+`master - com.explusalpha.MdEmu`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.explusalpha.MdEmu/com.imagine.BaseActivity
@@ -9338,10 +12560,16 @@ master - com.explusalpha.MdEmu|False
 -t application/zip
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-master - RetroArch 64 - genesis_plus_gx|True
+`master - RetroArch 64 - genesis_plus_gx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9357,10 +12585,16 @@ master - RetroArch 64 - genesis_plus_gx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-master - RetroArch 64 - genesis_plus_gx_wide|True
+`master - RetroArch 64 - genesis_plus_gx_wide`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9376,10 +12610,16 @@ master - RetroArch 64 - genesis_plus_gx_wide|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-master - RetroArch 64 - smsplus|True
+`master - RetroArch 64 - smsplus`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9395,10 +12635,16 @@ master - RetroArch 64 - smsplus|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-master - RetroArch 64 - picodrive|True
+`master - RetroArch 64 - picodrive`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9414,10 +12660,16 @@ master - RetroArch 64 - picodrive|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-master - RetroArch 64 - gearsystem|True
+`master - RetroArch 64 - gearsystem`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9433,10 +12685,16 @@ master - RetroArch 64 - gearsystem|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-master - RetroArch 32 - genesis_plus_gx|True
+`master - RetroArch 32 - genesis_plus_gx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9452,10 +12710,16 @@ master - RetroArch 32 - genesis_plus_gx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-master - RetroArch 32 - genesis_plus_gx_wide|True
+`master - RetroArch 32 - genesis_plus_gx_wide`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9471,10 +12735,16 @@ master - RetroArch 32 - genesis_plus_gx_wide|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-master - RetroArch 32 - smsplus|True
+`master - RetroArch 32 - smsplus`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9490,10 +12760,16 @@ master - RetroArch 32 - smsplus|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-master - RetroArch 32 - picodrive|True
+`master - RetroArch 32 - picodrive`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9509,10 +12785,16 @@ master - RetroArch 32 - picodrive|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-master - RetroArch 32 - gearsystem|True
+`master - RetroArch 32 - gearsystem`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9528,10 +12810,16 @@ master - RetroArch 32 - gearsystem|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-master - RetroArch - genesis_plus_gx|True
+`master - RetroArch - genesis_plus_gx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9547,10 +12835,16 @@ master - RetroArch - genesis_plus_gx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-master - RetroArch - genesis_plus_gx_wide|True
+`master - RetroArch - genesis_plus_gx_wide`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9566,10 +12860,16 @@ master - RetroArch - genesis_plus_gx_wide|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-master - RetroArch - smsplus|True
+`master - RetroArch - smsplus`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9585,10 +12885,16 @@ master - RetroArch - smsplus|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-master - RetroArch - picodrive|True
+`master - RetroArch - picodrive`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9604,10 +12910,16 @@ master - RetroArch - picodrive|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-master - RetroArch - gearsystem|True
+`master - RetroArch - gearsystem`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9623,12 +12935,18 @@ master - RetroArch - gearsystem|True
 --activity-clear-top
 ```
 
+</details>
+
 # Sega NAOMI
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-naomi - com.flycast.emulator|False
+`naomi - com.flycast.emulator`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.flycast.emulator/com.reicast.emulator.MainActivity
@@ -9636,10 +12954,16 @@ naomi - com.flycast.emulator|False
 -d {file.path}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-naomi - RetroArch 64 - flycast|True
+`naomi - RetroArch 64 - flycast`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9655,10 +12979,16 @@ naomi - RetroArch 64 - flycast|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-naomi - RetroArch 32 - flycast|True
+`naomi - RetroArch 32 - flycast`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9674,10 +13004,16 @@ naomi - RetroArch 32 - flycast|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-naomi - RetroArch - flycast|True
+`naomi - RetroArch - flycast`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9693,12 +13029,18 @@ naomi - RetroArch - flycast|True
 --activity-clear-top
 ```
 
+</details>
+
 # Sega Pico
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pico - RetroArch 64 - picodrive|True
+`pico - RetroArch 64 - picodrive`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9714,10 +13056,16 @@ pico - RetroArch 64 - picodrive|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pico - RetroArch 32 - picodrive|True
+`pico - RetroArch 32 - picodrive`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9733,10 +13081,16 @@ pico - RetroArch 32 - picodrive|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-pico - RetroArch - picodrive|True
+`pico - RetroArch - picodrive`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9752,12 +13106,18 @@ pico - RetroArch - picodrive|True
 --activity-clear-top
 ```
 
+</details>
+
 # Sega Saturn
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-saturn - YabaSanshiro 2 Pro|False
+`saturn - YabaSanshiro 2 Pro`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.devmiyax.yabasanshioro2.pro/org.uoyabause.android.Yabause
@@ -9768,10 +13128,16 @@ saturn - YabaSanshiro 2 Pro|False
 --activity-no-history
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-saturn - YabaSanshiro 2|False
+`saturn - YabaSanshiro 2`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.devmiyax.yabasanshioro2/org.uoyabause.android.Yabause
@@ -9782,10 +13148,16 @@ saturn - YabaSanshiro 2|False
 --activity-no-history
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-saturn - YabaSanshiro Pro|False
+`saturn - YabaSanshiro Pro`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.uoyabause.android.pro/org.uoyabause.android.Yabause
@@ -9796,10 +13168,16 @@ saturn - YabaSanshiro Pro|False
 --activity-no-history
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-saturn - YabaSanshiro|False
+`saturn - YabaSanshiro`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.uoyabause.android/org.uoyabause.android.Yabause
@@ -9810,20 +13188,32 @@ saturn - YabaSanshiro|False
 --activity-no-history
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-saturn - Saturn.EMU|False
+`saturn - Saturn.EMU`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.explusalpha.SaturnEmu/com.imagine.BaseActivity
 -d {file.path}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-saturn - RetroArch 64 - beetle saturn|True
+`saturn - RetroArch 64 - beetle saturn`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9839,10 +13229,16 @@ saturn - RetroArch 64 - beetle saturn|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-saturn - RetroArch 64 - yabasanshiro|True
+`saturn - RetroArch 64 - yabasanshiro`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9858,10 +13254,16 @@ saturn - RetroArch 64 - yabasanshiro|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-saturn - RetroArch 64 - yabause|True
+`saturn - RetroArch 64 - yabause`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9877,10 +13279,16 @@ saturn - RetroArch 64 - yabause|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-saturn - RetroArch 32 - beetle saturn|True
+`saturn - RetroArch 32 - beetle saturn`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9896,10 +13304,16 @@ saturn - RetroArch 32 - beetle saturn|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-saturn - RetroArch 32 - yabasanshiro|True
+`saturn - RetroArch 32 - yabasanshiro`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9915,10 +13329,16 @@ saturn - RetroArch 32 - yabasanshiro|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-saturn - RetroArch 32 - yabause|True
+`saturn - RetroArch 32 - yabause`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9934,10 +13354,16 @@ saturn - RetroArch 32 - yabause|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-saturn - RetroArch - beetle saturn|True
+`saturn - RetroArch - beetle saturn`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9953,10 +13379,16 @@ saturn - RetroArch - beetle saturn|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-saturn - RetroArch - yabasanshiro|True
+`saturn - RetroArch - yabasanshiro`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9972,10 +13404,16 @@ saturn - RetroArch - yabasanshiro|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-saturn - RetroArch - yabause|True
+`saturn - RetroArch - yabause`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -9991,12 +13429,18 @@ saturn - RetroArch - yabause|True
 --activity-clear-top
 ```
 
+</details>
+
 # Sega SG1000
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-sg1000 - RetroArch 64 - gearsystem|True
+`sg1000 - RetroArch 64 - gearsystem`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10012,10 +13456,16 @@ sg1000 - RetroArch 64 - gearsystem|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-sg1000 - RetroArch 64 - bluemsx|True
+`sg1000 - RetroArch 64 - bluemsx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10031,10 +13481,16 @@ sg1000 - RetroArch 64 - bluemsx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-sg1000 - RetroArch 32 - gearsystem|True
+`sg1000 - RetroArch 32 - gearsystem`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10050,10 +13506,16 @@ sg1000 - RetroArch 32 - gearsystem|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-sg1000 - RetroArch 32 - bluemsx|True
+`sg1000 - RetroArch 32 - bluemsx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10069,10 +13531,16 @@ sg1000 - RetroArch 32 - bluemsx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-sg1000 - RetroArch - gearsystem|True
+`sg1000 - RetroArch - gearsystem`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10088,10 +13556,16 @@ sg1000 - RetroArch - gearsystem|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-sg1000 - RetroArch - bluemsx|True
+`sg1000 - RetroArch - bluemsx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10107,12 +13581,18 @@ sg1000 - RetroArch - bluemsx|True
 --activity-clear-top
 ```
 
+</details>
+
 # Sharp X1
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-x1 - RetroArch 64 - x1|True
+`x1 - RetroArch 64 - x1`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10128,10 +13608,16 @@ x1 - RetroArch 64 - x1|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-x1 - RetroArch 32 - x1|True
+`x1 - RetroArch 32 - x1`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10147,10 +13633,16 @@ x1 - RetroArch 32 - x1|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-x1 - RetroArch - x1|True
+`x1 - RetroArch - x1`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10166,12 +13658,18 @@ x1 - RetroArch - x1|True
 --activity-clear-top
 ```
 
+</details>
+
 # Sharp X68000
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-x68000 - RetroArch 64 - px68k|True
+`x68000 - RetroArch 64 - px68k`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10187,10 +13685,16 @@ x68000 - RetroArch 64 - px68k|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-x68000 - RetroArch 32 - px68k|True
+`x68000 - RetroArch 32 - px68k`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10206,10 +13710,16 @@ x68000 - RetroArch 32 - px68k|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-x68000 - RetroArch - px68k|True
+`x68000 - RetroArch - px68k`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10225,12 +13735,18 @@ x68000 - RetroArch - px68k|True
 --activity-clear-top
 ```
 
+</details>
+
 # Sony PlayStation
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psx - Duckstation|False
+`psx - Duckstation`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.github.stenzek.duckstation/.EmulationActivity
@@ -10240,10 +13756,16 @@ psx - Duckstation|False
 --activity-clear-top 
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psx - Duckstation (Legacy)|False
+`psx - Duckstation (Legacy)`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.github.stenzek.duckstation/.EmulationActivity
@@ -10253,10 +13775,16 @@ psx - Duckstation (Legacy)|False
 --activity-clear-top 
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psx - FPse|False
+`psx - FPse`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.emulator.fpse/.Main 
@@ -10266,10 +13794,16 @@ psx - FPse|False
 --activity-clear-top 
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psx - FPse64|False
+`psx - FPse64`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.emulator.fpse64/.Main 
@@ -10279,10 +13813,16 @@ psx - FPse64|False
 --activity-clear-top 
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psx - ePSXe|False
+`psx - ePSXe`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.epsxe.ePSXe/.ePSXe 
@@ -10292,10 +13832,16 @@ psx - ePSXe|False
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psx - Retroarch 64 - beetle psx hw|True
+`psx - Retroarch 64 - beetle psx hw`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
  -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10307,10 +13853,16 @@ psx - Retroarch 64 - beetle psx hw|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psx - Retroarch 64 - beetle psx|True
+`psx - Retroarch 64 - beetle psx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10322,10 +13874,16 @@ psx - Retroarch 64 - beetle psx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psx - RetroArch 64 - duckstation|True
+`psx - RetroArch 64 - duckstation`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10341,10 +13899,16 @@ psx - RetroArch 64 - duckstation|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psx - RetroArch 64 - pcsx_rearmed|True
+`psx - RetroArch 64 - pcsx_rearmed`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10360,10 +13924,16 @@ psx - RetroArch 64 - pcsx_rearmed|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psx - RetroArch 64 - swanstation|True
+`psx - RetroArch 64 - swanstation`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10379,10 +13949,16 @@ psx - RetroArch 64 - swanstation|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psx - Retroarch 32 - beetle psx hw|True
+`psx - Retroarch 32 - beetle psx hw`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
  -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10394,10 +13970,16 @@ psx - Retroarch 32 - beetle psx hw|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psx - Retroarch 32 - beetle psx|True
+`psx - Retroarch 32 - beetle psx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10409,10 +13991,16 @@ psx - Retroarch 32 - beetle psx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psx - RetroArch 32 - duckstation|True
+`psx - RetroArch 32 - duckstation`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10428,10 +14016,16 @@ psx - RetroArch 32 - duckstation|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psx - RetroArch 32 - pcsx_rearmed|True
+`psx - RetroArch 32 - pcsx_rearmed`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10447,10 +14041,16 @@ psx - RetroArch 32 - pcsx_rearmed|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psx - RetroArch 32 - swanstation|True
+`psx - RetroArch 32 - swanstation`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10466,10 +14066,16 @@ psx - RetroArch 32 - swanstation|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psx - Retroarch - beetle psx hw|True
+`psx - Retroarch - beetle psx hw`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
  -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10481,10 +14087,16 @@ psx - Retroarch - beetle psx hw|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psx - Retroarch - beetle psx|True
+`psx - Retroarch - beetle psx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10496,10 +14108,16 @@ psx - Retroarch - beetle psx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psx - RetroArch - duckstation|True
+`psx - RetroArch - duckstation`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10515,10 +14133,16 @@ psx - RetroArch - duckstation|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psx - RetroArch - pcsx_rearmed|True
+`psx - RetroArch - pcsx_rearmed`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10534,10 +14158,16 @@ psx - RetroArch - pcsx_rearmed|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-psx - RetroArch - swanstation|True
+`psx - RetroArch - swanstation`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10553,12 +14183,18 @@ psx - RetroArch - swanstation|True
 --activity-clear-top
 ```
 
+</details>
+
 # Sony PlayStation 2
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-ps2 - Aethersx2|True
+`ps2 - Aethersx2`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
  -n xyz.aethersx2.android/.EmulationActivity
@@ -10568,10 +14204,16 @@ ps2 - Aethersx2|True
 --activity-clear-top 
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-ps2 - Aethersx2 Turnip|True
+`ps2 - Aethersx2 Turnip`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
  -n xyz.aethersx2.custom/.EmulationActivity
@@ -10581,10 +14223,16 @@ ps2 - Aethersx2 Turnip|True
 --activity-clear-top 
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-ps2 - RetroArch 64 - play|True
+`ps2 - RetroArch 64 - play`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10600,10 +14248,16 @@ ps2 - RetroArch 64 - play|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-ps2 - RetroArch 32 - play|True
+`ps2 - RetroArch 32 - play`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10619,10 +14273,16 @@ ps2 - RetroArch 32 - play|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-ps2 - RetroArch - play|True
+`ps2 - RetroArch - play`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10638,11 +14298,17 @@ ps2 - RetroArch - play|True
 --activity-clear-top
 ```
 
+</details>
+
 # Sony PlayStation Vita
 
 Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
 :-------------------------|:-----------|:--
-vita - vita3k|False|True
+`vita - vita3k`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.vita3k.emulator/org.vita3k.emulator.Emulator
@@ -10650,12 +14316,18 @@ vita - vita3k|False|True
 -r(?<!\\\\),{tags.vita_game_id}
 ```
 
+</details>
+
 # SuperGrafx
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-supergrafx - com.PceEmu|False
+`supergrafx - com.PceEmu`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.PceEmu/com.imagine.BaseActivity
@@ -10663,10 +14335,16 @@ supergrafx - com.PceEmu|False
 -d {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-supergrafx - RetroArch 64 - mednafen_pce|True
+`supergrafx - RetroArch 64 - mednafen_pce`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10682,10 +14360,16 @@ supergrafx - RetroArch 64 - mednafen_pce|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-supergrafx - RetroArch 64 - mednafen_supergrafx|True
+`supergrafx - RetroArch 64 - mednafen_supergrafx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10701,10 +14385,16 @@ supergrafx - RetroArch 64 - mednafen_supergrafx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-supergrafx - RetroArch 32 - mednafen_pce|True
+`supergrafx - RetroArch 32 - mednafen_pce`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10720,10 +14410,16 @@ supergrafx - RetroArch 32 - mednafen_pce|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-supergrafx - RetroArch 32 - mednafen_supergrafx|True
+`supergrafx - RetroArch 32 - mednafen_supergrafx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10739,10 +14435,16 @@ supergrafx - RetroArch 32 - mednafen_supergrafx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-supergrafx - RetroArch - mednafen_pce|True
+`supergrafx - RetroArch - mednafen_pce`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10758,10 +14460,16 @@ supergrafx - RetroArch - mednafen_pce|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-supergrafx - RetroArch - mednafen_supergrafx|True
+`supergrafx - RetroArch - mednafen_supergrafx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10777,12 +14485,18 @@ supergrafx - RetroArch - mednafen_supergrafx|True
 --activity-clear-top
 ```
 
+</details>
+
 # Super Nintendo Entertainment System
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - com.explusalpha.Snes9xPlus|False
+`snes - com.explusalpha.Snes9xPlus`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.explusalpha.Snes9xPlus/com.imagine.BaseActivity
@@ -10791,10 +14505,16 @@ snes - com.explusalpha.Snes9xPlus|False
 -t application/zip
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 64 - snes9x|True
+`snes - RetroArch 64 - snes9x`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10810,10 +14530,16 @@ snes - RetroArch 64 - snes9x|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 64 - higan_sfc|True
+`snes - RetroArch 64 - higan_sfc`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10829,10 +14555,16 @@ snes - RetroArch 64 - higan_sfc|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 64 - higan_sfc_balanced|True
+`snes - RetroArch 64 - higan_sfc_balanced`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10848,10 +14580,16 @@ snes - RetroArch 64 - higan_sfc_balanced|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 64 - mednafen_supafaust|True
+`snes - RetroArch 64 - mednafen_supafaust`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10867,10 +14605,16 @@ snes - RetroArch 64 - mednafen_supafaust|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 64 - mednafen_snes|True
+`snes - RetroArch 64 - mednafen_snes`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10886,10 +14630,16 @@ snes - RetroArch 64 - mednafen_snes|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 64 - snes9x2002|True
+`snes - RetroArch 64 - snes9x2002`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10905,10 +14655,16 @@ snes - RetroArch 64 - snes9x2002|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 64 - snes9x2005_plus|True
+`snes - RetroArch 64 - snes9x2005_plus`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10924,10 +14680,16 @@ snes - RetroArch 64 - snes9x2005_plus|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 64 - snes9x2005|True
+`snes - RetroArch 64 - snes9x2005`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10943,10 +14705,16 @@ snes - RetroArch 64 - snes9x2005|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 64 - snes9x2010|True
+`snes - RetroArch 64 - snes9x2010`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10962,10 +14730,16 @@ snes - RetroArch 64 - snes9x2010|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 64 - bsnes2014_accuracy|True
+`snes - RetroArch 64 - bsnes2014_accuracy`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -10981,10 +14755,16 @@ snes - RetroArch 64 - bsnes2014_accuracy|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 64 - bsnes2014_balanced|True
+`snes - RetroArch 64 - bsnes2014_balanced`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11000,10 +14780,16 @@ snes - RetroArch 64 - bsnes2014_balanced|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 64 - bsnes2014_performance|True
+`snes - RetroArch 64 - bsnes2014_performance`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11019,10 +14805,16 @@ snes - RetroArch 64 - bsnes2014_performance|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 64 - bsnes_cplusplus98|True
+`snes - RetroArch 64 - bsnes_cplusplus98`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11038,10 +14830,16 @@ snes - RetroArch 64 - bsnes_cplusplus98|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 64 - bsnes|True
+`snes - RetroArch 64 - bsnes`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11057,10 +14855,16 @@ snes - RetroArch 64 - bsnes|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 64 - bsnes_hd_beta|True
+`snes - RetroArch 64 - bsnes_hd_beta`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11076,10 +14880,16 @@ snes - RetroArch 64 - bsnes_hd_beta|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 64 - bsnes_mercury_accuracy|True
+`snes - RetroArch 64 - bsnes_mercury_accuracy`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11095,10 +14905,16 @@ snes - RetroArch 64 - bsnes_mercury_accuracy|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 64 - bsnes_mercury_balanced|True
+`snes - RetroArch 64 - bsnes_mercury_balanced`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11114,10 +14930,16 @@ snes - RetroArch 64 - bsnes_mercury_balanced|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 64 - bsnes_mercury_performance|True
+`snes - RetroArch 64 - bsnes_mercury_performance`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11133,10 +14955,16 @@ snes - RetroArch 64 - bsnes_mercury_performance|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 64 - mesen-s|True
+`snes - RetroArch 64 - mesen-s`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11152,10 +14980,16 @@ snes - RetroArch 64 - mesen-s|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 32 - snes9x|True
+`snes - RetroArch 32 - snes9x`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11171,10 +15005,16 @@ snes - RetroArch 32 - snes9x|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 32 - higan_sfc|True
+`snes - RetroArch 32 - higan_sfc`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11190,10 +15030,16 @@ snes - RetroArch 32 - higan_sfc|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 32 - higan_sfc_balanced|True
+`snes - RetroArch 32 - higan_sfc_balanced`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11209,10 +15055,16 @@ snes - RetroArch 32 - higan_sfc_balanced|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 32 - mednafen_supafaust|True
+`snes - RetroArch 32 - mednafen_supafaust`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11228,10 +15080,16 @@ snes - RetroArch 32 - mednafen_supafaust|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 32 - mednafen_snes|True
+`snes - RetroArch 32 - mednafen_snes`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11247,10 +15105,16 @@ snes - RetroArch 32 - mednafen_snes|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 32 - snes9x2002|True
+`snes - RetroArch 32 - snes9x2002`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11266,10 +15130,16 @@ snes - RetroArch 32 - snes9x2002|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 32 - snes9x2005_plus|True
+`snes - RetroArch 32 - snes9x2005_plus`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11285,10 +15155,16 @@ snes - RetroArch 32 - snes9x2005_plus|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 32 - snes9x2005|True
+`snes - RetroArch 32 - snes9x2005`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11304,10 +15180,16 @@ snes - RetroArch 32 - snes9x2005|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 32 - snes9x2010|True
+`snes - RetroArch 32 - snes9x2010`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11323,10 +15205,16 @@ snes - RetroArch 32 - snes9x2010|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 32 - bsnes2014_accuracy|True
+`snes - RetroArch 32 - bsnes2014_accuracy`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11342,10 +15230,16 @@ snes - RetroArch 32 - bsnes2014_accuracy|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 32 - bsnes2014_balanced|True
+`snes - RetroArch 32 - bsnes2014_balanced`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11361,10 +15255,16 @@ snes - RetroArch 32 - bsnes2014_balanced|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 32 - bsnes2014_performance|True
+`snes - RetroArch 32 - bsnes2014_performance`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11380,10 +15280,16 @@ snes - RetroArch 32 - bsnes2014_performance|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 32 - bsnes_cplusplus98|True
+`snes - RetroArch 32 - bsnes_cplusplus98`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11399,10 +15305,16 @@ snes - RetroArch 32 - bsnes_cplusplus98|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 32 - bsnes|True
+`snes - RetroArch 32 - bsnes`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11418,10 +15330,16 @@ snes - RetroArch 32 - bsnes|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 32 - bsnes_hd_beta|True
+`snes - RetroArch 32 - bsnes_hd_beta`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11437,10 +15355,16 @@ snes - RetroArch 32 - bsnes_hd_beta|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 32 - bsnes_mercury_accuracy|True
+`snes - RetroArch 32 - bsnes_mercury_accuracy`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11456,10 +15380,16 @@ snes - RetroArch 32 - bsnes_mercury_accuracy|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 32 - bsnes_mercury_balanced|True
+`snes - RetroArch 32 - bsnes_mercury_balanced`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11475,10 +15405,16 @@ snes - RetroArch 32 - bsnes_mercury_balanced|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 32 - bsnes_mercury_performance|True
+`snes - RetroArch 32 - bsnes_mercury_performance`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11494,10 +15430,16 @@ snes - RetroArch 32 - bsnes_mercury_performance|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch 32 - mesen-s|True
+`snes - RetroArch 32 - mesen-s`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11513,10 +15455,16 @@ snes - RetroArch 32 - mesen-s|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch - snes9x|True
+`snes - RetroArch - snes9x`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11532,10 +15480,16 @@ snes - RetroArch - snes9x|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch - higan_sfc|True
+`snes - RetroArch - higan_sfc`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11551,10 +15505,16 @@ snes - RetroArch - higan_sfc|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch - higan_sfc_balanced|True
+`snes - RetroArch - higan_sfc_balanced`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11570,10 +15530,16 @@ snes - RetroArch - higan_sfc_balanced|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch - mednafen_supafaust|True
+`snes - RetroArch - mednafen_supafaust`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11589,10 +15555,16 @@ snes - RetroArch - mednafen_supafaust|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch - mednafen_snes|True
+`snes - RetroArch - mednafen_snes`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11608,10 +15580,16 @@ snes - RetroArch - mednafen_snes|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch - snes9x2002|True
+`snes - RetroArch - snes9x2002`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11627,10 +15605,16 @@ snes - RetroArch - snes9x2002|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch - snes9x2005_plus|True
+`snes - RetroArch - snes9x2005_plus`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11646,10 +15630,16 @@ snes - RetroArch - snes9x2005_plus|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch - snes9x2005|True
+`snes - RetroArch - snes9x2005`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11665,10 +15655,16 @@ snes - RetroArch - snes9x2005|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch - snes9x2010|True
+`snes - RetroArch - snes9x2010`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11684,10 +15680,16 @@ snes - RetroArch - snes9x2010|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch - bsnes2014_accuracy|True
+`snes - RetroArch - bsnes2014_accuracy`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11703,10 +15705,16 @@ snes - RetroArch - bsnes2014_accuracy|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch - bsnes2014_balanced|True
+`snes - RetroArch - bsnes2014_balanced`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11722,10 +15730,16 @@ snes - RetroArch - bsnes2014_balanced|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch - bsnes2014_performance|True
+`snes - RetroArch - bsnes2014_performance`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11741,10 +15755,16 @@ snes - RetroArch - bsnes2014_performance|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch - bsnes_cplusplus98|True
+`snes - RetroArch - bsnes_cplusplus98`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11760,10 +15780,16 @@ snes - RetroArch - bsnes_cplusplus98|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch - bsnes|True
+`snes - RetroArch - bsnes`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11779,10 +15805,16 @@ snes - RetroArch - bsnes|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch - bsnes_hd_beta|True
+`snes - RetroArch - bsnes_hd_beta`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11798,10 +15830,16 @@ snes - RetroArch - bsnes_hd_beta|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch - bsnes_mercury_accuracy|True
+`snes - RetroArch - bsnes_mercury_accuracy`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11817,10 +15855,16 @@ snes - RetroArch - bsnes_mercury_accuracy|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch - bsnes_mercury_balanced|True
+`snes - RetroArch - bsnes_mercury_balanced`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11836,10 +15880,16 @@ snes - RetroArch - bsnes_mercury_balanced|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch - bsnes_mercury_performance|True
+`snes - RetroArch - bsnes_mercury_performance`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11855,10 +15905,16 @@ snes - RetroArch - bsnes_mercury_performance|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snes - RetroArch - mesen-s|True
+`snes - RetroArch - mesen-s`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11874,12 +15930,18 @@ snes - RetroArch - mesen-s|True
 --activity-clear-top
 ```
 
+</details>
+
 # Super Nintendo Entertainment System MSU1
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snesmsu1 - com.explusalpha.Snes9xPlus|False
+`snesmsu1 - com.explusalpha.Snes9xPlus`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.explusalpha.Snes9xPlus/com.imagine.BaseActivity
@@ -11888,10 +15950,16 @@ snesmsu1 - com.explusalpha.Snes9xPlus|False
 -t application/zip
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snesmsu1 - RetroArch 64 - snes9x|True
+`snesmsu1 - RetroArch 64 - snes9x`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11907,10 +15975,16 @@ snesmsu1 - RetroArch 64 - snes9x|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snesmsu1 - RetroArch 64 - bsnes|True
+`snesmsu1 - RetroArch 64 - bsnes`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11926,10 +16000,16 @@ snesmsu1 - RetroArch 64 - bsnes|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snesmsu1 - RetroArch 64 - bsnes_hd_beta|True
+`snesmsu1 - RetroArch 64 - bsnes_hd_beta`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11945,10 +16025,16 @@ snesmsu1 - RetroArch 64 - bsnes_hd_beta|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snesmsu1 - RetroArch 64 - mesen-s|True
+`snesmsu1 - RetroArch 64 - mesen-s`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11964,10 +16050,16 @@ snesmsu1 - RetroArch 64 - mesen-s|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snesmsu1 - RetroArch 32 - snes9x|True
+`snesmsu1 - RetroArch 32 - snes9x`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -11983,10 +16075,16 @@ snesmsu1 - RetroArch 32 - snes9x|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snesmsu1 - RetroArch 32 - bsnes|True
+`snesmsu1 - RetroArch 32 - bsnes`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12002,10 +16100,16 @@ snesmsu1 - RetroArch 32 - bsnes|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snesmsu1 - RetroArch 32 - bsnes_hd_beta|True
+`snesmsu1 - RetroArch 32 - bsnes_hd_beta`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12021,10 +16125,16 @@ snesmsu1 - RetroArch 32 - bsnes_hd_beta|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snesmsu1 - RetroArch 32 - mesen-s|True
+`snesmsu1 - RetroArch 32 - mesen-s`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12040,10 +16150,16 @@ snesmsu1 - RetroArch 32 - mesen-s|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snesmsu1 - RetroArch - snes9x|True
+`snesmsu1 - RetroArch - snes9x`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12059,10 +16175,16 @@ snesmsu1 - RetroArch - snes9x|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snesmsu1 - RetroArch - bsnes|True
+`snesmsu1 - RetroArch - bsnes`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12078,10 +16200,16 @@ snesmsu1 - RetroArch - bsnes|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snesmsu1 - RetroArch - bsnes_hd_beta|True
+`snesmsu1 - RetroArch - bsnes_hd_beta`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12097,10 +16225,16 @@ snesmsu1 - RetroArch - bsnes_hd_beta|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-snesmsu1 - RetroArch - mesen-s|True
+`snesmsu1 - RetroArch - mesen-s`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12116,12 +16250,18 @@ snesmsu1 - RetroArch - mesen-s|True
 --activity-clear-top
 ```
 
+</details>
+
 # TIC80
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-tic80 - RetroArch 64 - tic80|True
+`tic80 - RetroArch 64 - tic80`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12137,10 +16277,16 @@ tic80 - RetroArch 64 - tic80|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-tic80 - RetroArch 32 - tic80|True
+`tic80 - RetroArch 32 - tic80`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12156,10 +16302,16 @@ tic80 - RetroArch 32 - tic80|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-tic80 - RetroArch - tic80|True
+`tic80 - RetroArch - tic80`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12175,12 +16327,18 @@ tic80 - RetroArch - tic80|True
 --activity-clear-top
 ```
 
+</details>
+
 # TurboGrafx 16
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-tg16 - com.PceEmu|False
+`tg16 - com.PceEmu`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.PceEmu/com.imagine.BaseActivity
@@ -12189,10 +16347,16 @@ tg16 - com.PceEmu|False
 -t application/zip
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-tg16 - RetroArch 64 - mednafen_pce_fast|True
+`tg16 - RetroArch 64 - mednafen_pce_fast`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12208,10 +16372,16 @@ tg16 - RetroArch 64 - mednafen_pce_fast|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-tg16 - RetroArch 64 - mednafen_pce|True
+`tg16 - RetroArch 64 - mednafen_pce`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12227,10 +16397,16 @@ tg16 - RetroArch 64 - mednafen_pce|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-tg16 - RetroArch 32 - mednafen_pce_fast|True
+`tg16 - RetroArch 32 - mednafen_pce_fast`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12246,10 +16422,16 @@ tg16 - RetroArch 32 - mednafen_pce_fast|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-tg16 - RetroArch 32 - mednafen_pce|True
+`tg16 - RetroArch 32 - mednafen_pce`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12265,10 +16447,16 @@ tg16 - RetroArch 32 - mednafen_pce|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-tg16 - RetroArch - mednafen_pce_fast|True
+`tg16 - RetroArch - mednafen_pce_fast`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12284,10 +16472,16 @@ tg16 - RetroArch - mednafen_pce_fast|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-tg16 - RetroArch - mednafen_pce|True
+`tg16 - RetroArch - mednafen_pce`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12302,13 +16496,19 @@ tg16 - RetroArch - mednafen_pce|True
 --activity-clear-task
 --activity-clear-top
 ```
+
+</details>
 
 # TurboGrafx CD
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-tgcd - com.PceEmu|False
+`tgcd - com.PceEmu`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.PceEmu/com.imagine.BaseActivity
@@ -12317,10 +16517,16 @@ tgcd - com.PceEmu|False
 -t application/zip
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-tgcd - RetroArch 64 - mednafen_pce_fast|True
+`tgcd - RetroArch 64 - mednafen_pce_fast`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12336,10 +16542,16 @@ tgcd - RetroArch 64 - mednafen_pce_fast|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-tgcd - RetroArch 64 - mednafen_pce|True
+`tgcd - RetroArch 64 - mednafen_pce`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12355,10 +16567,16 @@ tgcd - RetroArch 64 - mednafen_pce|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-tgcd - RetroArch 32 - mednafen_pce_fast|True
+`tgcd - RetroArch 32 - mednafen_pce_fast`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12374,10 +16592,16 @@ tgcd - RetroArch 32 - mednafen_pce_fast|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-tgcd - RetroArch 32 - mednafen_pce|True
+`tgcd - RetroArch 32 - mednafen_pce`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12393,10 +16617,16 @@ tgcd - RetroArch 32 - mednafen_pce|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-tgcd - RetroArch - mednafen_pce_fast|True
+`tgcd - RetroArch - mednafen_pce_fast`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12412,10 +16642,16 @@ tgcd - RetroArch - mednafen_pce_fast|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-tgcd - RetroArch - mednafen_pce|True
+`tgcd - RetroArch - mednafen_pce`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12431,12 +16667,18 @@ tgcd - RetroArch - mednafen_pce|True
 --activity-clear-top
 ```
 
+</details>
+
 # Uzebox
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-uzebox - RetroArch 64 - uzem|True
+`uzebox - RetroArch 64 - uzem`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12452,10 +16694,16 @@ uzebox - RetroArch 64 - uzem|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-uzebox - RetroArch 32 - uzem|True
+`uzebox - RetroArch 32 - uzem`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12471,10 +16719,16 @@ uzebox - RetroArch 32 - uzem|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-uzebox - RetroArch - uzem|True
+`uzebox - RetroArch - uzem`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12490,12 +16744,18 @@ uzebox - RetroArch - uzem|True
 --activity-clear-top
 ```
 
+</details>
+
 # Vectrex
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-vectrex - RetroArch 64 - vecx|True
+`vectrex - RetroArch 64 - vecx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12511,10 +16771,16 @@ vectrex - RetroArch 64 - vecx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-vectrex - RetroArch 32 - vecx|True
+`vectrex - RetroArch 32 - vecx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12530,10 +16796,16 @@ vectrex - RetroArch 32 - vecx|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-vectrex - RetroArch - vecx|True
+`vectrex - RetroArch - vecx`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12549,12 +16821,18 @@ vectrex - RetroArch - vecx|True
 --activity-clear-top
 ```
 
+</details>
+
 # Video Player
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-videos - VLC for Android|True
+`videos - VLC for Android`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity
@@ -12564,10 +16842,16 @@ videos - VLC for Android|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-videos - mpv-android|True
+`videos - mpv-android`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n is.xyz.mpv/is.xyz.mpv.MPVActivity
@@ -12577,10 +16861,16 @@ videos - mpv-android|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-videos - RetroArch 64 - ffmpeg|True
+`videos - RetroArch 64 - ffmpeg`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12596,10 +16886,16 @@ videos - RetroArch 64 - ffmpeg|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-videos - RetroArch 32 - ffmpeg|True
+`videos - RetroArch 32 - ffmpeg`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12615,10 +16911,16 @@ videos - RetroArch 32 - ffmpeg|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-videos - RetroArch - ffmpeg|True
+`videos - RetroArch - ffmpeg`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12634,12 +16936,18 @@ videos - RetroArch - ffmpeg|True
 --activity-clear-top
 ```
 
+</details>
+
 # Virtual Boy
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-virtualboy - vvs|False
+`virtualboy - vvs`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.simongellis.vvb/com.simongellis.vvb.MainActivity
@@ -12647,10 +16955,16 @@ virtualboy - vvs|False
 -d {file.uri}
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-virtualboy - RetroArch 64 - mednafen_vb|True
+`virtualboy - RetroArch 64 - mednafen_vb`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12666,10 +16980,16 @@ virtualboy - RetroArch 64 - mednafen_vb|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-virtualboy - RetroArch 32 - mednafen_vb|True
+`virtualboy - RetroArch 32 - mednafen_vb`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12685,10 +17005,16 @@ virtualboy - RetroArch 32 - mednafen_vb|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-virtualboy - RetroArch - mednafen_vb|True
+`virtualboy - RetroArch - mednafen_vb`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12704,12 +17030,18 @@ virtualboy - RetroArch - mednafen_vb|True
 --activity-clear-top
 ```
 
+</details>
+
 # WASM4
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wasm4 - RetroArch 64 - wasm4|True
+`wasm4 - RetroArch 64 - wasm4`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12725,10 +17057,16 @@ wasm4 - RetroArch 64 - wasm4|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wasm4 - RetroArch 32 - wasm4|True
+`wasm4 - RetroArch 32 - wasm4`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12744,10 +17082,16 @@ wasm4 - RetroArch 32 - wasm4|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wasm4 - RetroArch - wasm4|True
+`wasm4 - RetroArch - wasm4`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12763,12 +17107,18 @@ wasm4 - RetroArch - wasm4|True
 --activity-clear-top
 ```
 
+</details>
+
 # Watara Supervision
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-supervision - Retroarch 64 - Potator|False
+`supervision - Retroarch 64 - Potator`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12784,10 +17134,16 @@ supervision - Retroarch 64 - Potator|False
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-supervision - Retroarch 32 - Potator|False
+`supervision - Retroarch 32 - Potator`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12803,10 +17159,16 @@ supervision - Retroarch 32 - Potator|False
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-supervision - Retroarch - Potator|False
+`supervision - Retroarch - Potator`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12822,12 +17184,18 @@ supervision - Retroarch - Potator|False
 --activity-clear-top
 ```
 
+</details>
+
 # WonderSwan
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-ws - Retroarch 64 - Beetle Cygne|False
+`ws - Retroarch 64 - Beetle Cygne`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12843,10 +17211,16 @@ ws - Retroarch 64 - Beetle Cygne|False
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-ws - Retroarch 32 - Beetle Cygne|False
+`ws - Retroarch 32 - Beetle Cygne`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12862,10 +17236,16 @@ ws - Retroarch 32 - Beetle Cygne|False
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-ws - Retroarch - Beetle Cygne|False
+`ws - Retroarch - Beetle Cygne`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12880,13 +17260,19 @@ ws - Retroarch - Beetle Cygne|False
 --activity-clear-task
 --activity-clear-top
 ```
+
+</details>
 
 # WonderSwan Color
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wsc - Retroarch 64 - Beetle Cygne|False
+`wsc - Retroarch 64 - Beetle Cygne`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12902,10 +17288,16 @@ wsc - Retroarch 64 - Beetle Cygne|False
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wsc - Retroarch 32 - Beetle Cygne|False
+`wsc - Retroarch 32 - Beetle Cygne`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12921,10 +17313,16 @@ wsc - Retroarch 32 - Beetle Cygne|False
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-wsc - Retroarch - Beetle Cygne|False
+`wsc - Retroarch - Beetle Cygne`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12940,12 +17338,18 @@ wsc - Retroarch - Beetle Cygne|False
 --activity-clear-top
 ```
 
+</details>
+
 # ZX81
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-zx81 - RetroArch 64 - 81|True
+`zx81 - RetroArch 64 - 81`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12961,10 +17365,16 @@ zx81 - RetroArch 64 - 81|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-zx81 - RetroArch 32 - 81|True
+`zx81 - RetroArch 32 - 81`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12980,10 +17390,16 @@ zx81 - RetroArch 32 - 81|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-zx81 - RetroArch - 81|True
+`zx81 - RetroArch - 81`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -12999,12 +17415,18 @@ zx81 - RetroArch - 81|True
 --activity-clear-top
 ```
 
+</details>
+
 # ZX Spectrum
 
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-zxspectrum - RetroArch 64 - fuse|True
+`zxspectrum - RetroArch 64 - fuse`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -13020,10 +17442,16 @@ zxspectrum - RetroArch 64 - fuse|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-zxspectrum - RetroArch 32 - fuse|True
+`zxspectrum - RetroArch 32 - fuse`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -13039,10 +17467,16 @@ zxspectrum - RetroArch 32 - fuse|True
 --activity-clear-top
 ```
 
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-zxspectrum - RetroArch - fuse|True
+`zxspectrum - RetroArch - fuse`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
@@ -13058,33 +17492,51 @@ zxspectrum - RetroArch - fuse|True
 --activity-clear-top
 ```
 
+</details>
+
 # Test Platforms
 
 ## Magic DosBox
 
 Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
 :-------------------------|:-----------|:--
-Magic DosBox Lite|True|True
+`Magic DosBox Lite`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n bruenor.magicbox.free/bruenor.magicbox.free.uiGameStarterActivity
 -e intent_msg1 {tags.game_id}
 ```
 
+</details>
+
 Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
 :-------------------------|:-----------|:--
-Magic DosBox|True|True
+`Magic DosBox`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n bruenor.magicbox/bruenor.magicbox.uiGameStarterActivity
 -e intent_msg1 {tags.game_id}
 ```
 
+</details>
+
 ## Moonlight Game Streaming
 
 Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
 :-------------------------|:-----------|:--
-moonlight|True|True
+`moonlight`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
 
 ```
 -n com.limelight/com.limelight.ShortcutTrampoline
@@ -13093,3 +17545,5 @@ moonlight|True|True
 --es Name PCNAMEHERE
 --es AppId {tags.moonlight_id}
 ```
+
+</details>
