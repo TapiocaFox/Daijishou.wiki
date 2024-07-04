@@ -606,9 +606,22 @@ RetroArch\system\np2kai\ |sound.rom
 
 ## Nintendo Game & Watch
 
-Player             |BIOS Required|Download      |File Extension
-:------------------|:------------|:-------------|:-------------
-GW                 |❌           |RetroArch Core|.mgw, .zip, .7z
+Player             |BIOS Required|Download      |File Extension|Romset
+:------------------|:------------|:-------------|:-------------|:----
+GW                 |❌           |RetroArch Core|.mgw, .zip, .7z|No-Intro
+MESS               |❌          |RetroArch Core|.zip, 7z|MAME
+
+<details>
+<summary>MESS Core artwork</summary>
+<br>
+
+Game & Watch artwork goes into the mame artwork folder
+
+Artwork folder|
+:------------|
+RetroArch/system/mame/artwork/*.zip
+
+</details>
 
 ## Nintendo Game Boy
 
