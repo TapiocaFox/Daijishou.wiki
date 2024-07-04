@@ -942,7 +942,15 @@ Retro8-lr|❌           |RetroArch Core|.p8, .png
 
 * Install core:
 
-> RetroArch > Settings > Core > Manage Cores > Install or Restore Core > select `fake08_libretro.so`
+> RetroArch > Settings > Core > Manage Cores > Install or Restore Core > select `fake08_libretro_android.so`
+
+</details>
+
+<details>
+<summary>RetroArch loading image fix</summary>
+<br>
+
+> Open RetroArch > Settings > User Interface > File Browser > disable Use Built-In image Viewer > Save configuration 
 
 </details>
 
