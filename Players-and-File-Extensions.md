@@ -1196,7 +1196,7 @@ Picodrive-lr|❌          |RetroArch Core|.32x .zip, .7z
 
 Player                  |BIOS Required|Download      |Mirror|File Extension
 :-----------------------|:------------|:-------------|:-----|:-------------
-MD.Emu                  |✅          |[Google Play](com.explusalpha.MdEmu)[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.cue
+MD.Emu                  |✅          |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.MdEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.cue
 Genesis Plus GX-lr      |✅          |RetroArch Core||.bin/cue, .chd
 Genesis Plus GX Wide-lr |✅          |RetroArch Core||.bin/cue, .chd
 Picodrive-lr            |✅          |RetroArch Core||.bin/cue, .chd
