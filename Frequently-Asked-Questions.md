@@ -129,6 +129,7 @@ If the above doesn't work and [RAWeb](https://github.com/RetroAchievements/RAWeb
 |M.A.M.E|mame
 |Magnavox Odyssey 2|odyssey2
 |Megaduck|megaduck
+|Moonlight Game Streaming|moonlight
 |MSX|msx
 |NEC PC-88|pc88
 |NEC PC-98|pc98
@@ -147,6 +148,7 @@ If the above doesn't work and [RAWeb](https://github.com/RetroAchievements/RAWeb
 |Nintendo Virtual Boy|virtualboy
 |Nintendo Wii|wii
 |Nintnedo Entertainment System|nes|famicom
+|Nokia N-Gage|ngage
 |Palm OS|palm
 |Philips CD-i|cdi
 |Philips Videopac+ G7400|g7400
@@ -176,6 +178,7 @@ If the above doesn't work and [RAWeb](https://github.com/RetroAchievements/RAWeb
 |Sony PlayStation 2|ps2
 |Sony PlayStation Portable|psp
 |Sony PlayStation Portable Minis|pspminis
+|Sony PlayStation Vita|vita
 |Super Nintendo|snes|sfc
 |Super Nintendo MSU-1|snesmsu1
 |SuperGrafx|supergrafx
@@ -189,3 +192,13 @@ If the above doesn't work and [RAWeb](https://github.com/RetroAchievements/RAWeb
 |ZX81|zx81
 
 </details>
+
+# YabaSanshiro 2 Pro not loading games
+
+Answer|
+:-----|
+YabaSanshiro 2 Pro currently has issues loading `.bin/.cue` from frontends or adb session
+
+Fix|
+:--
+Convert your games to `.chd` format
