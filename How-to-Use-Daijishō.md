@@ -326,7 +326,32 @@ Command                                           |Action/Example   |Data Type|D
 </details>
 
 <details>
-<summary>Moonlight file Powershell Generator</summary>
+<summary>Moonlight File Generator Python Script</summary>
+<br>
+
+* Created by Jetup13
+
+Needed|Info
+:-----|:----
+[Moonlight (Portable)](https://github.com/moonlight-stream/moonlight-qt/releases)|
+[Moonlight Android](https://play.google.com/store/apps/details?id=com.limelight)|
+[Moonlight File Generator Script](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MoonlightFileGenerator.py)|Right Click > Download Link
+
+Steps|Tips
+:----|:----
+Download Moonlight Portable|
+Extract zip > launch Moonlight.exe > Link PC with device|
+Install Moonlight on Android > Link PC|
+Run MoonlightFileGenerator.py > Locate Moonlight.ini within Moonlight portable folder|*\Moonlight Game Streaming Project\Moonlight.ini|
+Select "Create Daijishou Moonlight files"|
+Copy the moonlight folder and files it generated near your Moonlight.ini folder to your device|
+Import Moonlight.json platform within [Daijishou](https://github.com/TapiocaFox/Daijishou/wiki/How-to-Use-Daijish%C5%8D#adding-platforms-manually)|
+Add moonlight folder path to Moonlight platform|
+
+</details>
+
+<details>
+<summary>Moonlight file Powershell Generator (Old)</summary>
 <br>
 
 * Created by `kris33`
