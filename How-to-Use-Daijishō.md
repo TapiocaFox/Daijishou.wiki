@@ -292,11 +292,10 @@ Command                                           |Action/Example   |Data Type|D
 <summary>Moonlight: UUID & Name</summary>
 <br>
 
-* Open Moonlight > Long press the computer and copy both `Name` and `UUID` (Example: `PC` and `111111-1111-1111-1111111`)
+* Open Moonlight > Long press the computer and copy they computers `UUID` (Example: `111111-1111-1111-1111111`)
 * Open Daijishou > Settings > Library > Inspect Players > moonlight
 * Replace the `UUIDHERE` with your UUID
-* Replace the `PCNAMEHERE` with your PC name
-* DO NOT SHARE YOUR UUID OR PC NAME
+* DO NOT SHARE YOUR UUID
 * Save player
 
 </details>
