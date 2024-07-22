@@ -11316,6 +11316,22 @@ Name                      |Kill process|
 
 # ScummVM
 
+Name                      |Kill process|[DPT?](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
+:-------------------------|:-----------|:-----
+`scummvm - scummvm debug`|True|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n org.scummvm.scummvm.debug/org.scummvm.scummvm.SplashActivity
+-a android.intent.action.MAIN
+-c android.intent.category.LAUNCHER
+-d {tags.scummvm_id}
+```
+
+</details>
 
 Name                      |Kill process|
 :-------------------------|:-----------|
@@ -14302,9 +14318,9 @@ Name                      |Kill process|
 
 # Sony PlayStation Vita
 
-Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
+Name                      |Kill process|[DPT?](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
 :-------------------------|:-----------|:--
-`vita - vita3k`|False
+`vita - vita3k`|False|True
 
 <details>
 <summary>am start argument</summary>
@@ -17498,9 +17514,9 @@ Name                      |Kill process|
 
 ## Magic DosBox
 
-Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
+Name                      |Kill process|[DPT?](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
 :-------------------------|:-----------|:--
-`Magic DosBox Lite`|True
+`Magic DosBox Lite`|True|True
 
 <details>
 <summary>am start argument</summary>
@@ -17513,9 +17529,9 @@ Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daij
 
 </details>
 
-Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
+Name                      |Kill process|[DPT?](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
 :-------------------------|:-----------|:--
-`Magic DosBox`|True
+`Magic DosBox`|True|True
 
 <details>
 <summary>am start argument</summary>
@@ -17530,9 +17546,9 @@ Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daij
 
 ## Moonlight Game Streaming
 
-Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
+Name                      |Kill process|[DPT?](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
 :-------------------------|:-----------|:--
-`moonlight`|True
+`moonlight`|True|True
 
 <details>
 <summary>am start argument</summary>
@@ -17540,9 +17556,7 @@ Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daij
 
 ```
 -n com.limelight/com.limelight.ShortcutTrampoline
---user 0
 --es UUID UUIDHERE
---es Name PCNAMEHERE
 --es AppId {tags.moonlight_id}
 ```
 
