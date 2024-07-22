@@ -5588,6 +5588,7 @@ Name                      |Kill process|
 ```
 
 </details>
+
 Name                      |Kill process|
 :-------------------------|:-----------|
 `gbc - RetroArch - doublecherrygb`|True
