@@ -289,7 +289,7 @@ Command                                           |Action/Example   |Data Type|D
 * Import [Moonlight.json to Daijishou](#adding-platforms-manually)
 
 <details>
-<summary>Moonlight: UUID & Name</summary>
+<summary>Moonlight: UUID</summary>
 <br>
 
 * Open Moonlight > Long press the computer and copy they computers `UUID` (Example: `111111-1111-1111-1111111`)
