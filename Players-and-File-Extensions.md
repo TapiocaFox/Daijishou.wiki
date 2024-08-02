@@ -1217,6 +1217,7 @@ bios_CD_U.bin|2EFD74E3232FF260E371B99F84024F7F
 
 Player            |BIOS Required|Download      |Mirror|File Extension
 :-----------------|:------------|:-------------|:-----|:-------------
+Saturn.emu        |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.SaturnEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.bin/cue, .chd
 YabaSanshiro      |❌           |N/A||.bin/cue, .chd
 YabaSanshiro Pro  |❌           |N/A||.bin/cue, .chd
 YabaSanshiro 2    |❌           |[Google Play](https://play.google.com/store/apps/details?id=org.devmiyax.yabasanshioro2)||.bin/cue, .chd
