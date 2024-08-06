@@ -1100,6 +1100,22 @@ Name                      |Kill process|
 
 </details>
 
+Name                      |Kill process|
+:-------------------------|:-----------|
+`atomiswave - com.flycast.emulator (dev build)`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n com.flycast.emulator/com.flycast.emulator.MainActivity
+-a android.intent.action.VIEW
+-d {file.path}
+```
+
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
@@ -3244,6 +3260,22 @@ Name                      |Kill process|
 
 ```
 -n com.flycast.emulator/com.reicast.emulator.MainActivity
+-a android.intent.action.VIEW
+-d {file.path}
+```
+
+</details>
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`dreamcast - com.flycast.emulator (dev build)`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n com.flycast.emulator/com.flycast.emulator.MainActivity
 -a android.intent.action.VIEW
 -d {file.path}
 ```
@@ -12967,6 +12999,22 @@ Name                      |Kill process|
 
 ```
 -n com.flycast.emulator/com.reicast.emulator.MainActivity
+-a android.intent.action.VIEW
+-d {file.path}
+```
+
+</details>
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`naomi - com.flycast.emulator (dev build)`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n com.flycast.emulator/com.flycast.emulator.MainActivity
 -a android.intent.action.VIEW
 -d {file.path}
 ```
