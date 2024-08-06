@@ -1019,6 +1019,7 @@ Player                  |BIOS Required|Download      |Mirror|File Extension
 Redream   |❌           |[Google Play](https://play.google.com/store/apps/details?id=io.recompiled.redream)||.chd
 Reicast   |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.reicast.emulator)|[Github](https://github.com/skmp/reicast-emulator/releases)|.chd, .zip, .7z
 Flycast   |✅           |[Github](https://github.com/flyinghead/flycast/releases)||.chd, .zip, .7z
+Flycast (dev build)|✅  |[Github](https://github.com/flyinghead/flycast/releases)||.chd, .zip, .7z
 Flycast-lr|✅           |RetroArch Core||.chd, .zip, .7z
 
 <details>
@@ -1074,6 +1075,7 @@ ScummVM-lr|❌           |RetroArch Core|.scummvm
 Player    |BIOS Required|Download      |Mirror|File Extension
 :---------|:------------|:-------------|:-----|:-------------
 Flycast   |✅           |[Github](https://github.com/flyinghead/flycast/releases)||.zip, .7z, .dat
+Flycast (dev build)|✅  |[Github](https://github.com/flyinghead/flycast/releases)||.zip, .7z, .dat
 Flycast-lr|✅           |RetroArch Core||.zip, .7z, .dat
 
 <details>
@@ -1253,6 +1255,7 @@ Player    |BIOS Required|Download      |Mirror|File Extension
 Redream   |❌           |[Google Play](https://play.google.com/store/apps/details?id=io.recompiled.redream)||.cdi, .chd, .gdi
 Reicast   |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.reicast.emulator)|[Github](https://github.com/skmp/reicast-emulator/releases)|.cdi, .chd, .gdi
 Flycast   |✅           |[Github](https://github.com/flyinghead/flycast/releases)||.cdi, .chd, .gdi
+Flycast (dev build)|✅  |[Github](https://github.com/flyinghead/flycast/releases)||.cdi, .chd, .gdi
 Flycast-lr|✅           |RetroArch Core||.cdi, .chd, .gdi
 
 <details>
