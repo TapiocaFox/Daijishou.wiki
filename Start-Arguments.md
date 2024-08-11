@@ -7707,6 +7707,24 @@ Name                      |Kill process|
 
 </details>
 
+Name                      |Kill process|
+:-------------------------|:-----------|
+`3ds - Mandarine`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n io.github.mandarine3ds.mandarine/.activities.EmulationActivity
+-a android.intent.action.VIEW
+-d {file.uri}
+--activity-clear-task
+--activity-clear-top
+```
+
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
