@@ -750,6 +750,7 @@ Citra MMJ Antutu   |❌           |[Github](https://github.com/weihuoya/citra/re
 Citra MMJ          |❌           |[Github](https://github.com/weihuoya/citra/releases)|org.citra.emu|.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf
 Lemonade           |❌           |N/A||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf
 Lime3DS            |❌           |[Github](https://github.com/Lime3DS/Lime3DS)||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf
+Mandarine          |❌           |[Github](https://github.com/mandarine3ds/mandarine/releases)||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf
 
 ## Nintendo Entertainment System
 
