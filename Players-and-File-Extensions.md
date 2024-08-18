@@ -632,6 +632,7 @@ Pizza Boy C Pro    |❌           |[Google Play](https://play.google.com/store/a
 GBC.emu            |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.GbcEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.bin, .cgb, .dmg, .gb, .gbs, .rom, .sgb|❌
 My OldBoy! Lite    |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.fastemulator.gbcfree)||.bin, .cgb, .dmg, .gb, .gbc, .gbs, .rom, .sgb|❌
 My OldBoy!         |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.fastemulator.gbc)||.bin, .cgb, .dmg, .gb, .gbc, .gbs, .rom, .sgb|❌
+SkyEmu             |❌           |[GitHub](https://github.com/skylersaleh/SkyEmu/releases)|[Dev](https://nightly.link/skylersaleh/SkyEmu/workflows/deploy_android/dev/AndroidRelease.zip)|.gb, .zip|✅
 Gambatte-lr        |❌           |RetroArch Core||.dmg, .gb, .zip, .7z|✅
 Gearboy-lr         |❌           |RetroArch Core||.cgb, .dmg, .gb, .sgb, .zip, .7z|✅
 Sameboy-lr         |❌           |RetroArch Core||.gb, .zip, .7z|✅
@@ -664,6 +665,7 @@ Pizza Boy C Pro    |❌           |[Google Play](https://play.google.com/store/a
 GBC.emu            |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.GbcEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.gbc, .zip, .7z|❌
 My OldBoy! Lite    |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.fastemulator.gbcfree)||.gbc, .zip, .7z|❌
 My OldBoy!         |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.fastemulator.gbc)||.gbc, .zip, .7z|❌
+SkyEmu             |❌           |[GitHub](https://github.com/skylersaleh/SkyEmu/releases)|[Dev](https://nightly.link/skylersaleh/SkyEmu/workflows/deploy_android/dev/AndroidRelease.zip)|.gbc, .zip|✅
 Gambatte-lr        |❌           |RetroArch Core||.gbc, .zip, .7z|✅
 Gearboy-lr         |❌           |RetroArch Core||.gbc, .zip, .7z|✅
 Sameboy-lr         |❌           |RetroArch Core||.gbc, .zip, .7z|✅
@@ -697,6 +699,7 @@ Pizza Boy A Pro    |❌           |[Google Play](https://play.google.com/store/a
 GBA.emu            |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.GbcEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.bin, .gba, .zip. .7z|❌
 My Boy! Lite       |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.fastemulator.gbafree)||.bin, .gba, .zip. .7z|❌
 My Boy!            |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.fastemulator.gba)||.bin, .gba, .zip. .7z|❌
+SkyEmu             |❌           |[GitHub](https://github.com/skylersaleh/SkyEmu/releases)|[Dev](https://nightly.link/skylersaleh/SkyEmu/workflows/deploy_android/dev/AndroidRelease.zip)|.gba, .zip|✅
 VBA-Next-lr        |❌           |RetroArch Core||.gba, .zip. .7z|✅
 VBA-M-lr           |❌           |RetroArch Core||.gba, .zip. .7z|✅
 mGBA-lr            |❌           |RetroArch Core||.bin, .gba, .zip. .7z|✅
@@ -722,6 +725,7 @@ Drastic DS         |❌           |[Google Play](https://play.google.com/store/a
 MelonDS            |❌          |[Google Play](https://play.google.com/store/apps/details?id=me.magnum.melonds)|[Dev Build](https://github.com/rafaelvcaetano/melonDS-android/actions)|.nds, .zip, .7z|✅
 MelonDS Nightly    |❌           |[Github](https://github.com/rafaelvcaetano/melonDS-android/releases/tag/nightly-release)||.nds, .zip, .7z|✅
 NooDS              |✅           |[Github](https://github.com/Hydr8gon/NooDS)||.nds|❌
+SkyEmu             |❌           |[GitHub](https://github.com/skylersaleh/SkyEmu/releases)|[Dev](https://nightly.link/skylersaleh/SkyEmu/workflows/deploy_android/dev/AndroidRelease.zip)|.nds, .zip|✅
 MelonDS-lr         |❌           |RetroArch Core||.nds, .zip, .7z|✅
 MelonDS DS-lr      |❌           |RetroArch Core||.nds, .zip, .7z|✅
 Desmume-lr         |❌           |RetroArch Core||.bin, .nds, .zip, .7z|✅
