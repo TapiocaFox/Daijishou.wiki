@@ -1450,8 +1450,9 @@ ps2-0200j-20040614.bin|Japan |0EEE5D1C779AA50E94EDD168B4EBF42E
 
 Player          |BIOS Required  |Download      |Mirror|File Extension
 :---------------|:--------------|:-------------|:-----|:-------------
-PPSSPP          |❌             |[Google Play](https://play.google.com/store/apps/details?id=org.ppsspp.ppsspp)|[Dev Build](https://buildbot.orphis.net/ppsspp/index.php)|.iso, .cso, .pbp, .chd
+PPSSPP          |❌             |[Google Play](https://play.google.com/store/apps/details?id=org.ppsspp.ppsspp)|[Dev Build](https://www.ppsspp.org/devbuilds/)|.iso, .cso, .pbp, .chd
 PPSSPP Gold     |❌             |[Google Play](https://play.google.com/store/apps/details?id=org.ppsspp.ppssppgold)||.iso, .cso, .pbp, .chd
+PPSSPP Legacy   |❌             |[Dev Build](https://www.ppsspp.org/devbuilds/)||.iso, .cso, .pbp, .chd
 PPSSPP-lr       |❌             |RetroArch Core||.iso, .cso, .pbp
 
 ## Sony PlayStation Vita
