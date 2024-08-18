@@ -12,9 +12,9 @@
 
 Name              |Download|Nightly|
 :-----------------|:-------|:------|
-RetroArch         |[Stable](https://buildbot.libretro.com/stable/1.16.0/android/RetroArch.apk)|[Nightly](https://buildbot.libretro.com/nightly/android/RetroArch.apk)|
-RetroArch Aarch64 |[Stable](https://buildbot.libretro.com/stable/1.16.0/android/RetroArch_aarch64.apk)|[Nightly](https://buildbot.libretro.com/nightly/android/RetroArch_aarch64.apk)
-RetroArch 32bit   |[Stable](https://buildbot.libretro.com/stable/1.16.0/android/RetroArch_ra32.apk)|[Nightly](https://buildbot.libretro.com/nightly/android/RetroArch_ra32.apk)
+RetroArch         |[Stable](https://buildbot.libretro.com/stable/1.19.1/android/RetroArch.apk)|[Nightly](https://buildbot.libretro.com/nightly/android/RetroArch.apk)|
+RetroArch Aarch64 |[Stable](https://buildbot.libretro.com/stable/1.19.1/android/RetroArch_aarch64.apk)|[Nightly](https://buildbot.libretro.com/nightly/android/RetroArch_aarch64.apk)
+RetroArch 32bit   |[Stable](https://buildbot.libretro.com/stable/1.19.1/android/RetroArch_ra32.apk)|[Nightly](https://buildbot.libretro.com/nightly/android/RetroArch_ra32.apk)
 
 RetroArch BIOS Folder|
 :--------------------|
