@@ -1093,9 +1093,9 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.flycast.emulator/com.reicast.emulator.MainActivity
+-n com.flycast.emulator/com.flycast.emulator.MainActivity
 -a android.intent.action.VIEW
--d {file.path}
+-d {file.uri}
 ```
 
 </details>
@@ -3259,9 +3259,9 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.flycast.emulator/com.reicast.emulator.MainActivity
+-n com.flycast.emulator/com.flycast.emulator.MainActivity
 -a android.intent.action.VIEW
--d {file.path}
+-d {file.uri}
 ```
 
 </details>
@@ -10715,6 +10715,25 @@ Name                      |Kill process|
 
 </details>
 
+Name                      |Kill process|
+:-------------------------|:-----------|
+`psp - PPSSPP Legacy`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n org.ppsspp.ppsspplegacy/org.ppsspp.ppsspp.PpssppActivity
+-a android.intent.action.VIEW
+-c android.intent.category.DEFAULT
+-d {file.uri}
+-t application/octet-stream
+--activity-clear-task  --activity-clear-top  --activity-no-history
+```
+
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
@@ -10823,6 +10842,25 @@ Name                      |Kill process|
 
 ```
 -n org.ppsspp.ppssppgold/org.ppsspp.ppsspp.PpssppActivity
+-a android.intent.action.VIEW
+-c android.intent.category.DEFAULT
+-d {file.uri}
+-t application/octet-stream
+--activity-clear-task  --activity-clear-top  --activity-no-history
+```
+
+</details>
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`pspminis - PPSSPP Legacy`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n org.ppsspp.ppsspplegacy/org.ppsspp.ppsspp.PpssppActivity
 -a android.intent.action.VIEW
 -c android.intent.category.DEFAULT
 -d {file.uri}
@@ -13016,9 +13054,9 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.flycast.emulator/com.reicast.emulator.MainActivity
+-n com.flycast.emulator/com.flycast.emulator.MainActivity
 -a android.intent.action.VIEW
--d {file.path}
+-d {file.uri}
 ```
 
 </details>
