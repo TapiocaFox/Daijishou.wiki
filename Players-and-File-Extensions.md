@@ -57,6 +57,92 @@ Player    |BIOS Required|Download      |File Extension|RetroAchievements
 Crocods-lr|❌           |RetroArch Core|.dsk, .kcr, .sna|❌
 Cap32-lr  |❌           |RetroArch Core|.cdt, .cpr, .dsk, .m3u, .sna, .tap, .voc, .zip|✅
 
+## Apple II
+
+Player    |BIOS Required|Download      |File Extension|RetroAchievements
+:---------|:------------|:-------------|:-------------|:----------------|
+MESS      |✅          |RetroArch Core|.cmd          |❌
+
+<details>
+<summary>Apple II BIOS</summary>
+<br>
+
+* BIOS are placed in the same folder as the ro
+
+BIOS|
+:---|
+apple2.zip
+apple2p.zip
+apple2e.zip
+apple2ee.zip
+apple2c.zip
+apple2cp.zip
+apple2gs.zip
+
+</details>
+
+<details>
+<summary>Apple II MESS Setup</summary>
+<br>
+
+Requirements|Info/Folders
+:-----------|:---
+MESS|RetroArch Core
+MAME|RetroArch Core
+MAME Support Romset|
+[MAME hash xml](https://github.com/mamedev/mame/tree/master/hash)|RetroArch/system/mame/hash/*.xml
+
+* Place your MAME AppleII roms into the folder based off the name of the hash xml file
+
+XML|Folder Example
+:--|:-------------
+apple2_cass.xml            |roms/apple2_cass/*.zip
+apple2_flop_clcracked.xml  |roms/apple2_flop_clcracked/*.zip
+apple2_flop_misc.xml       |roms/apple2_flop_misc/*.zip
+apple2_flop_orig.xml       |roms/apple2_flop_orig/*.zip
+apple2gs_flop_clcracked.xml|roms/apple2gs_flop_clcracked/*.zip
+apple2gs_flop_misc.xml     |roms/apple2gs_flop_misc/*.zip
+apple2gs_flop_orig.xml     |roms/apple2gs_flop_orig/*.zip
+
+* Place the XML file in the `RetroArch/system/mame/hash/` folder
+* Create .cmd files with the following details
+
+```
+systemshortname gamename -option
+```
+
+Example:
+
+```
+apple2ee pop -gameio joy
+```
+
+* Place *.cmd files in the same folder as the rom
+
+Example folder:
+
+```
+roms/apple2_flop_orig/pop.zip
+roms/apple2_flop_orig/pop.cmd
+```
+
+* Cheat Sheet
+
+System/Option|Info
+:------------|:---
+apple2  |Apple II
+apple2p |Apple II Plus
+apple2e |Apple IIe
+apple2ee|Apple IIe (Enhanced)
+apple2c |Apple IIc
+apple2cp|Apple IIc Plus
+apple2gs|Apple IIGS
+-gameio joy|Digital Vision ComputerEyes
+-gameio compeyes|Apple II analog joysticks
+-gameio paddles|Apple II paddles
+
+</details>
+
 ## Arcade (MAME)
 
 Player             |BIOS Required|Download      |File Extension|Romset|RetroAchievements
@@ -381,6 +467,53 @@ Name    |md5 hash                        |
 :-------|:-------------------------------|
 exec.bin|62E761035CB657903761800F4437B8AF
 grom.bin|0CD5946C6473E42E8E4C2137785E427F
+
+</details>
+
+## Interton VC4000
+
+Player    |BIOS Required|Download      |File Extension|RetroAchievements
+:---------|:------------|:-------------|:-------------|:----------------|
+MESS      |❌          |RetroArch Core|.cmd          |❌
+
+<details>
+<summary>VC4000 MESS Setup</summary>
+<br>
+
+Requirements|Info/Folders
+:-----------|:---
+MESS|RetroArch Core
+MAME|RetroArch Core
+MAME Support Romset|
+[MAME hash xml](https://github.com/mamedev/mame/tree/master/hash)|RetroArch/system/mame/hash/*.xml
+
+* Place your MAME vc4000 roms into the folder based off the name of the hash xml file
+
+XML|Folder Example
+:--|:-------------
+vc4000|roms/vc4000/*.zip
+
+* Place the XML file in the `RetroArch/system/mame/hash/` folder
+* Create .cmd files with the following details
+
+```
+vc4000 gamename
+```
+
+Example:
+
+```
+vc4000 chess
+```
+
+* Place *.cmd files in the same folder as the rom
+
+Example folder:
+
+```
+roms/vc4000/chess.zip
+roms/vc4000/chess.cmd
+```
 
 </details>
 
