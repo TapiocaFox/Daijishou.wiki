@@ -17324,6 +17324,7 @@ Name                      |Kill process|
 --activity-clear-top
 --activity-no-history
 ```
+
 </details>
 
 # WonderSwan
