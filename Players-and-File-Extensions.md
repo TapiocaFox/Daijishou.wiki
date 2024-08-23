@@ -137,8 +137,8 @@ apple2ee|Apple IIe (Enhanced)
 apple2c |Apple IIc
 apple2cp|Apple IIc Plus
 apple2gs|Apple IIGS
--gameio joy|Digital Vision ComputerEyes
--gameio compeyes|Apple II analog joysticks
+-gameio joy|Apple II analog joysticks
+-gameio compeyes|Digital Vision ComputerEyes
 -gameio paddles|Apple II paddles
 
 </details>
