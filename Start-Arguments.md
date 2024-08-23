@@ -17307,6 +17307,25 @@ Name                      |Kill process|
 
 </details>
 
+# Windows
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`windows - Winlator CMod`|True
+
+<details>
+<summary am start argument</summary>
+<br>
+
+```
+-n com.winlator/.XServerDisplayActivity
+-e shortcut_path {file.path}
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+```
+</details>
+
 # WonderSwan
 
 
