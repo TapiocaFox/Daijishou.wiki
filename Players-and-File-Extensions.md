@@ -1656,3 +1656,22 @@ WASM4-lr |❌           |RetroArch Core|.wasm|✅
 Player    |BIOS Required|Download      |File Extension|RetroAchievements
 :---------|:------------|:-------------|:-------------|:----------------|
 Potator-lr|❌           |RetroArch Core|.bin, .sv, .zip, .7z|❌
+
+## Windows
+
+Player    |BIOS Required|Download      |File Extension|RetroAchievements
+:---------|:------------|:-------------|:-------------|:----------------|
+Winlator CMod|❌       |[GitHub](https://github.com/c0ffincolors/winlator/releases)|.desktop|❌
+
+<details>
+<summary>How to add games to Windows platform</summary>
+<br>
+
+1. Run container in Winlator
+2. Navigate to *.exe or application
+3. Right-Click *.exe or application > Create Shortcut > Exit
+4. Winlator menu > Shortcuts > ⋮ > Export for Frontend
+5. *.desktop files are saved in the `Downloads/Winlator/Frontend` folder
+6. Sync folder with Daijishou
+
+</details>
