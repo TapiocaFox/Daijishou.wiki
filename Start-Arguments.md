@@ -279,6 +279,76 @@ Name                      |Kill process|
 
 </details>
 
+# Arcadia 2001
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`arcadia - DroidArcadia`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n com.amigan.droidarcadia/.MainActivity
+-a android.intent.action.VIEW
+-d {file.uri}
+-t application/zip
+--activity-clear-task
+--activity-clear-top
+```
+
+</details>
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`arcadia - RetroArch 64 - mess`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
+-e ROM {file.path}
+-e LIBRETRO /data/data/com.retroarch.aarch64/cores/mess_libretro_android.so
+-e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
+-e IME com.android.inputmethod.latin/.LatinIME
+-e DATADIR /data/data/com.retroarch.aarch64
+-e APK /data/app/com.retroarch.aarch64-1/base.apk
+-e SDCARD /storage/emulated/0
+-e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
+--activity-clear-task
+--activity-clear-top
+```
+
+</details>
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`arcadia - RetroArch - mess`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
+-e ROM {file.path}
+-e LIBRETRO /data/data/com.retroarch/cores/mess_libretro_android.so
+-e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
+-e IME com.android.inputmethod.latin/.LatinIME
+-e DATADIR /data/data/com.retroarch
+-e APK /data/app/com.retroarch-1/base.apk
+-e SDCARD /storage/emulated/0
+-e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
+--activity-clear-task
+--activity-clear-top
+```
+
+</details>
+
+
 # Arduboy
 
 
@@ -16918,6 +16988,25 @@ Name                      |Kill process|
 </details>
 
 # VC4000
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`vc4000- DroidArcadia`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n com.amigan.droidarcadia/.MainActivity
+-a android.intent.action.VIEW
+-d {file.uri}
+-t application/zip
+--activity-clear-task
+--activity-clear-top
+```
+
+</details>
 
 Name                      |Kill process|
 :-------------------------|:-----------|
