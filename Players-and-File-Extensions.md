@@ -61,7 +61,7 @@ Cap32-lr  |❌           |RetroArch Core|.cdt, .cpr, .dsk, .m3u, .sna, .tap, .vo
 
 Player    |BIOS Required|Download      |File Extension|RetroAchievements
 :---------|:------------|:-------------|:-------------|:----------------|
-MESS      |✅          |RetroArch Core|.cmd          |❌
+MESS-lr   |✅          |RetroArch Core|.cmd          |❌
 
 <details>
 <summary>Apple II BIOS</summary>
@@ -194,6 +194,13 @@ RetroArch\system\fbneo\samples\   |Samples folder
 RetroArch\system\fbneo\hiscore.dat|Hiscores
 
 </details>
+
+## Arcadia 2001
+
+Player       |BIOS Required|Download      |File Extension|RetroAchievements
+:------------|:------------|:-------------|:-------------|:----------------|
+DroidArcadia |❌          |[Download](https://amigan.1emu.net/releases/#amiarcadia)|.zip|❌
+MESS-lr      |❌          |RetroArch Core|.cmd|❌
 
 ## Atari 2600
 
@@ -474,7 +481,8 @@ grom.bin|0CD5946C6473E42E8E4C2137785E427F
 
 Player    |BIOS Required|Download      |File Extension|RetroAchievements
 :---------|:------------|:-------------|:-------------|:----------------|
-MESS      |❌          |RetroArch Core|.cmd          |❌
+DroidArcadia|❌        |[Download](https://amigan.1emu.net/releases/#amiarcadia)|.zip|❌
+MESS-lr   |❌          |RetroArch Core|.cmd          |❌
 
 <details>
 <summary>VC4000 MESS Setup</summary>
