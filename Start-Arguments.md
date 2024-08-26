@@ -14554,7 +14554,7 @@ Name                      |Kill process|[DPT?](https://github.com/TapiocaFox/Dai
 ```
 -n org.vita3k.emulator/org.vita3k.emulator.Emulator
 --esa AppStartParameters 
--r(?<!\\\\),{tags.vita_game_id}
+-r,{tags.vita_game_id}
 ```
 
 </details>
