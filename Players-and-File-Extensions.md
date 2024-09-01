@@ -1670,6 +1670,7 @@ Potator-lr|❌           |RetroArch Core|.bin, .sv, .zip, .7z|❌
 Player    |BIOS Required|Download      |File Extension|RetroAchievements
 :---------|:------------|:-------------|:-------------|:----------------|
 Winlator CMod|❌       |[GitHub](https://github.com/c0ffincolors/winlator/releases)|.desktop|❌
+Winlator CMod Proot|❌ |[GitHub](https://github.com/c0ffincolors/winlator/releases)|.desktop|❌
 
 <details>
 <summary>How to add games to Windows platform</summary>
