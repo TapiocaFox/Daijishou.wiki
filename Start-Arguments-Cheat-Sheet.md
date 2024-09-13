@@ -61,8 +61,6 @@ Player am start arguments|The start argument that will be passed
 Player accepted filename regex|The files that will be searched
 Kill package processes before am start|Enable/Disable killing the package
 
-* Example
-
 Option|Field
 :------|:------
 Player Name|test - Test Player
