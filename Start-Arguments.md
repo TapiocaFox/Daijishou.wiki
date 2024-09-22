@@ -10114,6 +10114,25 @@ Name                      |Kill process|
 
 </details>
 
+# Nintendo WiiU
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`wiiu - cemu`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n info.cemu.Cemu/.emulation.EmulationActivity 
+-d {file.uri}
+--activity-clear-task 
+--activity-clear-top
+```
+
+</details>
+
 # Nokia N-Gage
 
 Name                      |Kill process|
