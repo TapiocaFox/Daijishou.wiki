@@ -1222,6 +1222,31 @@ ScummVM-lr|❌           |RetroArch Core|.scummvm|❌
 
 </details>
 
+<details>
+<summary>How to add games to ScummVM Platform (RetroArch)</summary>
+<br>
+
+1. Add your games normally as you would on ScummVM core
+
+2. Write down the ID that it gives the game
+
+3. Create a text file with the following lines or [use pregenerated scummvm files](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-4-Pro-Wiki/main/Files/scummvmraesde.zip)
+
+```
+XXXXXXXXX
+```
+
+4. Replace the `XXXXXXXXX` with the games ID code and save file. For example Sam & Max Hit the Road's ID code is `samnmax`
+
+```
+samnmax
+```
+
+5. Rename txt file extension to scummvm
+6. Add scummvm files to a folder and sync to ScummVM platform
+
+</details>
+
 ## Sega Naomi
 
 Player    |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
