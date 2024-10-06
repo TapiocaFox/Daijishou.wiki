@@ -209,22 +209,24 @@ Second Additional|Opens Detail page on game list view|Opens dropdown on widget o
 
 * Type `\debug on`
 
+#### Console Commands
+
 <details>
 <summary>Commands</summary>
 <br>
 
 Command                                           |Action/Example   |Data Type|Description
-:-------------------------------------------------|:----------------|:--------|:----------
-`\help`                                           |                 |         |
-`\prefs set bool force_set_wallpaper_for_all`     |`true` or `false`|Boolean  |Set wallpaper for every pages if `true`. Cosmetic.
-`\prefs set bool hide_platforms_page_subtitle`    |`true` or `false`|Boolean  |Hide platforms page subtitle if `true`. Cosmetic.
-`\prefs set bool enable_non_home_activity`        |`true` or `false`|Boolean  |Enable non home activity of Daijishō if `true`. For Dex users.
-`\prefs set bool disable_widgets_page`            |`true` or `false`|Boolean  |Disable widgets page if `true`.
-`\prefs set bool use_pure_dark_theme`             |`true` or `false`|Boolean  |Use pure dark theme if `true`. For OLED devices.
-`\prefs set bool use_lightweight_backup`          |`true` or `false`|Boolean  |Skip backups like images if `true`.
-`\prefs set bool use_nsfw`                        |`true` or `false`|Boolean  |Set `true` to allow adult content.
-`\prefs set string scale_ui`                      |Example `0.8`    |String   |Scale your UI.
-`\prefs set string genres_widget_nav_aspect_ratio`|Example 2:3      |String   |Aspect ratio for genres widget page box arts.
+:---------------------------------------------------|:----------------|:--------|:----------
+`\help`                                             |                 |         |
+`\prefs set bool force_set_wallpaper_for_all`       |`true` or `false`|Boolean  |Set wallpaper for every pages if `true`. Cosmetic.
+`\prefs set bool hide_platforms_page_subtitle`      |`true` or `false`|Boolean  |Hide platforms page subtitle if `true`. Cosmetic.
+`\prefs set bool enable_non_home_activity`          |`true` or `false`|Boolean  |Enable non home activity of Daijishō if `true`. For Dex users.
+`\prefs set bool disable_widgets_page`              |`true` or `false`|Boolean  |Disable widgets page if `true`.
+`\prefs set bool use_pure_dark_theme`               |`true` or `false`|Boolean  |Use pure dark theme if `true`. For OLED devices.
+`\prefs set bool use_lightweight_backup`            |`true` or `false`|Boolean  |Skip backups like images if `true`.
+`\prefs set bool use_nsfw`                          |`true` or `false`|Boolean  |Set `true` to allow adult content.
+`\prefs set string scale_ui`                        |Example `0.8`    |String   |Scale your UI.
+`\prefs set string category_widget_nav_aspect_ratio`|Example `2:3`    |String   |Aspect ratio for genres widget page box arts.
 
 </details>
 
