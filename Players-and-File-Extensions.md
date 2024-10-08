@@ -829,6 +829,7 @@ gbc_bios.bin   |DBFCE9DB9DEAA2567F6A84FDE55F9680|
 
 Player          |BIOS Required|Download      |File Extension|RetroAchievements
 :---------------|:------------|:-------------|:-------------|:----------------|
+Virtual Virtual Boy|❌        |[Google Play](https://play.google.com/store/apps/details?id=com.simongellis.vvb)|.bin, .vb, .vboy, .zip, .7z|❌
 Mednafen VB-lr  |❌           |RetroArch Core|.bin, .vb, .vboy, .zip, .7z|✅
 
 ## Nintendo Game Boy Advance
