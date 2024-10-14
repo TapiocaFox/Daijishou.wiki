@@ -1580,7 +1580,7 @@ Player            |BIOS Required|Download      |Mirror|File Extension|RetroAchie
 :-----------------|:------------|:-------------|:-----|:-------------|:----------------|
 Duckstation       |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.github.stenzek.duckstation)|[Official](https://www.duckstation.org/android/)|.bin/cue, .chd, .pbp, .m3u|✅
 Duckstation Legacy|✅           |[Official](https://www.duckstation.org/android/)||.bin/cue, .chd, .pbp, .m3u|✅
-ePSXe             |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.epsxe.ePSXe)||.bin/cue, .ecm, .iso, .pbp|❌
+ePSXe             |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.epsxe.ePSXe)||.bin/cue, .chd, .ecm, .iso, .pbp|❌
 FPSe              |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.emulator.fpse)||.bin/cue, .ecm, .iso, .pbp|❌
 FPSe64            |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.emulator.fpse64)||.bin/cue, .ecm, .iso, .pbp|❌
 SwanStation-lr    |✅           |RetroArch Core||.bin/cue, .chd, .pbp, .m3u|✅
