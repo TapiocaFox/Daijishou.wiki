@@ -17269,6 +17269,41 @@ Name                      |Kill process|
 
 </details>
 
+Name                      |Kill process|
+:-------------------------|:-----------|
+`videos - MXPlayer (Ad-sipported)`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n com.mxtech.videoplayer.ad/.ActivityScreen
+-a android.intent.action.VIEW
+-d {file.path} 
+--activity-clear-task
+--activity-clear-top
+```
+
+</details>
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`videos - MXPlayer Pro`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n com.mxtech.videoplayer.pro/.ActivityScreen
+-a android.intent.action.VIEW
+-d {file.path} 
+--activity-clear-task
+--activity-clear-top
+```
+
+</details>
 
 Name                      |Kill process|
 :-------------------------|:-----------|
