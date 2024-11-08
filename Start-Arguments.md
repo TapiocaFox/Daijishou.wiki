@@ -9799,7 +9799,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n strato.yosho/emu.skyline.EmulationActivity
+-n org.stratoemu.strato/org.stratoemu.strato.EmulationActivity
 -a android.intent.action.VIEW
 -d {file.uri}
 ```
