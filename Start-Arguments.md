@@ -9792,7 +9792,7 @@ Name                      |Kill process|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-`switch - Strato`|False
+`switch - Strato (Official)`|False
 
 <details>
 <summary>am start argument</summary>
