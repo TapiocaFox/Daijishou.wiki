@@ -10692,6 +10692,22 @@ Name                      |Kill process|
 
 # PICO8
 
+Name                      |Kill process|
+:-------------------------|:-----------|
+`pico8 - Infinity P8 Player`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n me.dt2dev.infinity/me.dt2dev.infinity.SchemeActivity
+-a android.intent.action.VIEW
+-d {file.uri}
+```
+
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
