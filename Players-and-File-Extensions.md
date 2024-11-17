@@ -1089,6 +1089,7 @@ cdibios.zip |same_cdi\bios\
 
 Player   |BIOS Required|Download      |File Extension|RetroAchievements
 :--------|:------------|:-------------|:-------------|:----------------|
+Infinity P8 Player|❌           |[Google Play](https://play.google.com/store/apps/details?id=me.dt2dev.infinity)|.p8, .png|❌
 Fake08-lr|❌           |[RetroArch Core](https://github.com/jtothebell/fake-08/releases)|.p8, .png|❌
 Retro8-lr|❌           |RetroArch Core|.p8, .png|❌
 
