@@ -1019,7 +1019,7 @@ Dolphin MMJR3                    |❌           |N/A|[Mirror](https://raw.github
 
 Player                           |BIOS Required|Download      |File Extension|RetroAchievements
 :--------------------------------|:------------|:-------------|:-------------|:----------------|
-CEMU                             |❌          |[Github](https://github.com/SSimco/Cemu/releases)|.elf, .iso, .rpx, .wua, .wud, .wuhb, .wux|❌
+CEMU                             |❌          |[Github](https://github.com/SSimco/Cemu/releases)|.rpx, .wua|❌
 
 ## Nintendo Switch
 
