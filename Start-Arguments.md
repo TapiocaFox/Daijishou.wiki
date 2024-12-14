@@ -6006,6 +6006,23 @@ Name                      |Kill process|
 
 </details>
 
+Name                      |Kill process|
+:-------------------------|:-----------|
+`j2me - jl-mod`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n ru.woesss.j2meloader/ru.playsoftware.j2meloader.MainActivity
+-a android.intent.action.VIEW
+-d {file.uri}
+```
+
+</details>
+
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
