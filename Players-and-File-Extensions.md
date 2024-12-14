@@ -529,7 +529,8 @@ roms/vc4000/chess.cmd
 
 Player        |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
 :-------------|:------------|:-------------|:-----|:-------------|:----------------|
-J2ME Loader   |❓            |[Google Play](https://play.google.com/store/apps/details?id=ru.playsoftware.j2meloader)|[Github](https://github.com/nikita36078/J2ME-Loader/releases)|.java, .jar|❌
+J2ME Loader   |❌            |[Google Play](https://play.google.com/store/apps/details?id=ru.playsoftware.j2meloader)|[Github](https://github.com/nikita36078/J2ME-Loader/releases)|.java, .jar|❌
+JL-Mod        |❌           |[Github](https://github.com/woesss/JL-Mod/releases)||.java, .jar|❌
 SquirrelJME-lr|✅           |RetroArch Core||.jad, .jam, .jar, .kjx, .sqc|✅
 
 <details>
