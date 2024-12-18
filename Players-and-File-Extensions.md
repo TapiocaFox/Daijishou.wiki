@@ -1705,6 +1705,7 @@ Player    |BIOS Required|Download      |File Extension|RetroAchievements
 :---------|:------------|:-------------|:-------------|:----------------|
 Winlator CMod|❌       |[GitHub](https://github.com/coffincolors/winlator/releases)|.desktop|❌
 Winlator CMod Proot|❌ |[GitHub](https://github.com/coffincolors/winlator/releases)|.desktop|❌
+MiceWine|❌            |[GitHub](https://github.com/KreitinnSoftware/MiceWine-Application)|.lnk|❌
 
 <details>
 <summary>How to add games to Windows platform</summary>
