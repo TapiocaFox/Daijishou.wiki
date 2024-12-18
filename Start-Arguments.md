@@ -17698,6 +17698,24 @@ Name                      |Kill process|
 
 </details>
 
+Name                      |Kill process|
+:-------------------------|:-----------|
+`windows - MiceWin`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n com.micewine.emu/com.micewine.emu.activities.MainActivity
+-e exePath {file.path}
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+```
+
+</details>
+
 # WonderSwan
 
 
