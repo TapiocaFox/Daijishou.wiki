@@ -1020,7 +1020,17 @@ Dolphin MMJR3                    |❌           |N/A|[Mirror](https://raw.github
 
 Player                           |BIOS Required|Download      |File Extension|RetroAchievements
 :--------------------------------|:------------|:-------------|:-------------|:----------------|
-CEMU                             |❌          |[Github](https://github.com/SSimco/Cemu/releases)|.rpx, .wua|❌
+CEMU                             |❌          |[Github](https://github.com/SSimco/Cemu/releases)|.rpx, .wua, .wux|❌
+
+<details>
+<summary>How-to add .wux to Cemu</summary>
+<br>
+
+* .wux format requires decryption keys within the [keys.txt](https://wiki.cemu.info/wiki/Obtaining_Keys_for_Keys.txt) file. Dump them yourself
+
+> Cemu > ⚙️ > Open Cemu folder > Copy keys.txt into that folder
+
+</details>
 
 ## Nintendo Switch
 
