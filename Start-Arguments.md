@@ -1311,6 +1311,80 @@ Name                      |Kill process|
 
 </details>
 
+# Acorn Computers BBC Micro
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`bbcmicro - RetroArch 64 - b2`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
+-e ROM {file.path}
+-e LIBRETRO /data/data/com.retroarch.aarch64/cores/b2_libretro_android.so
+-e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
+-e IME com.android.inputmethod.latin/.LatinIME
+-e DATADIR /data/data/com.retroarch.aarch64
+-e APK /data/app/com.retroarch.aarch64-1/base.apk
+-e SDCARD /storage/emulated/0
+-e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
+--activity-clear-task
+--activity-clear-top
+```
+
+</details>
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`bbcmicro - RetroArch 32 - b2`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
+-e ROM {file.path}
+-e LIBRETRO /data/data/com.retroarch.ra32/cores/b2_libretro_android.so
+-e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
+-e IME com.android.inputmethod.latin/.LatinIME
+-e DATADIR /data/data/com.retroarch.ra32
+-e APK /data/app/com.retroarch.ra32-1/base.apk
+-e SDCARD /storage/emulated/0
+-e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
+--activity-clear-task
+--activity-clear-top
+```
+
+</details>
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`bbcmicro - RetroArch - b2`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
+-e ROM {file.path}
+-e LIBRETRO /data/data/com.retroarch/cores/b2_libretro_android.so
+-e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
+-e IME com.android.inputmethod.latin/.LatinIME
+-e DATADIR /data/data/com.retroarch
+-e APK /data/app/com.retroarch-1/base.apk
+-e SDCARD /storage/emulated/0
+-e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
+--activity-clear-task
+--activity-clear-top
+```
+
+</details>
+
 # Cannonball OutRun Engine
 
 
