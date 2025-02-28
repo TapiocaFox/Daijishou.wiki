@@ -1311,7 +1311,7 @@ Name                      |Kill process|
 
 </details>
 
-# Acorn Computers BBC Micro
+# BBCMicro
 
 Name                      |Kill process|
 :-------------------------|:-----------|
