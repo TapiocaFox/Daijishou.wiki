@@ -50,6 +50,12 @@ sanyotry.bin              |35FA1A1EBAAEEA286DC5CD15487C13EA
 
 </details>
 
+## Acorn Computers BBC Micro
+
+Player    |BIOS Required|Download      |File Extension|RetroAchievements
+:---------|:------------|:-------------|:-------------|:----------------|
+B2-lr     |❌           |RetroArch Core|.ssd, .dsd|❌
+
 ## Amstrad CPC
 
 Player    |BIOS Required|Download      |File Extension|RetroAchievements
