@@ -7768,6 +7768,42 @@ Name                      |Kill process|
 
 # Nintendo 3DS
 
+Name                      |Kill process|
+:-------------------------|:-----------|
+`3ds - azahar`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n io.github.lime3ds.android/org.citra.citra_emu.activities.EmulationActivity
+-a android.intent.action.VIEW
+-d {file.uri}
+--activity-clear-task
+--activity-clear-top
+```
+
+</details>
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`3ds - Borked 3DS`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n io.github.borked3ds.android/.activities.EmulationActivity
+-a android.intent.action.VIEW
+-d {file.uri}
+--activity-clear-task
+--activity-clear-top
+```
+
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
@@ -10216,7 +10252,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n info.cemu.Cemu/.emulation.EmulationActivity 
+-n info.cemu.cemu/.emulation.EmulationActivity 
 -d {file.uri}
 --activity-clear-task 
 --activity-clear-top
