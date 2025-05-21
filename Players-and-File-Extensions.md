@@ -306,6 +306,13 @@ Player   |BIOS Required|Download|Mirror|File Extension|RetroAchievements
 Swan.emu        |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.SwanEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.wsc, .zip, .7z|❌
 Beetle Cygne-lr |❌           |RetroArch Core||.wsc, .zip, .7z|✅
 
+## Book Reader
+
+Player   |Download|Mirror|File Extension|
+:--------|:-------|:-----|:--------------|
+Librera Reader|[Google Play](play.google.com/store/apps/details?id=com.foobnix.pdf.reader)||azw, azw3, cbz, cbr, djvu, doc, docx, epub, epub3, fb2, html, mobi, opds, pdf, rtf, and txt
+Librera Reader Pro|[Github](https://github.com/foobnix/LibreraReader/releases)||azw, azw3, cbz, cbr, djvu, doc, docx, epub, epub3, fb2, html, mobi, opds, pdf, rtf, and txt
+
 ## Cannonball OutRun Engine
 
 Player          |BIOS Required|Download      |File Extension|RetroAchievements
