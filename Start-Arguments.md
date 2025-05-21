@@ -1385,6 +1385,39 @@ Name                      |Kill process|
 
 </details>
 
+# Book Reader
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`ebook - Librera Reader`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n com.foobnix.pdf.reader/com.foobnix.OpenerActivity
+-d {file.path}
+```
+
+</details>
+
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`ebook - Librera Reader Pro`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n com.foobnix.pro.pdf.reader/com.foobnix.OpenerActivity
+-d {file.path}
+```
+
+</details>
+
 # Cannonball OutRun Engine
 
 
@@ -9898,6 +9931,22 @@ Name                      |Kill process|
 </details>
 
 # Nintendo Switch
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`switch - eden`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n dev.eden.eden_emulator/org.yuzu.yuzu_emu.activities.EmulationActivity
+-a android.nfc.action.TECH_DISCOVERED
+-d {file.uri}
+```
+
+</details>
 
 
 Name                      |Kill process|
