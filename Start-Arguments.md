@@ -1389,6 +1389,42 @@ Name                      |Kill process|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
+`ebook - Book Reader`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n com.github.axet.bookreader/.activities.MainActivity
+-c android.intent.category.DEFAULT
+-a android.intent.action.VIEW
+-t {file.mime}
+-d {file.uri}
+```
+
+</details>
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`ebook - KOReader`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n org.koreader.launcher/.MainActivity
+-c android.intent.category.DEFAULT
+-a android.intent.action.VIEW
+-t {file.mime}
+-d {file.uri}
+```
+
+</details>
+
+Name                      |Kill process|
+:-------------------------|:-----------|
 `ebook - Librera Reader`|True
 
 <details>
@@ -1402,7 +1438,6 @@ Name                      |Kill process|
 
 </details>
 
-
 Name                      |Kill process|
 :-------------------------|:-----------|
 `ebook - Librera Reader Pro`|True
@@ -1414,6 +1449,21 @@ Name                      |Kill process|
 ```
 -n com.foobnix.pro.pdf.reader/com.foobnix.OpenerActivity
 -d {file.path}
+```
+
+</details>
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`ebook - ReadEra`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n org.readera/org.readera.read.ReadActivity
+-d {file.uri}
 ```
 
 </details>
