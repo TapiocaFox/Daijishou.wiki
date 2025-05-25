@@ -310,8 +310,11 @@ Beetle Cygne-lr |❌           |RetroArch Core||.wsc, .zip, .7z|✅
 
 Player   |Download|Mirror|File Extension|
 :--------|:-------|:-----|:--------------|
-Librera Reader|[Google Play](play.google.com/store/apps/details?id=com.foobnix.pdf.reader)||azw, azw3, cbz, cbr, djvu, doc, docx, epub, epub3, fb2, html, mobi, opds, pdf, rtf, and txt
+Book Reader|[Gitlab](https://gitlab.com/axet/android-book-reader/-/releases)||azw, azw3, cbz, cbr, djvu, doc, docx, epub, epub3, fb2, html, mobi, opds, pdf, rtf, and txt
+KOReader|[Github](https://github.com/koreader/koreader/releases)||azw, azw3, cbz, cbr, djvu, doc, docx, epub, epub3, fb2, html, mobi, opds, pdf, rtf, and txt
+Librera Reader|[Google Play](https://play.google.com/store/apps/details?id=com.foobnix.pdf.reader)||azw, azw3, cbz, cbr, djvu, doc, docx, epub, epub3, fb2, html, mobi, opds, pdf, rtf, and txt
 Librera Reader Pro|[Github](https://github.com/foobnix/LibreraReader/releases)||azw, azw3, cbz, cbr, djvu, doc, docx, epub, epub3, fb2, html, mobi, opds, pdf, rtf, and txt
+ReadEra|[Google Play](https://play.google.com/store/apps/details?id=org.readera)||azw, azw3, cbz, cbr, djvu, doc, docx, epub, epub3, fb2, html, mobi, opds, pdf, rtf, and txt
 
 ## Cannonball OutRun Engine
 
