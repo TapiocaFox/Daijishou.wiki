@@ -1671,7 +1671,8 @@ PPSSPP-lr       |❌             |RetroArch Core||.iso, .cso, .pbp|✅
 
 Player          |BIOS Required  |Download      |File Extension|RetroAchievements
 :---------------|:--------------|:-------------|:-------------|:----------------|
-Vita3k          |✅            |[Github](https://github.com/Vita3K/Vita3K-Android/releases/)|dpt|❌
+Vita3K          |✅            |[Github](https://github.com/Vita3K/Vita3K-Android/releases/)|dpt|❌
+Vita3K-ZX       |✅            |[Github](https://github.com/ikhoeyZX/Vita3K-Android/releases)|dpt|❌
 
 <details>
 <summary>How to add games to Vita Platform</summary>
