@@ -1305,6 +1305,8 @@ Flycast-lr|✅           |RetroArch Core||.zip, .7z, .dat|✅
 Player                  |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
 :-----------------------|:------------|:-------------|:-----|:-------------|:----------------|
 Gearoid                 |❓           |N/A           |      |.bin, .gg|❌
+Pizza Boy SC Basic Emulator|❌       |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboyscbasic)||.gg, .bin, .zip, .7z|❌
+Pizza Boy SC Pro Emulator|❌         |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboyscpro)||.gg, .bin, .zip, .7z|✅
 MasterGear              |❌          |[Google Play](https://play.google.com/store/apps/details?id=com.fms.mg)||.gg|❌
 Genesis Plus GX-lr      |❌          |RetroArch Core||.gg, .bin, .zip, .7z|✅
 Genesis Plus GX Wide-lr |❌          |RetroArch Core||.gg, .bin, .zip, .7z|✅
@@ -1344,7 +1346,9 @@ Databases\      |From [blueMSXv282full.zip](https://docs.libretro.com/library/bl
 
 Player                  |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
 :-----------------------|:------------|:-------------|:-----|:-------------|:----------------|
-MD.Emu                  |❌          |[Google Play](com.explusalpha.MdEmu)[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)||.bin, .sms|❌
+MD.Emu                  |❌          |[Google Play](com.explusalpha.MdEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.bin, .sms|❌
+Pizza Boy SC Basic Emulator|❌          |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboyscbasic)||.sms, .bin, .zip, .7z|❌
+Pizza Boy SC Pro Emulator|❌          |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboyscpro)||.sms, .bin, .zip, .7z|✅
 Genesis Plus GX-lr      |❌          |RetroArch Core||.sms, .bin, .zip, .7z|✅
 Genesis Plus GX Wide-lr |❌          |RetroArch Core||.sms, .bin, .zip, .7z|✅
 SMSPlus-lr              |❌          |RetroArch Core||.sms, .bin, .zip, .7z|✅
@@ -1374,7 +1378,9 @@ Picodrive-lr|❌          |RetroArch Core|.md .zip, .7z|❌
 
 Player                  |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
 :-----------------------|:------------|:-------------|:-----|:-------------|:----------------|
-MD.Emu                  |❌          |[Google Play](com.explusalpha.MdEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.bin, .md
+MD.Emu                  |❌          |[Google Play](com.explusalpha.MdEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.bin, .md|❌
+Pizza Boy SC Basic Emulator|❌       |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboyscbasic)||.md, .bin, .zip, .7z|❌
+Pizza Boy SC Pro Emulator|❌         |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboyscpro)||.md, .bin, .zip, .7z|✅
 Gensoid                 |❌          |N/A||.md|❌
 Genesis Plus GX-lr      |❌          |RetroArch Core||.md, .bin, .zip, .7z|✅
 Genesis Plus GX Wide-lr |❌          |RetroArch Core||.md, .bin, .zip, .7z|✅
