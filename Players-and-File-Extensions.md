@@ -1737,6 +1737,7 @@ Potator-lr|❌           |RetroArch Core|.bin, .sv, .zip, .7z|❌
 
 Player    |BIOS Required|Download      |File Extension|RetroAchievements
 :---------|:------------|:-------------|:-------------|:----------------|
+Winlator bionic (jhinzuo)|❌|[Github](https://github.com/jhinzuo/winlator/releases)|.desktop|❌
 Winlator CMod|❌       |[GitHub](https://github.com/coffincolors/winlator/releases)|.desktop|❌
 Winlator CMod Proot|❌ |[GitHub](https://github.com/coffincolors/winlator/releases)|.desktop|❌
 MiceWine|❌            |[GitHub](https://github.com/KreitinnSoftware/MiceWine-Application)|.lnk|❌
