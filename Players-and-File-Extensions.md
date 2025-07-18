@@ -1754,3 +1754,21 @@ MiceWine|❌            |[GitHub](https://github.com/KreitinnSoftware/MiceWine-A
 6. Sync folder with Daijishou
 
 </details>
+
+## Xbox Game Pass
+
+Player    |BIOS Required|Download      |File Extension|RetroAchievements
+:---------|:------------|:-------------|:-------------|:----------------|
+XBPlay - Remote Play|❌           |[Google Play](https://play.google.com/store/apps/details?id=com.studio08.xbgamestream)|.xcloud|❌
+
+<details>
+<summary>How to add games to Xbox Game Pass Platform</summary>
+<br>
+
+1. Login to your account inside the XBPlay - Remote Play App
+2. Select 🎮 (Bottom Left Icon) > Choose your console and console region
+3. Within Daijishou import these [premade .xcloud files from Matrioshka Brain](raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/xclouddaijishou.zip) to your `xcloud` platform
+
+Thanks to Matrioshka Brain for the XBox Game Pass platform and .xcloud files!
+
+</details>
