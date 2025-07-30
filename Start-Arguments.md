@@ -8586,6 +8586,22 @@ Name                      |Kill process|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
+`nds - MelonDS Dev (Dual Screen Fork)`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-a me.magnum.melonds.dev.LAUNCH_ROM
+-n me.magnum.melonds.dev/me.magnum.melonds.ui.emulator.EmulatorActivity
+-e uri {file.uri}
+```
+
+</details>
+
+Name                      |Kill process|
+:-------------------------|:-----------|
 `nds - NooDS`|False
 
 <details>
@@ -18078,6 +18094,25 @@ Name                      |Kill process|
 ```
 
 </details>
+
+# Xbox Game Pass
+
+Name                      |Kill process|[DPT?](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
+:-------------------------|:-----------|:--
+`XBPlay - Remote Play`|False|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-a xcloudstart
+-n com.studio08.xbgamestream/com.studio08.xbgamestream.PWAMainMenuActivity
+--es titleId {tags.titleId}
+```
+
+</details>
+
 
 # ZX81
 
