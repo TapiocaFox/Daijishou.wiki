@@ -1767,7 +1767,7 @@ XBPlay - Remote Play|❌           |[Google Play](https://play.google.com/store/
 
 1. Login to your account inside the XBPlay - Remote Play App
 2. Select 🎮 (Bottom Left Icon) > Choose your console and console region
-3. Within Daijishou import these [premade .xcloud files from Matrioshka Brain](raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/xclouddaijishou.zip) to your `xcloud` platform
+3. Within Daijishou import these [premade .xcloud files from Matrioshka Brain](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/xclouddaijishou.zip) to your `xcloud` platform
 
 Thanks to Matrioshka Brain for the XBox Game Pass platform and .xcloud files!
 
