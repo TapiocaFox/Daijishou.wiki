@@ -906,7 +906,7 @@ bios9.bin      |A392174EB3E572FED6447E956BDE4B25
 
 Player             |BIOS Required|Download      |Activity|File Extension|RetroAchievements
 :------------------|:------------|:-------------|:-------|:-------------|:----------------|
-Azahar             |❌           |[Github](https://github.com/azahar-emu/azahar/actions)||.cci, .cxi|❌
+Azahar             |❌           |[Github](https://github.com/azahar-emu/azahar/actions)||.cci, .cxi, .zcci, .zcxi|❌
 Citra Emulator     |❌           |[Google PLay](https://play.google.com/store/apps/details?id=org.citra.citra_emu)||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf|❌
 Citra Nightly      |❌           |[Github](https://github.com/citra-emu/citra-nightly/releases)||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf|❌
 Citra Canary       |❌           |[Github](https://github.com/citra-emu/citra-canary/releases)||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf|❌
