@@ -1021,6 +1021,7 @@ Dolphin org.mm.jr (MMJR)         |❌           |N/A|[Mirror](https://raw.github
 Dolphin org.mm.j (MMJ - weihuoya)|❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin_5.0-9494_MMJ.apk)|.iso, .gcm, .rvz, .wbfs|❌
 Dolphin MMJR (MMJR2)             |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MMJR.v2.0-15993.apk)|.iso, .gcm, .rvz, .wbfs|❌
 Dolphin MMJR3                    |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MMJR.v3.0-19074.apk)|.iso, .gcm, .rvz, .wbfs|❌
+Dolphin-lr                       |❌           |RetroArch Core||.iso, .gcm, .rvz, .wbfs|❌
 
 ## Nintendo Wii
 
@@ -1032,6 +1033,19 @@ Dolphin org.mm.jr (MMJR)         |❌           |N/A|[Mirror](https://raw.github
 Dolphin org.mm.j (MMJ - weihuoya)|❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin_5.0-9494_MMJ.apk)|.gcm, .iso, .rvz, .wbfs|❌
 Dolphin MMJR (MMJR2)             |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MMJR.v2.0-15993.apk)|.gcm, .iso, .rvz, .wbfs|❌
 Dolphin MMJR3                    |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MMJR.v3.0-19074.apk)|.gcm, .iso, .rvz, .wbfs|❌
+Dolphin-lr                       |❌           |RetroArch Core||.gcm, .iso, .rvz, .wbfs|❌
+
+# Nintendo WiiWare
+
+Player                           |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
+:--------------------------------|:------------|:-------------|:-----|:-------------|:----------------|
+Dolphin (Official)               |❌           |[Google Play](https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu)|[Official](https://dolphin-emu.org/download/)|.wad|❌
+Dolphin for Handheld (Retroid)   |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin_for_Handheld.apk)|.wad|❌
+Dolphin org.mm.jr (MMJR)         |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin.MMJR.v11505.apk)|.wads|❌
+Dolphin org.mm.j (MMJ - weihuoya)|❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin_5.0-9494_MMJ.apk)|.wad|❌
+Dolphin MMJR (MMJR2)             |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MMJR.v2.0-15993.apk)|.wad|❌
+Dolphin MMJR3                    |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MMJR.v3.0-19074.apk)|.gcm, .iso, .rvz, .wbfs|❌
+Dolphin-lr                       |❌           |RetroArch Core||.wad|❌
 
 ## Nintendo WiiU
 
@@ -1438,7 +1452,7 @@ YabaSanshiro Pro  |❌           |N/A||.bin/cue, .chd|❌
 YabaSanshiro 2    |❌           |[Google Play](https://play.google.com/store/apps/details?id=org.devmiyax.yabasanshioro2)||.bin/cue, .chd|❌
 YabaSanshiro 2 Pro|❌           |[Google Play](https://play.google.com/store/apps/details?id=org.devmiyax.yabasanshioro2.pro)||.bin/cue, .chd|❌
 Beetle Saturn-lr  |✅           |RetroArch Core||.bin/cue, .chd|✅
-Yabsanshiro-lr    |✅           |RetroArch Core||.bin/cue, .|❌
+Yabsanshiro-lr    |✅           |RetroArch Core||.bin/cue, .chd|❌
 Yabause-lr        |✅           |RetroArch Core||.bin/cue, .chd|✅
 
 <details>
