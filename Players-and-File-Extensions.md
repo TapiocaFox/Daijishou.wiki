@@ -1035,7 +1035,7 @@ Dolphin MMJR (MMJR2)             |❌           |N/A|[Mirror](https://raw.github
 Dolphin MMJR3                    |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MMJR.v3.0-19074.apk)|.gcm, .iso, .rvz, .wbfs|❌
 Dolphin-lr                       |❌           |RetroArch Core||.gcm, .iso, .rvz, .wbfs|❌
 
-# Nintendo WiiWare
+## Nintendo WiiWare
 
 Player                           |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
 :--------------------------------|:------------|:-------------|:-----|:-------------|:----------------|
