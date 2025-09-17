@@ -790,6 +790,7 @@ Pizza Boy C Pro    |❌           |[Google Play](https://play.google.com/store/a
 GBC.emu            |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.GbcEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.bin, .cgb, .dmg, .gb, .gbs, .rom, .sgb|❌
 My OldBoy! Lite    |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.fastemulator.gbcfree)||.bin, .cgb, .dmg, .gb, .gbc, .gbs, .rom, .sgb|❌
 My OldBoy!         |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.fastemulator.gbc)||.bin, .cgb, .dmg, .gb, .gbc, .gbs, .rom, .sgb|❌
+Linkboy|❌           |[Google Play](https://play.google.com/store/apps/details?id=com.pixelrespawn.linkboy)||.gb, .gbs, .zip, .7z|✅
 SkyEmu             |❌           |[GitHub](https://github.com/skylersaleh/SkyEmu/releases)|[Dev](https://nightly.link/skylersaleh/SkyEmu/workflows/deploy_android/dev/AndroidRelease.zip)|.gb, .zip|✅
 Gambatte-lr        |❌           |RetroArch Core||.dmg, .gb, .zip, .7z|✅
 Gearboy-lr         |❌           |RetroArch Core||.cgb, .dmg, .gb, .sgb, .zip, .7z|✅
@@ -823,6 +824,7 @@ Pizza Boy C Pro    |❌           |[Google Play](https://play.google.com/store/a
 GBC.emu            |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.GbcEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.gbc, .zip, .7z|❌
 My OldBoy! Lite    |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.fastemulator.gbcfree)||.gbc, .zip, .7z|❌
 My OldBoy!         |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.fastemulator.gbc)||.gbc, .zip, .7z|❌
+Linkboy            |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.pixelrespawn.linkboy)||.gbc, .zip, .7z|✅
 SkyEmu             |❌           |[GitHub](https://github.com/skylersaleh/SkyEmu/releases)|[Dev](https://nightly.link/skylersaleh/SkyEmu/workflows/deploy_android/dev/AndroidRelease.zip)|.gbc, .zip|✅
 Gambatte-lr        |❌           |RetroArch Core||.gbc, .zip, .7z|✅
 Gearboy-lr         |❌           |RetroArch Core||.gbc, .zip, .7z|✅
@@ -858,6 +860,7 @@ Pizza Boy A Pro    |❌           |[Google Play](https://play.google.com/store/a
 GBA.emu            |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.GbcEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.bin, .gba, .zip. .7z|❌
 My Boy! Lite       |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.fastemulator.gbafree)||.bin, .gba, .zip. .7z|❌
 My Boy!            |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.fastemulator.gba)||.bin, .gba, .zip. .7z|❌
+Linkboy            |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.pixelrespawn.linkboy)||.gba .zip, .7z|✅
 SkyEmu             |❌           |[GitHub](https://github.com/skylersaleh/SkyEmu/releases)|[Dev](https://nightly.link/skylersaleh/SkyEmu/workflows/deploy_android/dev/AndroidRelease.zip)|.gba, .zip|✅
 VBA-Next-lr        |❌           |RetroArch Core||.gba, .zip. .7z|✅
 VBA-M-lr           |❌           |RetroArch Core||.gba, .zip. .7z|✅
