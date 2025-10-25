@@ -1070,6 +1070,8 @@ CEMU                             |❌          |[Github](https://github.com/SSim
 
 Player             |BIOS Required|Download      |File Extension|RetroAchievements
 :------------------|:------------|:-------------|:-------------|:----------------|
+Benji-SC|          |✅           |[Gitlab](https://git.ryujinx.app/BeZide/kenji-sc)|nca, nro, nso, nsp, xci|❌
+Kenji-NX           |✅           |[GitHub](https://github.com/Kenji-NX/Android-Releases)|nca, nro, nso, nsp, xci|❌
 Skyline            |✅           |❓|nca, nro, nso, nsp, xci|❌
 Strato             |❓           |❓|nca, nro, nso, nsp, xci|❌
 Sudachi            |✅           |[Github](https://github.com/sudachi-emu/sudachi)|nca, nro, nso, nsp, xci|❌
@@ -1675,6 +1677,51 @@ ps2-0200j-20040614.bin|Japan |0EEE5D1C779AA50E94EDD168B4EBF42E
 
 </details>
 
+
+## Sony PlayStation 3
+
+Player          |BIOS Required  |Download      |Mirror|File Extension|RetroAchievements
+:---------------|:--------------|:-------------|:-----|:-------------|:----------------|
+aPS3e           |✅             |[Google Play](https://play.google.com/store/apps/details?id=aenu.aps3e)|[GitHub](https://github.com/aenu1/aps3e)|.iso, .ps3folder|❌
+
+<details>
+<summary>Folder Style Games Information</summary>
+<br>
+
+Folder style games is supported on aPS3e, though not recommended. You must give aPS3e the path to the game, we can do that using Daijishou's DPT feature:
+
+1. Create a text file
+2. Use the template inside the file & add the path (non-uri paths)
+3. Change txt file extension to .ps3folder
+
+> Template
+
+```
+# Daijishou Player Template
+[ps3folder] path/to/game
+...
+```
+
+> Example 1 (External): Terraria.ps3folder
+
+```
+# Daijishou Player Template
+[ps3folder] /storage/3731-3730/roms/ps3/Terraria [BLUS31537]/
+...
+```
+
+> Example 2 (Internal)
+
+```
+# Daijishou Player Template
+[ps3folder] /storage/emulated/0/roms/ps3/Terraria [BLUS31537]/
+...
+```
+
+* TIP: You can use a file manager such as ZArchiver to figure out your path
+
+</details>
+
 ## Sony PlayStation Portable
 
 Player          |BIOS Required  |Download      |Mirror|File Extension|RetroAchievements
@@ -1715,6 +1762,39 @@ Vita3K-ZX       |✅            |[Github](https://github.com/ikhoeyZX/Vita3K-And
 
 4. Rename txt file extension to dpt
 5. Add dpt files to a folder and sync to Vita platform
+
+</details>
+
+## Steam
+
+Player   |Download      |File Extension|
+:--------|:-------------|:-------------|
+GameHub-Lite|[GitHub](https://github.com/gamehublite/gamehub-oss)|.steamappid
+GameNative|[GitHub](https://github.com/utkarshdalal/GameNative)|.steamappid
+
+<details>
+<summary>How to add games to Steam Platform</summary>
+<br>
+
+1. Install game normally as you would on the selected apps
+
+2. Create a text file with the following lines and the steamappid
+
+```
+# Daijishou Player Template
+[steamappid] XXXXXXXXX
+...
+```
+
+3. Replace the `XXXXXXXXX` with the games steamappid. For example Narcissu 1st and 2nd is `264380`
+
+```
+# Daijishou Player Template
+[steamappid] 264380
+...
+```
+
+4. Rename txt file extension to steamappid
 
 </details>
 
