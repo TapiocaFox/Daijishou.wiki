@@ -1838,7 +1838,7 @@ Winlator bionic (jhinzuo)|❌|[Github](https://github.com/jhinzuo/winlator/relea
 Winlator CMod|❌       |[GitHub](https://github.com/coffincolors/winlator/releases)|.desktop|❌
 Winlator CMod Proot|❌ |[GitHub](https://github.com/coffincolors/winlator/releases)|.desktop|❌
 MiceWine|❌            |[GitHub](https://github.com/KreitinnSoftware/MiceWine-Application)|.lnk|❌
-GameHub-Lite (Local)|[GitHub](https://github.com/gamehublite/gamehub-oss)|.localappid|❌
+GameHub-Lite (Local)|❌            |[GitHub](https://github.com/gamehublite/gamehub-oss)|.localappid|❌
 
 <details>
 <summary>How to add games to Windows platform</summary>
