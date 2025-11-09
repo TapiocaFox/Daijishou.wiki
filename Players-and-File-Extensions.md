@@ -1786,7 +1786,9 @@ GameNative|[GitHub](https://github.com/utkarshdalal/GameNative)|.steamappid
 ...
 ```
 
-3. Replace the `XXXXXXXXX` with the games steamappid. For example Narcissu 1st and 2nd is `264380`
+3. Replace the `XXXXXXXXX` with the games steamappid. The Steam appid can be found in the game details on Gamehub Lite, [SteamDB](https://steamdb.info/), or from the URL of the Steam game (Example: https&#58;//store.steampowered.com/app/`264380`/Narcissu_1st__2nd/)
+
+For example Narcissu 1st and 2nd is `264380`
 
 ```
 # Daijishou Player Template
@@ -1863,7 +1865,7 @@ GameHub-Lite (Local)|❌            |[GitHub](https://github.com/gamehublite/gam
 
 ```
 # Daijishou Player Template
-[steamappid] XXXXXXXXX
+[localgameid] XXXXXXXXX
 ...
 ```
 
