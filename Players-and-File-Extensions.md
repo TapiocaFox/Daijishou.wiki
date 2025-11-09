@@ -619,6 +619,95 @@ Databases\      |--------------------------------|From [blueMSXv282full.zip](htt
 
 </details>
 
+## Moonlight Game Streaming
+
+Player                |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
+:---------------------|:------------|:-------------|:-----|:-------------|:----------------|
+Artemis|❌|[Github](https://github.com/ClassicOldSong/moonlight-android/releases)|N/A|.art|❌
+Moonlight|❌|[Github](https://github.com/moonlight-stream/moonlight-android/releases)|[Google Play](https://play.google.com/store/apps/details?id=com.limelight)|.moonlight|❌
+
+<details>
+<summary>How to add Artemis games/programs to Moonlight platform</summary
+<br>
+
+1. Install & Sync Artemis (Android) and Apollo (Client) normally
+2. Open Artemis > Select Device > Tap and hold onto game/program > Export to Frontend > Save into prefered folder
+3. Sync said folder within Daijishou
+
+</details>
+
+<details>
+<summary>How to add Moonlight games/programs to Moonlight platform</summary>
+<br>
+
+1. Install and sync Moonlight wih device
+2. Follow `Moonlight: UUID dropdown`
+3. Follow `Moonlight: Creating moonlight files` or `Moonlight File Generator Python Script`
+
+</details>
+
+<details>
+<summary>Moonlight: UUID</summary>
+<br>
+
+* Open Moonlight > Long press the computer and copy they computers `UUID` (Example: `111111-1111-1111-1111111`)
+* Open Daijishou > Settings > Library > Inspect Players > moonlight
+* Replace the `UUIDHERE` with your UUID
+* DO NOT SHARE YOUR UUID
+* Save player
+
+</details>
+
+<details>
+<summary>Moonlight: Creating moonlight files</summary>
+<br>
+
+* Open Moonlight > Select the computer > Long press the shortcut > Copy `ID` (Example: 999999)
+* Create an empty text file with these details
+
+```
+# Daijishou Player Template
+[moonlight_id] APPIDHERE
+...
+```
+
+* Replace `APPIDHERE` with the Apps ID. 
+* Example:
+
+```
+# Daijishou Player Template
+[moonlight_id] 999999
+...
+```
+
+* Save file as a `.moonlight` file (Example: `Steam.moonlight`)
+</details>
+
+<details>
+<summary>Moonlight File Generator Python Script</summary>
+<br>
+
+* Created by Jetup13
+
+Needed|Info
+:-----|:----
+[Moonlight (Portable)](https://github.com/moonlight-stream/moonlight-qt/releases)|
+[Moonlight Android](https://play.google.com/store/apps/details?id=com.limelight)|
+[Moonlight File Generator Script](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MoonlightFileGenerator.py)|Right Click > Download Link
+
+Steps|Tips
+:----|:----
+Download Moonlight Portable|
+Extract zip > launch Moonlight.exe > Link PC with device|
+Install Moonlight on Android > Link PC|
+Run MoonlightFileGenerator.py > Locate Moonlight.ini within Moonlight portable folder|*\Moonlight Game Streaming Project\Moonlight.ini|
+Select "Create Daijishou Moonlight files"|
+Copy the moonlight folder and files it generated near your Moonlight.ini folder to your device|
+DO NOT IMPORT MOONLIGHT.JSON GENERATED FILE AS ITS NO LONGER NEED|
+Add moonlight folder path to Moonlight platform|
+
+</details>
+
 ## NEC TurboGrafx-16
 
 Player                |BIOS Required|Download      |File Extension|RetroAchievements
