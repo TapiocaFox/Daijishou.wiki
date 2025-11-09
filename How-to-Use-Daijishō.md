@@ -286,82 +286,8 @@ Command                                           |Action/Example   |Data Type|D
 
 ### Adding Moonlight Platform
 
-* Download [Moonlight.json.test](https://raw.githubusercontent.com/TapiocaFox/Daijishou/main/platforms/Moonlight.json.test) (Right-Click > Download Link)
-* Rename file to `Moonlight.json`
-* Import [Moonlight.json to Daijishou](#adding-platforms-manually)
+* ~~Download [Moonlight.json.test](https://raw.githubusercontent.com/TapiocaFox/Daijishou/main/platforms/Moonlight.json) (Right-Click > Download Link)~~
+* ~~Rename file to `Moonlight.json`~~
+* ~~Import [Moonlight.json to Daijishou](#adding-platforms-manually)~~
 
-<details>
-<summary>Moonlight: UUID</summary>
-<br>
-
-* Open Moonlight > Long press the computer and copy they computers `UUID` (Example: `111111-1111-1111-1111111`)
-* Open Daijishou > Settings > Library > Inspect Players > moonlight
-* Replace the `UUIDHERE` with your UUID
-* DO NOT SHARE YOUR UUID
-* Save player
-
-</details>
-
-<details>
-<summary>Moonlight: Creating moonlight files</summary>
-<br>
-
-* Open Moonlight > Select the computer > Long press the shortcut > Copy `ID` (Example: 999999)
-* Create an empty text file with these details
-
-```
-# Daijishou Player Template
-[moonlight_id] APPIDHERE
-...
-```
-
-* Replace `APPIDHERE` with the Apps ID. 
-* Example:
-
-```
-# Daijishou Player Template
-[moonlight_id] 999999
-...
-```
-
-* Save file as a `.moonlight` file (Example: `Steam.moonlight`)
-</details>
-
-<details>
-<summary>Moonlight File Generator Python Script</summary>
-<br>
-
-* Created by Jetup13
-
-Needed|Info
-:-----|:----
-[Moonlight (Portable)](https://github.com/moonlight-stream/moonlight-qt/releases)|
-[Moonlight Android](https://play.google.com/store/apps/details?id=com.limelight)|
-[Moonlight File Generator Script](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MoonlightFileGenerator.py)|Right Click > Download Link
-
-Steps|Tips
-:----|:----
-Download Moonlight Portable|
-Extract zip > launch Moonlight.exe > Link PC with device|
-Install Moonlight on Android > Link PC|
-Run MoonlightFileGenerator.py > Locate Moonlight.ini within Moonlight portable folder|*\Moonlight Game Streaming Project\Moonlight.ini|
-Select "Create Daijishou Moonlight files"|
-Copy the moonlight folder and files it generated near your Moonlight.ini folder to your device|
-Import Moonlight.json platform within [Daijishou](https://github.com/TapiocaFox/Daijishou/wiki/How-to-Use-Daijish%C5%8D#adding-platforms-manually)|
-Add moonlight folder path to Moonlight platform|
-
-</details>
-
-<details>
-<summary>Moonlight file Powershell Generator (Old)</summary>
-<br>
-
-* Created by `kris33`
-* Download Moonlight Portable
-* Setup Moonlight Portable as you normally would (Link PC)
-* Download [Powershell script](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MoonlightFileGenerator.ps1) (Right-Click > Save Link As)
-* Place the Powershell script in the same directory as your Moonlight.ini file (eg C:\Users\yourusername\Downloads\MoonlightPortable-x64-5.0.1\Moonlight Game Streaming Project/) 
-* Run script with Powershell
-* Copy the files from the `Daijishou-launchers-temp` folder
-
-</details>
+No longer needed, Moonlight Platform is now enabled within Daijishou. Please follow the [wiki here](https://github.com/TapiocaFox/Daijishou/wiki/Players-and-File-Extensions#moonlight-game-streaming) for instructions on how to add items to Moonlight Platform
