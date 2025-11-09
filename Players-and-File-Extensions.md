@@ -1838,6 +1838,7 @@ Winlator bionic (jhinzuo)|❌|[Github](https://github.com/jhinzuo/winlator/relea
 Winlator CMod|❌       |[GitHub](https://github.com/coffincolors/winlator/releases)|.desktop|❌
 Winlator CMod Proot|❌ |[GitHub](https://github.com/coffincolors/winlator/releases)|.desktop|❌
 MiceWine|❌            |[GitHub](https://github.com/KreitinnSoftware/MiceWine-Application)|.lnk|❌
+GameHub-Lite (Local)|[GitHub](https://github.com/gamehublite/gamehub-oss)|.localappid|❌
 
 <details>
 <summary>How to add games to Windows platform</summary>
@@ -1851,6 +1852,35 @@ MiceWine|❌            |[GitHub](https://github.com/KreitinnSoftware/MiceWine-A
 6. Sync folder with Daijishou
 
 </details>
+
+<details>
+<summary>How to add games for Gamehub Lite Local Player</summary>
+<br>
+
+1. Add local game to GameHub Lite
+
+2. Create a text file with the following lines and the localappid
+
+```
+# Daijishou Player Template
+[steamappid] XXXXXXXXX
+...
+```
+
+3. Replace the `XXXXXXXXX` with the games localgameid. Local game id can be found in the game details on Gamehub Lite
+
+```
+# Daijishou Player Template
+[localgameid] local_LONGSTRINGOFNUMBERSANDLETTERS
+...
+```
+
+4. Rename txt file extension to .localgameid
+
+5. Add .localgameid to folder and sync folder with Gamehub Lite as player selected
+
+</details>
+
 
 ## Xbox Game Pass
 
