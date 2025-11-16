@@ -1859,7 +1859,7 @@ Vita3K-ZX       |✅            |[Github](https://github.com/ikhoeyZX/Vita3K-And
 
 Player   |Download      |File Extension|
 :--------|:-------------|:-------------|
-GameHub-Lite|[GitHub](https://github.com/gamehublite/gamehub-oss)|.steamappid
+GameHub-Lite|[GitHub](https://github.com/Producdevity/gamehub-lite/releases)|.steamappid
 GameNative|[GitHub](https://github.com/utkarshdalal/GameNative)|.steamappid
 
 <details>
