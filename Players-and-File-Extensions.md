@@ -1107,7 +1107,7 @@ Parallel N64-lr        |❌           |RetroArch Core||.n64, .z64, .zip, .7z|✅
 
 Player                           |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
 :--------------------------------|:------------|:-------------|:-----|:-------------|:----------------|
-Dolphin (Official)               |❌           |[Google Play](https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu)|[Official](https://dolphin-emu.org/download/)|.iso, .gcm, .rvz, .wbfs|❌
+Dolphin (Official)               |❌           |[Google Play](https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu)|[Official](https://dolphin-emu.org/download/)|.iso, .gcm, .rvz, .wbfs|✅
 Dolphin for Handheld (Retroid)   |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin_for_Handheld.apk)|.iso, .gcm, .rvz, .wbfs|❌
 Dolphin org.mm.jr (MMJR)         |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin.MMJR.v11505.apk)|.iso, .gcm, .rvz, .wbfs|❌
 Dolphin org.mm.j (MMJ - weihuoya)|❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin_5.0-9494_MMJ.apk)|.iso, .gcm, .rvz, .wbfs|❌
@@ -1119,7 +1119,7 @@ Dolphin-lr                       |❌           |RetroArch Core||.iso, .gcm, .rv
 
 Player                           |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
 :--------------------------------|:------------|:-------------|:-----|:-------------|:----------------|
-Dolphin (Official)               |❌           |[Google Play](https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu)|[Official](https://dolphin-emu.org/download/)|.gcm, .iso, .rvz, .wbfs|❌
+Dolphin (Official)               |❌           |[Google Play](https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu)|[Official](https://dolphin-emu.org/download/)|.gcm, .iso, .rvz, .wbfs|✅
 Dolphin for Handheld (Retroid)   |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin_for_Handheld.apk)|.gcm, .iso, .rvz, .wbfs|❌
 Dolphin org.mm.jr (MMJR)         |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin.MMJR.v11505.apk)|.gcm, .iso, .rvz, .wbfs|❌
 Dolphin org.mm.j (MMJ - weihuoya)|❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin_5.0-9494_MMJ.apk)|.gcm, .iso, .rvz, .wbfs|❌
@@ -1131,7 +1131,7 @@ Dolphin-lr                       |❌           |RetroArch Core||.gcm, .iso, .rv
 
 Player                           |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
 :--------------------------------|:------------|:-------------|:-----|:-------------|:----------------|
-Dolphin (Official)               |❌           |[Google Play](https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu)|[Official](https://dolphin-emu.org/download/)|.wad|❌
+Dolphin (Official)               |❌           |[Google Play](https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu)|[Official](https://dolphin-emu.org/download/)|.wad|✅
 Dolphin for Handheld (Retroid)   |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin_for_Handheld.apk)|.wad|❌
 Dolphin org.mm.jr (MMJR)         |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin.MMJR.v11505.apk)|.wads|❌
 Dolphin org.mm.j (MMJ - weihuoya)|❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin_5.0-9494_MMJ.apk)|.wad|❌
