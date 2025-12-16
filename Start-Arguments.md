@@ -1,4 +1,32 @@
 * For [File Extenions](https://github.com/TapiocaFox/Daijishou/wiki/Players-and-File-Extensions)
+* To reduce size of wiki page anthing under RetroArch 64, RetroArch 32, and RetroArch will only list the core. For these you can use this am start while replacing the * with the core listed:
+
+> RetroArch Aarch64
+
+```
+-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
+-e ROM {file.path}
+-e LIBRETRO *
+-e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
+```
+
+> RetroArch 32
+
+```
+-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
+-e ROM {file.path}
+-e LIBRETRO *
+-e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
+```
+
+> RetroArch
+
+```
+-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
+-e ROM {file.path}
+-e LIBRETRO *
+-e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
+```
 
 # 3DO
 
@@ -12,17 +40,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/opera_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+opera_libretro_android.so
 ```
 
 </details>
@@ -37,17 +55,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/opera_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+opera_libretro_android.so
 ```
 
 </details>
@@ -62,17 +70,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/opera_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+opera_libretro_android.so
 ```
 
 </details>
@@ -89,17 +87,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/crocods_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+crocods_libretro_android.so
 ```
 
 </details>
@@ -114,17 +102,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/cap32_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+cap32_libretro_android.so
 ```
 
 </details>
@@ -139,17 +117,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/crocods_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+crocods_libretro_android.so
 ```
 
 </details>
@@ -164,17 +132,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/cap32_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+cap32_libretro_android.so
 ```
 
 </details>
@@ -189,17 +147,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/crocods_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+crocods_libretro_android.so
 ```
 
 </details>
@@ -214,17 +162,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/cap32_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+cap32_libretro_android.so
 ```
 
 </details>
@@ -240,17 +178,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mess_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mess_libretro_android.so
 ```
 
 </details>
@@ -264,17 +192,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mess_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mess_libretro_android.so
 ```
 
 </details>
@@ -309,17 +227,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mess_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mess_libretro_android.so
 ```
 
 </details>
@@ -333,17 +241,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mess_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mess_libretro_android.so
 ```
 
 </details>
@@ -361,17 +259,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/arduous_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+arduous_libretro_android.so
 ```
 
 </details>
@@ -386,17 +274,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/arduous_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+arduous_libretro_android.so
 ```
 
 </details>
@@ -411,17 +289,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/arduous_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+arduous_libretro_android.so
 ```
 
 </details>
@@ -474,17 +342,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/stella_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+stella_libretro_android.so
 ```
 
 </details>
@@ -499,17 +357,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/stella2014_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+stella2014_libretro_android.so
 ```
 
 </details>
@@ -524,17 +372,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/stella_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+stella_libretro_android.so
 ```
 
 </details>
@@ -549,17 +387,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/stella2014_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+stella2014_libretro_android.so
 ```
 
 </details>
@@ -574,17 +402,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/stella2014_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+stella2014_libretro_android.so
 ```
 
 </details>
@@ -599,17 +417,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/stella_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+stella_libretro_android.so
 ```
 
 </details>
@@ -626,17 +434,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/atari800_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+atari800_libretro_android.so
 ```
 
 </details>
@@ -651,17 +449,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/a5200_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+a5200_libretro_android.so
 ```
 
 </details>
@@ -676,17 +464,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/atari800_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+atari800_libretro_android.so
 ```
 
 </details>
@@ -701,17 +479,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/a5200_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+a5200_libretro_android.so
 ```
 
 </details>
@@ -726,17 +494,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/atari800_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+atari800_libretro_android.so
 ```
 
 </details>
@@ -751,17 +509,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/a5200_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+a5200_libretro_android.so
 ```
 
 </details>
@@ -778,17 +526,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/prosystem_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+prosystem_libretro_android.so
 ```
 
 </details>
@@ -803,17 +541,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/prosystem_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+prosystem_libretro_android.so
 ```
 
 </details>
@@ -828,17 +556,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/prosystem_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+prosystem_libretro_android.so
 ```
 
 </details>
@@ -873,17 +591,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/virtualjaguar_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+virtualjaguar_libretro_android.so
 ```
 
 </details>
@@ -898,17 +606,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/virtualjaguar_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+virtualjaguar_libretro_android.so
 ```
 
 </details>
@@ -923,17 +621,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/virtualjaguar_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+virtualjaguar_libretro_android.so
 ```
 
 </details>
@@ -950,17 +638,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mednafen_lynx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mednafen_lynx_libretro_android.so
 ```
 
 </details>
@@ -975,17 +653,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/handy_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+handy_libretro_android.so
 ```
 
 </details>
@@ -1000,17 +668,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mednafen_lynx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mednafen_lynx_libretro_android.so
 ```
 
 </details>
@@ -1025,17 +683,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/handy_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+handy_libretro_android.so
 ```
 
 </details>
@@ -1050,17 +698,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mednafen_lynx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mednafen_lynx_libretro_android.so
 ```
 
 </details>
@@ -1075,17 +713,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/handy_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+handy_libretro_android.so
 ```
 
 </details>
@@ -1102,17 +730,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/hatari_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+hatari_libretro_android.so
 ```
 
 </details>
@@ -1127,17 +745,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/hatari_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+hatari_libretro_android.so
 ```
 
 </details>
@@ -1152,17 +760,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/hatari_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+hatari_libretro_android.so
 ```
 
 </details>
@@ -1246,17 +844,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/flycast_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+flycast_libretro_android.so
 ```
 
 </details>
@@ -1271,17 +859,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/flycast_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+flycast_libretro_android.so
 ```
 
 </details>
@@ -1296,17 +874,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/flycast_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+flycast_libretro_android.so
 ```
 
 </details>
@@ -1322,17 +890,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/b2_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+b2_libretro_android.so
 ```
 
 </details>
@@ -1346,17 +904,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/b2_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+b2_libretro_android.so
 ```
 
 </details>
@@ -1370,17 +918,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/b2_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+b2_libretro_android.so
 ```
 
 </details>
@@ -1480,17 +1018,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/cannonball_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+cannonball_libretro_android.so
 ```
 
 </details>
@@ -1505,17 +1033,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/cannonball_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+cannonball_libretro_android.so
 ```
 
 </details>
@@ -1530,17 +1048,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/cannonball_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+cannonball_libretro_android.so
 ```
 
 </details>
@@ -1557,17 +1065,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/nxengine_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+nxengine_libretro_android.so
 ```
 
 </details>
@@ -1582,17 +1080,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/nxengine_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+nxengine_libretro_android.so
 ```
 
 </details>
@@ -1607,17 +1095,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/nxengine_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+nxengine_libretro_android.so
 ```
 
 </details>
@@ -1634,17 +1112,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/jaxe_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+jaxe_libretro_android.so
 ```
 
 </details>
@@ -1659,17 +1127,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/jaxe_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+jaxe_libretro_android.so
 ```
 
 </details>
@@ -1684,17 +1142,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/jaxe_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+jaxe_libretro_android.so
 ```
 
 </details>
@@ -1851,17 +1299,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/frodo_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+frodo_libretro_android.so
 ```
 
 </details>
@@ -1876,17 +1314,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/x64sdl_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+x64sdl_libretro_android.so
 ```
 
 </details>
@@ -1901,17 +1329,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/vice_x64_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+vice_x64_libretro_android.so
 ```
 
 </details>
@@ -1926,17 +1344,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/vice_x64sc_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+vice_x64sc_libretro_android.so
 ```
 
 </details>
@@ -1951,17 +1359,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/frodo_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+frodo_libretro_android.so
 ```
 
 </details>
@@ -1976,17 +1374,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/x64sdl_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+x64sdl_libretro_android.so
 ```
 
 </details>
@@ -2001,17 +1389,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/vice_x64_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+vice_x64_libretro_android.so
 ```
 
 </details>
@@ -2026,17 +1404,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/vice_x64sc_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+vice_x64sc_libretro_android.so
 ```
 
 </details>
@@ -2051,17 +1419,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/frodo_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+frodo_libretro_android.so
 ```
 
 </details>
@@ -2076,17 +1434,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/x64sdl_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+x64sdl_libretro_android.so
 ```
 
 </details>
@@ -2101,17 +1449,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/vice_x64_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+vice_x64_libretro_android.so
 ```
 
 </details>
@@ -2126,17 +1464,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/vice_x64sc_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+vice_x64sc_libretro_android.so
 ```
 
 </details>
@@ -2153,17 +1481,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/puae_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+puae_libretro_android.so
 ```
 
 </details>
@@ -2178,17 +1496,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/puae2021_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+puae2021_libretro_android.so
 ```
 
 </details>
@@ -2203,17 +1511,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/puae_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+puae_libretro_android.so
 ```
 
 </details>
@@ -2228,17 +1526,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/puae2021_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+puae2021_libretro_android.so
 ```
 
 </details>
@@ -2253,17 +1541,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/puae_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+puae_libretro_android.so
 ```
 
 </details>
@@ -2278,17 +1556,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/puae2021_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+puae2021_libretro_android.so
 ```
 
 </details>
@@ -2305,17 +1573,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/vice_xpet_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+vice_xpet_libretro_android.so
 ```
 
 </details>
@@ -2330,17 +1588,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/vice_xpet_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+vice_xpet_libretro_android.so
 ```
 
 </details>
@@ -2355,17 +1603,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/vice_xpet_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+vice_xpet_libretro_android.so
 ```
 
 </details>
@@ -2382,17 +1620,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/vice_xplus4_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+vice_xplus4_libretro_android.so
 ```
 
 </details>
@@ -2407,17 +1635,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/vice_xplus4_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+vice_xplus4_libretro_android.so
 ```
 
 </details>
@@ -2432,17 +1650,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/vice_xplus4_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+vice_xplus4_libretro_android.so
 ```
 
 </details>
@@ -2475,17 +1683,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/fbneo_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+fbneo_libretro_android.so
 ```
 
 </details>
@@ -2500,17 +1698,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/fbalpha2012_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+fbalpha2012_libretro_android.so
 ```
 
 </details>
@@ -2525,17 +1713,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/fbalpha2012_cps1_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+fbalpha2012_cps1_libretro_android.so
 ```
 
 </details>
@@ -2550,17 +1728,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/fbneo_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+fbneo_libretro_android.so
 ```
 
 </details>
@@ -2575,17 +1743,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/fbalpha2012_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+fbalpha2012_libretro_android.so
 ```
 
 </details>
@@ -2600,17 +1758,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/fbalpha2012_cps1_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+fbalpha2012_cps1_libretro_android.so
 ```
 
 </details>
@@ -2625,17 +1773,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/fbalpha_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+fbalpha_libretro_android.so
 ```
 
 </details>
@@ -2650,17 +1788,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/fbneo_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+fbneo_libretro_android.so
 ```
 
 </details>
@@ -2675,17 +1803,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/fbalpha2012_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+fbalpha2012_libretro_android.so
 ```
 
 </details>
@@ -2700,17 +1818,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/fbalpha2012_cps1_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+fbalpha2012_cps1_libretro_android.so
 ```
 
 </details>
@@ -2743,17 +1851,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/fbneo_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+fbneo_libretro_android.so
 ```
 
 </details>
@@ -2768,17 +1866,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/fbalpha2012_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+fbalpha2012_libretro_android.so
 ```
 
 </details>
@@ -2793,17 +1881,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/fbalpha2012_cps2_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+fbalpha2012_cps2_libretro_android.so
 ```
 
 </details>
@@ -2818,17 +1896,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/fbneo_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+fbneo_libretro_android.so
 ```
 
 </details>
@@ -2843,17 +1911,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/fbalpha2012_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+fbalpha2012_libretro_android.so
 ```
 
 </details>
@@ -2868,17 +1926,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/fbalpha2012_cps2_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+fbalpha2012_cps2_libretro_android.so
 ```
 
 </details>
@@ -2893,17 +1941,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/fbneo_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+fbneo_libretro_android.so
 ```
 
 </details>
@@ -2918,17 +1956,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/fbalpha2012_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+fbalpha2012_libretro_android.so
 ```
 
 </details>
@@ -2943,17 +1971,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/fbalpha2012_cps2_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+fbalpha2012_cps2_libretro_android.so
 ```
 
 </details>
@@ -2986,17 +2004,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/fbneo_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+fbneo_libretro_android.so
 ```
 
 </details>
@@ -3011,17 +2019,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/fbalpha2012_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+fbalpha2012_libretro_android.so
 ```
 
 </details>
@@ -3036,17 +2034,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/fbalpha2012_cps3_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+fbalpha2012_cps3_libretro_android.so
 ```
 
 </details>
@@ -3061,17 +2049,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/fbneo_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+fbneo_libretro_android.so
 ```
 
 </details>
@@ -3086,17 +2064,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/fbalpha2012_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+fbalpha2012_libretro_android.so
 ```
 
 </details>
@@ -3111,17 +2079,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/fbalpha2012_cps3_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+fbalpha2012_cps3_libretro_android.so
 ```
 
 </details>
@@ -3136,17 +2094,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/fbneo_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+fbneo_libretro_android.so
 ```
 
 </details>
@@ -3161,17 +2109,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/fbalpha2012_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+fbalpha2012_libretro_android.so
 ```
 
 </details>
@@ -3186,17 +2124,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/fbalpha2012_cps3_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+fbalpha2012_cps3_libretro_android.so
 ```
 
 </details>
@@ -3275,17 +2203,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/dosbox_pure_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+dosbox_pure_libretro_android.so
 ```
 
 </details>
@@ -3300,17 +2218,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/dosbox_svn_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+dosbox_svn_libretro_android.so
 ```
 
 </details>
@@ -3325,17 +2233,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/dosbox_core_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+dosbox_core_libretro_android.so
 ```
 
 </details>
@@ -3350,17 +2248,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/dosbox_pure_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+dosbox_pure_libretro_android.so
 ```
 
 </details>
@@ -3375,17 +2263,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/dosbox_svn_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+dosbox_svn_libretro_android.so
 ```
 
 </details>
@@ -3400,17 +2278,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/dosbox_core_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+dosbox_core_libretro_android.so
 ```
 
 </details>
@@ -3425,17 +2293,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/dosbox_pure_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+dosbox_pure_libretro_android.so
 ```
 
 </details>
@@ -3450,17 +2308,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/dosbox_svn_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+dosbox_svn_libretro_android.so
 ```
 
 </details>
@@ -3475,17 +2323,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/dosbox_core_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+dosbox_core_libretro_android.so
 ```
 
 </details>
@@ -3569,17 +2407,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/flycast_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+flycast_libretro_android.so
 ```
 
 </details>
@@ -3594,17 +2422,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/flycast_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+flycast_libretro_android.so
 ```
 
 </details>
@@ -3619,17 +2437,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/flycast_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+flycast_libretro_android.so
 ```
 
 </details>
@@ -3646,17 +2454,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/freechaf_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+freechaf_libretro_android.so
 ```
 
 </details>
@@ -3671,17 +2469,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/freechaf_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+freechaf_libretro_android.so
 ```
 
 </details>
@@ -3696,17 +2484,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/freechaf_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+freechaf_libretro_android.so
 ```
 
 </details>
@@ -3757,17 +2535,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/nestopia_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+nestopia_libretro_android.so
 ```
 
 </details>
@@ -3782,17 +2550,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/fceumm_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+fceumm_libretro_android.so
 ```
 
 </details>
@@ -3807,17 +2565,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mesen_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mesen_libretro_android.so
 ```
 
 </details>
@@ -3832,17 +2580,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/nestopia_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+nestopia_libretro_android.so
 ```
 
 </details>
@@ -3857,17 +2595,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/fceumm_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+fceumm_libretro_android.so
 ```
 
 </details>
@@ -3882,17 +2610,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mesen_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mesen_libretro_android.so
 ```
 
 </details>
@@ -3907,17 +2625,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/nestopia_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+nestopia_libretro_android.so
 ```
 
 </details>
@@ -3932,17 +2640,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/fceumm_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+fceumm_libretro_android.so
 ```
 
 </details>
@@ -3957,17 +2655,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mesen_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mesen_libretro_android.so
 ```
 
 </details>
@@ -3984,17 +2672,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/fbneo_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+fbneo_libretro_android.so
 ```
 
 </details>
@@ -4009,17 +2687,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/fbalpha2012_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+fbalpha2012_libretro_android.so
 ```
 
 </details>
@@ -4034,17 +2702,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/fbneo_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+fbneo_libretro_android.so
 ```
 
 </details>
@@ -4059,17 +2717,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/fbalpha2012_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+fbalpha2012_libretro_android.so
 ```
 
 </details>
@@ -4084,17 +2732,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/fbneo_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+fbneo_libretro_android.so
 ```
 
 </details>
@@ -4109,17 +2747,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/fbalpha2012_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+fbalpha2012_libretro_android.so
 ```
 
 </details>
@@ -4136,17 +2764,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/reminiscence_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+reminiscence_libretro_android.so
 ```
 
 </details>
@@ -4161,17 +2779,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/reminiscence_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+reminiscence_libretro_android.so
 ```
 
 </details>
@@ -4186,17 +2794,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/reminiscence_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+reminiscence_libretro_android.so
 ```
 
 </details>
@@ -4213,17 +2811,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/gw_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+gw_libretro_android.so
 ```
 
 </details>
@@ -4238,17 +2826,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/gw_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+gw_libretro_android.so
 ```
 
 </details>
@@ -4263,17 +2841,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/gw_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+gw_libretro_android.so
 ```
 
 </details>
@@ -4397,17 +2965,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/gambatte_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+gambatte_libretro_android.so
 ```
 
 </details>
@@ -4422,17 +2980,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/gearboy_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+gearboy_libretro_android.so
 ```
 
 </details>
@@ -4447,17 +2995,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/sameboy_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+sameboy_libretro_android.so
 ```
 
 </details>
@@ -4472,17 +3010,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/tgbdual_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+tgbdual_libretro_android.so
 ```
 
 </details>
@@ -4496,17 +3024,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/DoubleCherryGB_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+DoubleCherryGB_libretro_android.so
 ```
 
 </details>
@@ -4521,17 +3039,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mesen-s_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mesen-s_libretro_android.so
 ```
 
 </details>
@@ -4546,17 +3054,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/gambatte_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+gambatte_libretro_android.so
 ```
 
 </details>
@@ -4571,17 +3069,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/gearboy_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+gearboy_libretro_android.so
 ```
 
 </details>
@@ -4596,17 +3084,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/sameboy_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+sameboy_libretro_android.so
 ```
 
 </details>
@@ -4621,17 +3099,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/tgbdual_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+tgbdual_libretro_android.so
 ```
 
 </details>
@@ -4645,17 +3113,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/DoubleCherryGB_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+DoubleCherryGB_libretro_android.so
 ```
 
 </details>
@@ -4670,17 +3128,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mesen-s_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mesen-s_libretro_android.so
 ```
 
 </details>
@@ -4695,17 +3143,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/gambatte_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+gambatte_libretro_android.so
 ```
 
 </details>
@@ -4720,17 +3158,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/gearboy_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+gearboy_libretro_android.so
 ```
 
 </details>
@@ -4745,17 +3173,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/sameboy_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+sameboy_libretro_android.so
 ```
 
 </details>
@@ -4770,17 +3188,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/tgbdual_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+tgbdual_libretro_android.so
 ```
 
 </details>
@@ -4794,17 +3202,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/DoubleCherryGB_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+DoubleCherryGB_libretro_android.so
 ```
 
 </details>
@@ -4818,17 +3216,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mesen-s_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mesen-s_libretro_android.so
 ```
 
 </details>
@@ -4952,17 +3340,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/vba_next_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+vba_next_libretro_android.so
 ```
 
 </details>
@@ -4977,17 +3355,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/vbam_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+vbam_libretro_android.so
 ```
 
 </details>
@@ -5002,17 +3370,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mgba_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mgba_libretro_android.so
 ```
 
 </details>
@@ -5027,17 +3385,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mednafen_gba_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mednafen_gba_libretro_android.so
 ```
 
 </details>
@@ -5052,17 +3400,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/meteor_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+meteor_libretro_android.so
 ```
 
 </details>
@@ -5077,17 +3415,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/gpsp_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+gpsp_libretro_android.so
 ```
 
 </details>
@@ -5102,17 +3430,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/vba_next_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+vba_next_libretro_android.so
 ```
 
 </details>
@@ -5127,17 +3445,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/vbam_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+vbam_libretro_android.so
 ```
 
 </details>
@@ -5152,17 +3460,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mgba_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mgba_libretro_android.so
 ```
 
 </details>
@@ -5177,17 +3475,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mednafen_gba_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mednafen_gba_libretro_android.so
 ```
 
 </details>
@@ -5202,17 +3490,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/meteor_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+meteor_libretro_android.so
 ```
 
 </details>
@@ -5227,17 +3505,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/gpsp_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+gpsp_libretro_android.so
 ```
 
 </details>
@@ -5252,17 +3520,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/vba_next_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+vba_next_libretro_android.so
 ```
 
 </details>
@@ -5277,17 +3535,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/vbam_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+vbam_libretro_android.so
 ```
 
 </details>
@@ -5302,17 +3550,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mgba_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mgba_libretro_android.so
 ```
 
 </details>
@@ -5327,17 +3565,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mednafen_gba_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mednafen_gba_libretro_android.so
 ```
 
 </details>
@@ -5352,17 +3580,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/gpsp_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+gpsp_libretro_android.so
 ```
 
 </details>
@@ -5377,17 +3595,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/meteor_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+meteor_libretro_android.so
 ```
 
 </details>
@@ -5511,17 +3719,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/gambatte_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+gambatte_libretro_android.so
 ```
 
 </details>
@@ -5536,17 +3734,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/gearboy_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+gearboy_libretro_android.so
 ```
 
 </details>
@@ -5561,17 +3749,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/sameboy_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+sameboy_libretro_android.so
 ```
 
 </details>
@@ -5586,17 +3764,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/tgbdual_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+tgbdual_libretro_android.so
 ```
 
 </details>
@@ -5611,17 +3779,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/DoubleCherryGB_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+DoubleCherryGB_libretro_android.so
 ```
 
 </details>
@@ -5635,17 +3793,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mesen-s_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mesen-s_libretro_android.so
 ```
 
 </details>
@@ -5660,17 +3808,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/gambatte_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+gambatte_libretro_android.so
 ```
 
 </details>
@@ -5685,17 +3823,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/gearboy_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+gearboy_libretro_android.so
 ```
 
 </details>
@@ -5710,17 +3838,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/sameboy_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+sameboy_libretro_android.so
 ```
 
 </details>
@@ -5735,17 +3853,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/tgbdual_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+tgbdual_libretro_android.so
 ```
 
 </details>
@@ -5759,17 +3867,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/DoubleCherryGB_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+DoubleCherryGB_libretro_android.so
 ```
 
 </details>
@@ -5783,17 +3881,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mesen-s_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mesen-s_libretro_android.so
 ```
 
 </details>
@@ -5808,17 +3896,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/gambatte_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+gambatte_libretro_android.so
 ```
 
 </details>
@@ -5833,17 +3911,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/gearboy_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+gearboy_libretro_android.so
 ```
 
 </details>
@@ -5858,17 +3926,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/sameboy_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+sameboy_libretro_android.so
 ```
 
 </details>
@@ -5883,17 +3941,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/tgbdual_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+tgbdual_libretro_android.so
 ```
 
 </details>
@@ -5907,17 +3955,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/DoubleCherryGB_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+DoubleCherryGB_libretro_android.so
 ```
 
 </details>
@@ -5931,17 +3969,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mesen-s_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mesen-s_libretro_android.so
 ```
 
 </details>
@@ -6079,17 +4107,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/freeintv_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+freeintv_libretro_android.so
 ```
 
 </details>
@@ -6104,17 +4122,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/freeintv_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+freeintv_libretro_android.so
 ```
 
 </details>
@@ -6129,17 +4137,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/freeintv_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+freeintv_libretro_android.so
 ```
 
 </details>
@@ -6190,17 +4188,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/squirreljme_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+squirreljme_libretro_android.so
 ```
 
 </details>
@@ -6215,17 +4203,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/squirreljme_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+squirreljme_libretro_android.so
 ```
 
 </details>
@@ -6240,17 +4218,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/squirreljme_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+squirreljme_libretro_android.so
 ```
 
 </details>
@@ -6267,17 +4235,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/lowresnx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+lowresnx_libretro_android.so
 ```
 
 </details>
@@ -6292,17 +4250,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/lowresnx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+lowresnx_libretro_android.so
 ```
 
 </details>
@@ -6317,17 +4265,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/lowresnx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+lowresnx_libretro_android.so
 ```
 
 </details>
@@ -6344,17 +4282,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/o2em_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+o2em_libretro_android.so
 ```
 
 </details>
@@ -6369,17 +4297,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/o2em_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+o2em_libretro_android.so
 ```
 
 </details>
@@ -6394,17 +4312,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/o2em_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+o2em_libretro_android.so
 ```
 
 </details>
@@ -6459,17 +4367,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mame2003_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mame2003_libretro_android.so
 ```
 
 </details>
@@ -6484,17 +4382,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mame2003_midway_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mame2003_midway_libretro_android.so
 ```
 
 </details>
@@ -6509,17 +4397,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mame2003_plus_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mame2003_plus_libretro_android.so
 ```
 
 </details>
@@ -6534,17 +4412,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mamearcade_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mamearcade_libretro_android.so
 ```
 
 </details>
@@ -6559,17 +4427,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mame2000_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mame2000_libretro_android.so
 ```
 
 </details>
@@ -6584,17 +4442,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mame2010_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mame2010_libretro_android.so
 ```
 
 </details>
@@ -6609,17 +4457,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mame2003_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mame2003_libretro_android.so
 ```
 
 </details>
@@ -6634,17 +4472,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mame2003_midway_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mame2003_midway_libretro_android.so
 ```
 
 </details>
@@ -6659,17 +4487,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mame2003_plus_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mame2003_plus_libretro_android.so
 ```
 
 </details>
@@ -6684,17 +4502,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mamearcade_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mamearcade_libretro_android.so
 ```
 
 </details>
@@ -6709,17 +4517,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mame2000_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mame2000_libretro_android.so
 ```
 
 </details>
@@ -6734,17 +4532,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mame2010_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mame2010_libretro_android.so
 ```
 
 </details>
@@ -6759,17 +4547,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mame2003_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mame2003_libretro_android.so
 ```
 
 </details>
@@ -6784,17 +4562,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mame2003_midway_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mame2003_midway_libretro_android.so
 ```
 
 </details>
@@ -6809,17 +4577,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mame2003_plus_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mame2003_plus_libretro_android.so
 ```
 
 </details>
@@ -6834,17 +4592,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mamearcade_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mamearcade_libretro_android.so
 ```
 
 </details>
@@ -6859,17 +4607,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mame2000_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mame2000_libretro_android.so
 ```
 
 </details>
@@ -6884,17 +4622,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mame2010_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mame2010_libretro_android.so
 ```
 
 </details>
@@ -6911,17 +4639,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/sameduck_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+sameduck_libretro_android.so
 ```
 
 </details>
@@ -6936,17 +4654,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/sameduck_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+sameduck_libretro_android.so
 ```
 
 </details>
@@ -6961,17 +4669,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/sameduck_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+sameduck_libretro_android.so
 ```
 
 </details>
@@ -7145,17 +4843,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/fbneo_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+fbneo_libretro_android.so
 ```
 
 </details>
@@ -7170,17 +4858,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/fbalpha2012_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+fbalpha2012_libretro_android.so
 ```
 
 </details>
@@ -7195,17 +4873,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/geolith_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+geolith_libretro_android.so
 ```
 
 </details>
@@ -7220,17 +4888,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/fbneo_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+fbneo_libretro_android.so
 ```
 
 </details>
@@ -7245,17 +4903,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/fbalpha2012_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+fbalpha2012_libretro_android.so
 ```
 
 </details>
@@ -7270,17 +4918,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/geolith_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+geolith_libretro_android.so
 ```
 
 </details>
@@ -7295,17 +4933,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/fbneo_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+fbneo_libretro_android.so
 ```
 
 </details>
@@ -7320,17 +4948,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/fbalpha2012_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+fbalpha2012_libretro_android.so
 ```
 
 </details>
@@ -7345,17 +4963,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/geolith_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+geolith_libretro_android.so
 ```
 
 </details>
@@ -7372,17 +4980,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/neocd_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+neocd_libretro_android.so
 ```
 
 </details>
@@ -7397,17 +4995,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/fbneo_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+fbneo_libretro_android.so
 ```
 
 </details>
@@ -7422,17 +5010,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/neocd_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+neocd_libretro_android.so
 ```
 
 </details>
@@ -7447,17 +5025,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/fbneo_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+fbneo_libretro_android.so
 ```
 
 </details>
@@ -7472,17 +5040,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/neocd_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+neocd_libretro_android.so
 ```
 
 </details>
@@ -7497,17 +5055,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/fbneo_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+fbneo_libretro_android.so
 ```
 
 </details>
@@ -7541,17 +5089,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mednafen_ngp_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mednafen_ngp_libretro_android.so
 ```
 
 </details>
@@ -7566,17 +5104,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/race_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+race_libretro_android.so
 ```
 
 </details>
@@ -7591,17 +5119,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mednafen_ngp_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mednafen_ngp_libretro_android.so
 ```
 
 </details>
@@ -7616,17 +5134,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/race_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+race_libretro_android.so
 ```
 
 </details>
@@ -7641,17 +5149,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mednafen_ngp_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mednafen_ngp_libretro_android.so
 ```
 
 </details>
@@ -7666,17 +5164,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/race_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+race_libretro_android.so
 ```
 
 </details>
@@ -7709,17 +5197,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mednafen_ngp_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mednafen_ngp_libretro_android.so
 ```
 
 </details>
@@ -7734,17 +5212,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/race_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+race_libretro_android.so
 ```
 
 </details>
@@ -7759,17 +5227,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mednafen_ngp_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mednafen_ngp_libretro_android.so
 ```
 
 </details>
@@ -7784,17 +5242,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/race_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+race_libretro_android.so
 ```
 
 </details>
@@ -7809,17 +5257,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mednafen_ngp_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mednafen_ngp_libretro_android.so
 ```
 
 </details>
@@ -7834,17 +5272,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/race_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+race_libretro_android.so
 ```
 
 </details>
@@ -8315,17 +5743,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mupen64plus_next_gles3_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mupen64plus_next_gles3_libretro_android.so
 ```
 
 </details>
@@ -8340,17 +5758,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mupen64plus_next_gles2_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mupen64plus_next_gles2_libretro_android.so
 ```
 
 </details>
@@ -8365,17 +5773,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/parallel_n64_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+parallel_n64_libretro_android.so
 ```
 
 </details>
@@ -8390,17 +5788,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mupen64plus_next_gles3_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mupen64plus_next_gles3_libretro_android.so
 ```
 
 </details>
@@ -8415,17 +5803,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mupen64plus_next_gles2_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mupen64plus_next_gles2_libretro_android.so
 ```
 
 </details>
@@ -8440,17 +5818,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/parallel_n64_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+parallel_n64_libretro_android.so
 ```
 
 </details>
@@ -8465,17 +5833,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mupen64plus_next_gles3_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mupen64plus_next_gles3_libretro_android.so
 ```
 
 </details>
@@ -8490,17 +5848,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mupen64plus_next_gles2_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mupen64plus_next_gles2_libretro_android.so
 ```
 
 </details>
@@ -8515,17 +5863,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/parallel_n64_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+parallel_n64_libretro_android.so
 ```
 
 </details>
@@ -8624,17 +5962,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/melonds_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+melonds_libretro_android.so
 ```
 
 </details>
@@ -8649,17 +5977,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/melondsds_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+melondsds_libretro_android.so
 ```
 
 </details>
@@ -8674,17 +5992,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/desmume_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+desmume_libretro_android.so
 ```
 
 </details>
@@ -8699,17 +6007,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/desmume2015_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+desmume2015_libretro_android.so
 ```
 
 </details>
@@ -8724,17 +6022,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/melonds_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+melonds_libretro_android.so
 ```
 
 </details>
@@ -8749,17 +6037,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/desmume_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+desmume_libretro_android.so
 ```
 
 </details>
@@ -8774,17 +6052,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/desmume2015_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+desmume2015_libretro_android.so
 ```
 
 </details>
@@ -8799,17 +6067,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/melonds_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+melonds_libretro_android.so
 ```
 
 </details>
@@ -8824,17 +6082,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/melondsds_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+melondsds_libretro_android.so
 ```
 
 </details>
@@ -8849,17 +6097,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/desmume_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+desmume_libretro_android.so
 ```
 
 </details>
@@ -8874,17 +6112,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/desmume2015_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+desmume2015_libretro_android.so
 ```
 
 </details>
@@ -8936,17 +6164,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/nestopia_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+nestopia_libretro_android.so
 ```
 
 </details>
@@ -8961,17 +6179,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/fceumm_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+fceumm_libretro_android.so
 ```
 
 </details>
@@ -8986,17 +6194,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mesen_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mesen_libretro_android.so
 ```
 
 </details>
@@ -9011,17 +6209,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/quicknes_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+quicknes_libretro_android.so
 ```
 
 </details>
@@ -9036,17 +6224,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/bnes_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+bnes_libretro_android.so
 ```
 
 </details>
@@ -9061,17 +6239,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/nestopia_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+nestopia_libretro_android.so
 ```
 
 </details>
@@ -9086,17 +6254,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/fceumm_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+fceumm_libretro_android.so
 ```
 
 </details>
@@ -9111,17 +6269,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mesen_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mesen_libretro_android.so
 ```
 
 </details>
@@ -9136,17 +6284,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/quicknes_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+quicknes_libretro_android.so
 ```
 
 </details>
@@ -9161,17 +6299,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/bnes_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+bnes_libretro_android.so
 ```
 
 </details>
@@ -9186,17 +6314,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/nestopia_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+nestopia_libretro_android.so
 ```
 
 </details>
@@ -9211,17 +6329,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/fceumm_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+fceumm_libretro_android.so
 ```
 
 </details>
@@ -9236,17 +6344,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mesen_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mesen_libretro_android.so
 ```
 
 </details>
@@ -9261,17 +6359,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/quicknes_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+quicknes_libretro_android.so
 ```
 
 </details>
@@ -9286,17 +6374,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/bnes_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+bnes_libretro_android.so
 ```
 
 </details>
@@ -9331,17 +6409,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/snes9x_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+snes9x_libretro_android.so
 ```
 
 </details>
@@ -9356,17 +6424,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mednafen_supafaust_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mednafen_supafaust_libretro_android.so
 ```
 
 </details>
@@ -9381,17 +6439,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mednafen_snes_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mednafen_snes_libretro_android.so
 ```
 
 </details>
@@ -9406,17 +6454,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/snes9x2002_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+snes9x2002_libretro_android.so
 ```
 
 </details>
@@ -9431,17 +6469,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/snes9x2005_plus_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+snes9x2005_plus_libretro_android.so
 ```
 
 </details>
@@ -9456,17 +6484,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/snes9x2005_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+snes9x2005_libretro_android.so
 ```
 
 </details>
@@ -9481,17 +6499,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/snes9x2010_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+snes9x2010_libretro_android.so
 ```
 
 </details>
@@ -9506,17 +6514,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/bsnes_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+bsnes_libretro_android.so
 ```
 
 </details>
@@ -9531,17 +6529,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mesen-s_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mesen-s_libretro_android.so
 ```
 
 </details>
@@ -9556,17 +6544,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/snes9x_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+snes9x_libretro_android.so
 ```
 
 </details>
@@ -9581,17 +6559,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mednafen_supafaust_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mednafen_supafaust_libretro_android.so
 ```
 
 </details>
@@ -9606,17 +6574,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mednafen_snes_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mednafen_snes_libretro_android.so
 ```
 
 </details>
@@ -9631,17 +6589,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/snes9x2002_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+snes9x2002_libretro_android.so
 ```
 
 </details>
@@ -9656,17 +6604,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/snes9x2005_plus_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+snes9x2005_plus_libretro_android.so
 ```
 
 </details>
@@ -9681,17 +6619,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/snes9x2005_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+snes9x2005_libretro_android.so
 ```
 
 </details>
@@ -9706,17 +6634,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/snes9x2010_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+snes9x2010_libretro_android.so
 ```
 
 </details>
@@ -9731,17 +6649,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/bsnes_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+bsnes_libretro_android.so
 ```
 
 </details>
@@ -9756,17 +6664,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mesen-s_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mesen-s_libretro_android.so
 ```
 
 </details>
@@ -9781,17 +6679,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/snes9x_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+snes9x_libretro_android.so
 ```
 
 </details>
@@ -9806,17 +6694,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mednafen_supafaust_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mednafen_supafaust_libretro_android.so
 ```
 
 </details>
@@ -9831,17 +6709,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mednafen_snes_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mednafen_snes_libretro_android.so
 ```
 
 </details>
@@ -9856,17 +6724,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/snes9x2002_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+snes9x2002_libretro_android.so
 ```
 
 </details>
@@ -9881,17 +6739,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/snes9x2005_plus_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+snes9x2005_plus_libretro_android.so
 ```
 
 </details>
@@ -9906,17 +6754,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/snes9x2005_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+snes9x2005_libretro_android.so
 ```
 
 </details>
@@ -9931,17 +6769,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/snes9x2010_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+snes9x2010_libretro_android.so
 ```
 
 </details>
@@ -9956,17 +6784,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/bsnes_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+bsnes_libretro_android.so
 ```
 
 </details>
@@ -9981,17 +6799,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mesen-s_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mesen-s_libretro_android.so
 ```
 
 </details>
@@ -10407,17 +7215,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mu_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mu_libretro_android.so
 ```
 
 </details>
@@ -10432,17 +7230,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mu_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mu_libretro_android.so
 ```
 
 </details>
@@ -10457,17 +7245,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mu_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mu_libretro_android.so
 ```
 
 </details>
@@ -10484,17 +7262,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/quasi88_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+quasi88_libretro_android.so
 ```
 
 </details>
@@ -10509,17 +7277,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/quasi88_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+quasi88_libretro_android.so
 ```
 
 </details>
@@ -10534,17 +7292,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/quasi88_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+quasi88_libretro_android.so
 ```
 
 </details>
@@ -10561,17 +7309,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/np2kai_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+np2kai_libretro_android.so
 ```
 
 </details>
@@ -10586,17 +7324,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/nekop2_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+nekop2_libretro_android.so
 ```
 
 </details>
@@ -10611,17 +7339,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/np2kai_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+np2kai_libretro_android.so
 ```
 
 </details>
@@ -10636,17 +7354,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/nekop2_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+nekop2_libretro_android.so
 ```
 
 </details>
@@ -10661,17 +7369,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/np2kai_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+np2kai_libretro_android.so
 ```
 
 </details>
@@ -10686,17 +7384,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/nekop2_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+nekop2_libretro_android.so
 ```
 
 </details>
@@ -10713,17 +7401,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mednafen_pcfx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mednafen_pcfx_libretro_android.so
 ```
 
 </details>
@@ -10738,17 +7416,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mednafen_pcfx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mednafen_pcfx_libretro_android.so
 ```
 
 </details>
@@ -10763,17 +7431,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mednafen_pcfx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mednafen_pcfx_libretro_android.so
 ```
 
 </details>
@@ -10790,17 +7448,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/same_cdi_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+same_cdi_libretro_android.so
 ```
 
 </details>
@@ -10815,17 +7463,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/same_cdi_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+same_cdi_libretro_android.so
 ```
 
 </details>
@@ -10840,17 +7478,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/same_cdi_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+same_cdi_libretro_android.so
 ```
 
 </details>
@@ -10867,17 +7495,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/o2em_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+o2em_libretro_android.so
 ```
 
 </details>
@@ -10892,17 +7510,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/o2em_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+o2em_libretro_android.so
 ```
 
 </details>
@@ -10917,17 +7525,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/o2em_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+o2em_libretro_android.so
 ```
 
 </details>
@@ -11141,17 +7739,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/ppsspp_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+ppsspp_libretro_android.so
 ```
 
 </details>
@@ -11166,17 +7754,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/ppsspp_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+ppsspp_libretro_android.so
 ```
 
 </details>
@@ -11191,17 +7769,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/ppsspp_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+ppsspp_libretro_android.so
 ```
 
 </details>
@@ -11277,17 +7845,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/ppsspp_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+ppsspp_libretro_android.so
 ```
 
 </details>
@@ -11302,17 +7860,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/ppsspp_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+ppsspp_libretro_android.so
 ```
 
 </details>
@@ -11327,17 +7875,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/ppsspp_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+ppsspp_libretro_android.so
 ```
 
 </details>
@@ -11354,17 +7892,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/pokemini_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+pokemini_libretro_android.so
 ```
 
 </details>
@@ -11379,17 +7907,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/pokemini_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+pokemini_libretro_android.so
 ```
 
 </details>
@@ -11404,17 +7922,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/pokemini_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+pokemini_libretro_android.so
 ```
 
 </details>
@@ -11735,17 +8243,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/easyrpg_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+easyrpg_libretro_android.so
 ```
 
 </details>
@@ -11760,17 +8258,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/easyrpg_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+easyrpg_libretro_android.so
 ```
 
 </details>
@@ -11785,17 +8273,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/easyrpg_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+easyrpg_libretro_android.so
 ```
 
 </details>
@@ -11828,17 +8306,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/scummvm_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+scummvm_libretro_android.so
 ```
 
 </details>
@@ -11853,17 +8321,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/scummvm_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+scummvm_libretro_android.so
 ```
 
 </details>
@@ -11878,17 +8336,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/scummvm_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+scummvm_libretro_android.so
 ```
 
 </details>
@@ -11905,17 +8353,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/picodrive_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+picodrive_libretro_android.so
 ```
 
 </details>
@@ -11930,17 +8368,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/picodrive_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+picodrive_libretro_android.so
 ```
 
 </details>
@@ -11955,17 +8383,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/picodrive_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+picodrive_libretro_android.so
 ```
 
 </details>
@@ -11999,17 +8417,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/genesis_plus_gx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_libretro_android.so
 ```
 
 </details>
@@ -12024,17 +8432,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/genesis_plus_gx_wide_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_wide_libretro_android.so
 ```
 
 </details>
@@ -12049,17 +8447,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/picodrive_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+picodrive_libretro_android.so
 ```
 
 </details>
@@ -12074,17 +8462,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/genesis_plus_gx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_libretro_android.so
 ```
 
 </details>
@@ -12099,17 +8477,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/genesis_plus_gx_wide_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_wide_libretro_android.so
 ```
 
 </details>
@@ -12124,17 +8492,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/picodrive_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+picodrive_libretro_android.so
 ```
 
 </details>
@@ -12149,17 +8507,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/genesis_plus_gx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_libretro_android.so
 ```
 
 </details>
@@ -12174,17 +8522,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/genesis_plus_gx_wide_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_wide_libretro_android.so
 ```
 
 </details>
@@ -12199,17 +8537,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/picodrive_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+picodrive_libretro_android.so
 ```
 
 </details>
@@ -12265,17 +8593,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/genesis_plus_gx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_libretro_android.so
 ```
 
 </details>
@@ -12290,17 +8608,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/genesis_plus_gx_wide_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_wide_libretro_android.so
 ```
 
 </details>
@@ -12315,17 +8623,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/smsplus_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+smsplus_libretro_android.so
 ```
 
 </details>
@@ -12340,17 +8638,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/picodrive_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+picodrive_libretro_android.so
 ```
 
 </details>
@@ -12365,17 +8653,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/gearsystem_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+gearsystem_libretro_android.so
 ```
 
 </details>
@@ -12390,17 +8668,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/genesis_plus_gx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_libretro_android.so
 ```
 
 </details>
@@ -12415,17 +8683,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/genesis_plus_gx_wide_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_wide_libretro_android.so
 ```
 
 </details>
@@ -12440,17 +8698,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/smsplus_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+smsplus_libretro_android.so
 ```
 
 </details>
@@ -12465,17 +8713,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/picodrive_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+picodrive_libretro_android.so
 ```
 
 </details>
@@ -12490,17 +8728,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/gearsystem_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+gearsystem_libretro_android.so
 ```
 
 </details>
@@ -12515,17 +8743,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/genesis_plus_gx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_libretro_android.so
 ```
 
 </details>
@@ -12540,17 +8758,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/genesis_plus_gx_wide_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_wide_libretro_android.so
 ```
 
 </details>
@@ -12565,17 +8773,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/smsplus_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+smsplus_libretro_android.so
 ```
 
 </details>
@@ -12590,17 +8788,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/picodrive_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+picodrive_libretro_android.so
 ```
 
 </details>
@@ -12615,17 +8803,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/gearsystem_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+gearsystem_libretro_android.so
 ```
 
 </details>
@@ -12677,17 +8855,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/genesis_plus_gx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_libretro_android.so
 ```
 
 </details>
@@ -12702,17 +8870,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/genesis_plus_gx_wide_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_wide_libretro_android.so
 ```
 
 </details>
@@ -12727,17 +8885,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/picodrive_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+picodrive_libretro_android.so
 ```
 
 </details>
@@ -12752,17 +8900,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/genesis_plus_gx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_libretro_android.so
 ```
 
 </details>
@@ -12777,17 +8915,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/genesis_plus_gx_wide_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_wide_libretro_android.so
 ```
 
 </details>
@@ -12802,17 +8930,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/picodrive_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+picodrive_libretro_android.so
 ```
 
 </details>
@@ -12827,17 +8945,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/genesis_plus_gx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_libretro_android.so
 ```
 
 </details>
@@ -12852,17 +8960,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/genesis_plus_gx_wide_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_wide_libretro_android.so
 ```
 
 </details>
@@ -12877,17 +8975,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/picodrive_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+picodrive_libretro_android.so
 ```
 
 </details>
@@ -12904,17 +8992,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/genesis_plus_gx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_libretro_android.so
 ```
 
 </details>
@@ -12929,17 +9007,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/genesis_plus_gx_wide_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_wide_libretro_android.so
 ```
 
 </details>
@@ -12954,17 +9022,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/genesis_plus_gx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_libretro_android.so
 ```
 
 </details>
@@ -12979,17 +9037,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/genesis_plus_gx_wide_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_wide_libretro_android.so
 ```
 
 </details>
@@ -13004,17 +9052,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/genesis_plus_gx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_libretro_android.so
 ```
 
 </details>
@@ -13029,17 +9067,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/genesis_plus_gx_wide_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_wide_libretro_android.so
 ```
 
 </details>
@@ -13074,17 +9102,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/genesis_plus_gx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_libretro_android.so
 ```
 
 </details>
@@ -13099,17 +9117,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/genesis_plus_gx_wide_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_wide_libretro_android.so
 ```
 
 </details>
@@ -13124,17 +9132,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/smsplus_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+smsplus_libretro_android.so
 ```
 
 </details>
@@ -13149,17 +9147,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/picodrive_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+picodrive_libretro_android.so
 ```
 
 </details>
@@ -13174,17 +9162,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/gearsystem_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+gearsystem_libretro_android.so
 ```
 
 </details>
@@ -13199,17 +9177,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/genesis_plus_gx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_libretro_android.so
 ```
 
 </details>
@@ -13224,17 +9192,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/genesis_plus_gx_wide_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_wide_libretro_android.so
 ```
 
 </details>
@@ -13249,17 +9207,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/smsplus_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+smsplus_libretro_android.so
 ```
 
 </details>
@@ -13274,17 +9222,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/picodrive_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+picodrive_libretro_android.so
 ```
 
 </details>
@@ -13299,17 +9237,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/gearsystem_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+gearsystem_libretro_android.so
 ```
 
 </details>
@@ -13324,17 +9252,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/genesis_plus_gx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_libretro_android.so
 ```
 
 </details>
@@ -13349,17 +9267,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/genesis_plus_gx_wide_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+genesis_plus_gx_wide_libretro_android.so
 ```
 
 </details>
@@ -13374,17 +9282,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/smsplus_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+smsplus_libretro_android.so
 ```
 
 </details>
@@ -13399,17 +9297,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/picodrive_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+picodrive_libretro_android.so
 ```
 
 </details>
@@ -13424,17 +9312,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/gearsystem_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+gearsystem_libretro_android.so
 ```
 
 </details>
@@ -13484,17 +9362,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/flycast_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+flycast_libretro_android.so
 ```
 
 </details>
@@ -13509,17 +9377,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/flycast_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+flycast_libretro_android.so
 ```
 
 </details>
@@ -13534,17 +9392,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/flycast_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+flycast_libretro_android.so
 ```
 
 </details>
@@ -13561,17 +9409,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/picodrive_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+picodrive_libretro_android.so
 ```
 
 </details>
@@ -13586,17 +9424,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/picodrive_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+picodrive_libretro_android.so
 ```
 
 </details>
@@ -13611,17 +9439,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/picodrive_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+picodrive_libretro_android.so
 ```
 
 </details>
@@ -13734,17 +9552,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mednafen_saturn_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mednafen_saturn_libretro_android.so
 ```
 
 </details>
@@ -13759,17 +9567,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/yabasanshiro_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+yabasanshiro_libretro_android.so
 ```
 
 </details>
@@ -13784,17 +9582,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/yabause_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+yabause_libretro_android.so
 ```
 
 </details>
@@ -13809,17 +9597,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mednafen_saturn_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mednafen_saturn_libretro_android.so
 ```
 
 </details>
@@ -13834,17 +9612,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/yabasanshiro_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+yabasanshiro_libretro_android.so
 ```
 
 </details>
@@ -13859,17 +9627,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/yabause_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+yabause_libretro_android.so
 ```
 
 </details>
@@ -13884,17 +9642,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mednafen_saturn_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mednafen_saturn_libretro_android.so
 ```
 
 </details>
@@ -13909,17 +9657,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/yabasanshiro_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+yabasanshiro_libretro_android.so
 ```
 
 </details>
@@ -13934,17 +9672,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/yabause_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+yabause_libretro_android.so
 ```
 
 </details>
@@ -13961,17 +9689,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/gearsystem_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+gearsystem_libretro_android.so
 ```
 
 </details>
@@ -13986,17 +9704,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/bluemsx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+bluemsx_libretro_android.so
 ```
 
 </details>
@@ -14011,17 +9719,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/gearsystem_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+gearsystem_libretro_android.so
 ```
 
 </details>
@@ -14036,17 +9734,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/bluemsx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+bluemsx_libretro_android.so
 ```
 
 </details>
@@ -14061,17 +9749,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/gearsystem_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+gearsystem_libretro_android.so
 ```
 
 </details>
@@ -14086,17 +9764,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/bluemsx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+bluemsx_libretro_android.so
 ```
 
 </details>
@@ -14113,17 +9781,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/x1_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+x1_libretro_android.so
 ```
 
 </details>
@@ -14138,17 +9796,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/x1_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+x1_libretro_android.so
 ```
 
 </details>
@@ -14163,17 +9811,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/x1_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+x1_libretro_android.so
 ```
 
 </details>
@@ -14190,17 +9828,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/px68k_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+px68k_libretro_android.so
 ```
 
 </details>
@@ -14215,17 +9843,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/px68k_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+px68k_libretro_android.so
 ```
 
 </details>
@@ -14240,17 +9858,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/px68k_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+px68k_libretro_android.so
 ```
 
 </details>
@@ -14404,17 +10012,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/duckstation_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+duckstation_libretro_android.so
 ```
 
 </details>
@@ -14429,17 +10027,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/pcsx_rearmed_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+pcsx_rearmed_libretro_android.so
 ```
 
 </details>
@@ -14454,17 +10042,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/swanstation_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+swanstation_libretro_android.so
 ```
 
 </details>
@@ -14521,17 +10099,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/duckstation_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+duckstation_libretro_android.so
 ```
 
 </details>
@@ -14546,17 +10114,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/pcsx_rearmed_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+pcsx_rearmed_libretro_android.so
 ```
 
 </details>
@@ -14571,17 +10129,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/swanstation_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+swanstation_libretro_android.so
 ```
 
 </details>
@@ -14638,17 +10186,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/duckstation_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+duckstation_libretro_android.so
 ```
 
 </details>
@@ -14663,17 +10201,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/pcsx_rearmed_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+pcsx_rearmed_libretro_android.so
 ```
 
 </details>
@@ -14688,17 +10216,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/swanstation_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+swanstation_libretro_android.so
 ```
 
 </details>
@@ -14753,17 +10271,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/play_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+play_libretro_android.so
 ```
 
 </details>
@@ -14778,17 +10286,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/play_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+play_libretro_android.so
 ```
 
 </details>
@@ -14803,17 +10301,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/play_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+play_libretro_android.so
 ```
 
 </details>
@@ -14865,17 +10353,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mednafen_pce_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mednafen_pce_libretro_android.so
 ```
 
 </details>
@@ -14890,17 +10368,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mednafen_supergrafx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mednafen_supergrafx_libretro_android.so
 ```
 
 </details>
@@ -14915,17 +10383,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mednafen_pce_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mednafen_pce_libretro_android.so
 ```
 
 </details>
@@ -14940,17 +10398,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mednafen_supergrafx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mednafen_supergrafx_libretro_android.so
 ```
 
 </details>
@@ -14965,17 +10413,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mednafen_pce_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mednafen_pce_libretro_android.so
 ```
 
 </details>
@@ -14990,17 +10428,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mednafen_supergrafx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mednafen_supergrafx_libretro_android.so
 ```
 
 </details>
@@ -15035,17 +10463,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/snes9x_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+snes9x_libretro_android.so
 ```
 
 </details>
@@ -15060,17 +10478,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/higan_sfc_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+higan_sfc_libretro_android.so
 ```
 
 </details>
@@ -15085,17 +10493,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/higan_sfc_balanced_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+higan_sfc_balanced_libretro_android.so
 ```
 
 </details>
@@ -15110,17 +10508,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mednafen_supafaust_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mednafen_supafaust_libretro_android.so
 ```
 
 </details>
@@ -15135,17 +10523,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mednafen_snes_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mednafen_snes_libretro_android.so
 ```
 
 </details>
@@ -15160,17 +10538,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/snes9x2002_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+snes9x2002_libretro_android.so
 ```
 
 </details>
@@ -15185,17 +10553,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/snes9x2005_plus_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+snes9x2005_plus_libretro_android.so
 ```
 
 </details>
@@ -15210,17 +10568,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/snes9x2005_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+snes9x2005_libretro_android.so
 ```
 
 </details>
@@ -15235,17 +10583,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/snes9x2010_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+snes9x2010_libretro_android.so
 ```
 
 </details>
@@ -15260,17 +10598,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/bsnes2014_accuracy_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+bsnes2014_accuracy_libretro_android.so
 ```
 
 </details>
@@ -15285,17 +10613,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/bsnes2014_balanced_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+bsnes2014_balanced_libretro_android.so
 ```
 
 </details>
@@ -15310,17 +10628,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/bsnes2014_performance_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+bsnes2014_performance_libretro_android.so
 ```
 
 </details>
@@ -15335,17 +10643,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/bsnes_cplusplus98_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+bsnes_cplusplus98_libretro_android.so
 ```
 
 </details>
@@ -15360,17 +10658,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/bsnes_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+bsnes_libretro_android.so
 ```
 
 </details>
@@ -15385,17 +10673,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/bsnes_hd_beta_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+bsnes_hd_beta_libretro_android.so
 ```
 
 </details>
@@ -15410,17 +10688,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/bsnes_mercury_accuracy_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+bsnes_mercury_accuracy_libretro_android.so
 ```
 
 </details>
@@ -15435,17 +10703,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/bsnes_mercury_balanced_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+bsnes_mercury_balanced_libretro_android.so
 ```
 
 </details>
@@ -15460,17 +10718,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/bsnes_mercury_performance_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+bsnes_mercury_performance_libretro_android.so
 ```
 
 </details>
@@ -15485,17 +10733,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mesen-s_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mesen-s_libretro_android.so
 ```
 
 </details>
@@ -15510,17 +10748,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/snes9x_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+snes9x_libretro_android.so
 ```
 
 </details>
@@ -15535,17 +10763,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/higan_sfc_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+higan_sfc_libretro_android.so
 ```
 
 </details>
@@ -15560,17 +10778,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/higan_sfc_balanced_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+higan_sfc_balanced_libretro_android.so
 ```
 
 </details>
@@ -15585,17 +10793,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mednafen_supafaust_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mednafen_supafaust_libretro_android.so
 ```
 
 </details>
@@ -15610,17 +10808,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mednafen_snes_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mednafen_snes_libretro_android.so
 ```
 
 </details>
@@ -15635,17 +10823,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/snes9x2002_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+snes9x2002_libretro_android.so
 ```
 
 </details>
@@ -15660,17 +10838,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/snes9x2005_plus_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+snes9x2005_plus_libretro_android.so
 ```
 
 </details>
@@ -15685,17 +10853,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/snes9x2005_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+snes9x2005_libretro_android.so
 ```
 
 </details>
@@ -15710,17 +10868,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/snes9x2010_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+snes9x2010_libretro_android.so
 ```
 
 </details>
@@ -15735,17 +10883,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/bsnes2014_accuracy_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+bsnes2014_accuracy_libretro_android.so
 ```
 
 </details>
@@ -15760,17 +10898,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/bsnes2014_balanced_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+bsnes2014_balanced_libretro_android.so
 ```
 
 </details>
@@ -15785,17 +10913,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/bsnes2014_performance_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+bsnes2014_performance_libretro_android.so
 ```
 
 </details>
@@ -15810,17 +10928,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/bsnes_cplusplus98_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+bsnes_cplusplus98_libretro_android.so
 ```
 
 </details>
@@ -15835,17 +10943,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/bsnes_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+bsnes_libretro_android.so
 ```
 
 </details>
@@ -15860,17 +10958,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/bsnes_hd_beta_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+bsnes_hd_beta_libretro_android.so
 ```
 
 </details>
@@ -15885,17 +10973,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/bsnes_mercury_accuracy_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+bsnes_mercury_accuracy_libretro_android.so
 ```
 
 </details>
@@ -15910,17 +10988,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/bsnes_mercury_balanced_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+bsnes_mercury_balanced_libretro_android.so
 ```
 
 </details>
@@ -15935,17 +11003,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/bsnes_mercury_performance_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+bsnes_mercury_performance_libretro_android.so
 ```
 
 </details>
@@ -15960,17 +11018,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mesen-s_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mesen-s_libretro_android.so
 ```
 
 </details>
@@ -15985,17 +11033,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/snes9x_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+snes9x_libretro_android.so
 ```
 
 </details>
@@ -16010,17 +11048,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/higan_sfc_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+higan_sfc_libretro_android.so
 ```
 
 </details>
@@ -16035,17 +11063,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/higan_sfc_balanced_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+higan_sfc_balanced_libretro_android.so
 ```
 
 </details>
@@ -16060,17 +11078,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mednafen_supafaust_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mednafen_supafaust_libretro_android.so
 ```
 
 </details>
@@ -16085,17 +11093,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mednafen_snes_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mednafen_snes_libretro_android.so
 ```
 
 </details>
@@ -16110,17 +11108,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/snes9x2002_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+snes9x2002_libretro_android.so
 ```
 
 </details>
@@ -16135,17 +11123,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/snes9x2005_plus_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+snes9x2005_plus_libretro_android.so
 ```
 
 </details>
@@ -16160,17 +11138,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/snes9x2005_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+snes9x2005_libretro_android.so
 ```
 
 </details>
@@ -16185,17 +11153,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/snes9x2010_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+snes9x2010_libretro_android.so
 ```
 
 </details>
@@ -16210,17 +11168,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/bsnes2014_accuracy_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+bsnes2014_accuracy_libretro_android.so
 ```
 
 </details>
@@ -16235,17 +11183,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/bsnes2014_balanced_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+bsnes2014_balanced_libretro_android.so
 ```
 
 </details>
@@ -16260,17 +11198,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/bsnes2014_performance_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+bsnes2014_performance_libretro_android.so
 ```
 
 </details>
@@ -16285,17 +11213,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/bsnes_cplusplus98_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+bsnes_cplusplus98_libretro_android.so
 ```
 
 </details>
@@ -16310,17 +11228,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/bsnes_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+bsnes_libretro_android.so
 ```
 
 </details>
@@ -16335,17 +11243,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/bsnes_hd_beta_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+bsnes_hd_beta_libretro_android.so
 ```
 
 </details>
@@ -16360,17 +11258,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/bsnes_mercury_accuracy_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+bsnes_mercury_accuracy_libretro_android.so
 ```
 
 </details>
@@ -16385,17 +11273,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/bsnes_mercury_balanced_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+bsnes_mercury_balanced_libretro_android.so
 ```
 
 </details>
@@ -16410,17 +11288,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/bsnes_mercury_performance_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+bsnes_mercury_performance_libretro_android.so
 ```
 
 </details>
@@ -16435,17 +11303,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mesen-s_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mesen-s_libretro_android.so
 ```
 
 </details>
@@ -16480,17 +11338,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/snes9x_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+snes9x_libretro_android.so
 ```
 
 </details>
@@ -16505,17 +11353,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/bsnes_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+bsnes_libretro_android.so
 ```
 
 </details>
@@ -16530,17 +11368,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/bsnes_hd_beta_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+bsnes_hd_beta_libretro_android.so
 ```
 
 </details>
@@ -16555,17 +11383,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mesen-s_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mesen-s_libretro_android.so
 ```
 
 </details>
@@ -16580,17 +11398,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/snes9x_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+snes9x_libretro_android.so
 ```
 
 </details>
@@ -16605,17 +11413,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/bsnes_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+bsnes_libretro_android.so
 ```
 
 </details>
@@ -16630,17 +11428,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/bsnes_hd_beta_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+bsnes_hd_beta_libretro_android.so
 ```
 
 </details>
@@ -16655,17 +11443,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mesen-s_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mesen-s_libretro_android.so
 ```
 
 </details>
@@ -16680,17 +11458,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/snes9x_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+snes9x_libretro_android.so
 ```
 
 </details>
@@ -16705,17 +11473,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/bsnes_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+bsnes_libretro_android.so
 ```
 
 </details>
@@ -16730,17 +11488,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/bsnes_hd_beta_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+bsnes_hd_beta_libretro_android.so
 ```
 
 </details>
@@ -16755,17 +11503,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mesen-s_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mesen-s_libretro_android.so
 ```
 
 </details>
@@ -16782,17 +11520,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/tic80_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+tic80_libretro_android.so
 ```
 
 </details>
@@ -16807,17 +11535,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/tic80_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+tic80_libretro_android.so
 ```
 
 </details>
@@ -16832,17 +11550,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/tic80_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+tic80_libretro_android.so
 ```
 
 </details>
@@ -16877,17 +11585,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mednafen_pce_fast_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mednafen_pce_fast_libretro_android.so
 ```
 
 </details>
@@ -16902,17 +11600,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mednafen_pce_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mednafen_pce_libretro_android.so
 ```
 
 </details>
@@ -16927,17 +11615,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mednafen_pce_fast_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mednafen_pce_fast_libretro_android.so
 ```
 
 </details>
@@ -16952,17 +11630,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mednafen_pce_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mednafen_pce_libretro_android.so
 ```
 
 </details>
@@ -16977,17 +11645,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mednafen_pce_fast_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mednafen_pce_fast_libretro_android.so
 ```
 
 </details>
@@ -17002,17 +11660,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mednafen_pce_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mednafen_pce_libretro_android.so
 ```
 
 </details>
@@ -17047,17 +11695,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mednafen_pce_fast_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mednafen_pce_fast_libretro_android.so
 ```
 
 </details>
@@ -17072,17 +11710,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mednafen_pce_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mednafen_pce_libretro_android.so
 ```
 
 </details>
@@ -17097,17 +11725,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mednafen_pce_fast_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mednafen_pce_fast_libretro_android.so
 ```
 
 </details>
@@ -17122,17 +11740,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mednafen_pce_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mednafen_pce_libretro_android.so
 ```
 
 </details>
@@ -17147,17 +11755,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mednafen_pce_fast_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mednafen_pce_fast_libretro_android.so
 ```
 
 </details>
@@ -17172,17 +11770,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mednafen_pce_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mednafen_pce_libretro_android.so
 ```
 
 </details>
@@ -17199,17 +11787,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/uzem_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+uzem_libretro_android.so
 ```
 
 </details>
@@ -17224,17 +11802,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/uzem_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+uzem_libretro_android.so
 ```
 
 </details>
@@ -17249,17 +11817,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/uzem_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+uzem_libretro_android.so
 ```
 
 </details>
@@ -17294,17 +11852,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mess_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mess_libretro_android.so
 ```
 
 </details>
@@ -17318,17 +11866,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mess_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mess_libretro_android.so
 ```
 
 </details>
@@ -17346,17 +11884,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/vecx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+vecx_libretro_android.so
 ```
 
 </details>
@@ -17371,17 +11899,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/vecx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+vecx_libretro_android.so
 ```
 
 </details>
@@ -17396,17 +11914,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/vecx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+vecx_libretro_android.so
 ```
 
 </details>
@@ -17422,17 +11930,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/vice_xvic_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+vice_xvic_libretro_android.so
 ```
 
 </details>
@@ -17447,17 +11945,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/vice_xvic_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+vice_xvic_libretro_android.so
 ```
 
 </details>
@@ -17472,17 +11960,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/vice_xvic_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+vice_xvic_libretro_android.so
 ```
 
 </details>
@@ -17572,17 +12050,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/ffmpeg_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+ffmpeg_libretro_android.so
 ```
 
 </details>
@@ -17597,17 +12065,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/ffmpeg_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+ffmpeg_libretro_android.so
 ```
 
 </details>
@@ -17622,17 +12080,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/ffmpeg_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+ffmpeg_libretro_android.so
 ```
 
 </details>
@@ -17666,17 +12114,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mednafen_vb_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mednafen_vb_libretro_android.so
 ```
 
 </details>
@@ -17691,17 +12129,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mednafen_vb_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mednafen_vb_libretro_android.so
 ```
 
 </details>
@@ -17716,17 +12144,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mednafen_vb_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mednafen_vb_libretro_android.so
 ```
 
 </details>
@@ -17743,17 +12161,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/wasm4_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+wasm4_libretro_android.so
 ```
 
 </details>
@@ -17768,17 +12176,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/wasm4_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+wasm4_libretro_android.so
 ```
 
 </details>
@@ -17793,17 +12191,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/wasm4_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+wasm4_libretro_android.so
 ```
 
 </details>
@@ -17820,17 +12208,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/potator_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+potator_libretro_android.so
 ```
 
 </details>
@@ -17845,17 +12223,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/potator_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+potator_libretro_android.so
 ```
 
 </details>
@@ -17870,17 +12238,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/potator_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+potator_libretro_android.so
 ```
 
 </details>
@@ -17953,17 +12311,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mednafen_wswan_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mednafen_wswan_libretro_android.so
 ```
 
 </details>
@@ -17978,17 +12326,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mednafen_wswan_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mednafen_wswan_libretro_android.so
 ```
 
 </details>
@@ -18003,17 +12341,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mednafen_wswan_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mednafen_wswan_libretro_android.so
 ```
 
 </details>
@@ -18030,17 +12358,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/mednafen_wswan_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+mednafen_wswan_libretro_android.so
 ```
 
 </details>
@@ -18055,17 +12373,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/mednafen_wswan_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+mednafen_wswan_libretro_android.so
 ```
 
 </details>
@@ -18080,17 +12388,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/mednafen_wswan_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+mednafen_wswan_libretro_android.so
 ```
 
 </details>
@@ -18126,17 +12424,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/81_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+81_libretro_android.so
 ```
 
 </details>
@@ -18151,17 +12439,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/81_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+81_libretro_android.so
 ```
 
 </details>
@@ -18176,17 +12454,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/81_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+81_libretro_android.so
 ```
 
 </details>
@@ -18203,17 +12471,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/fuse_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.aarch64
--e APK /data/app/com.retroarch.aarch64-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
---activity-clear-task
---activity-clear-top
+fuse_libretro_android.so
 ```
 
 </details>
@@ -18228,17 +12486,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/fuse_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch.ra32
--e APK /data/app/com.retroarch.ra32-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files
---activity-clear-task
---activity-clear-top
+fuse_libretro_android.so
 ```
 
 </details>
@@ -18253,17 +12501,7 @@ Name                      |Kill process|
 <br>
 
 ```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/fuse_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
--e IME com.android.inputmethod.latin/.LatinIME
--e DATADIR /data/data/com.retroarch
--e APK /data/app/com.retroarch-1/base.apk
--e SDCARD /storage/emulated/0
--e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files
---activity-clear-task
---activity-clear-top
+fuse_libretro_android.so
 ```
 
 </details>
