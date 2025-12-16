@@ -619,6 +619,14 @@ Databases\      |--------------------------------|From [blueMSXv282full.zip](htt
 
 </details>
 
+## Microsoft Xbox 360
+
+Player                |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
+:---------------------|:------------|:-------------|:-----|:-------------|:----------------|
+axbox360e|❌|[Google Play](https://play.google.com/store/apps/details?id=aenu.ax360e)|N/A|.iso|❌
+axbox360e|❌|[Google Play](https://play.google.com/store/apps/details?id=aenu.ax360e.free)|N/A|.iso|❌
+
+
 ## Moonlight Game Streaming
 
 Player                |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
