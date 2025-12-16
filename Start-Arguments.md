@@ -18268,6 +18268,40 @@ Name                      |Kill process|
 
 </details>
 
+# XBox360
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`xbox360 - ax360e`|false
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n aenu.ax360e/aenu.ax360e.EmulatorActivity
+-a aenu.intent.action.AX360E
+-e game_uri {file.uri}
+```
+
+</details>
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`xbox360 - ax360e (Free)`|false
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n aenu.ax360e.free/aenu.ax360e.EmulatorActivity
+-a aenu.intent.action.AX360E
+-e game_uri {file.uri}
+```
+
+</details>
+
 # Test Platforms
 
 ## Magic DosBox
