@@ -154,8 +154,8 @@ apple2gs|Apple IIGS
 Player             |BIOS Required|Download      |File Extension|Romset|RetroAchievements
 :------------------|:------------|:-------------|:-------------|:-----|:----------------|
 MAME4droid         |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.seleuco.mame4droid)|.zip, .7z|0.139|❌
-MAME4droid 2024    |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.seleuco.mame4d2024)|.zip, .7z|0.266|❌
-MAME-lr            |✅           |RetroArch Core|.zip, .7z|0.276|❌
+MAME4droid 2024    |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.seleuco.mame4d2024)|.zip, .7z|0.283|❌
+MAME-lr            |✅           |RetroArch Core|.zip, .7z|0.283|❌
 MAME 2000-lr       |✅           |RetroArch Core|.zip, .7z|0.37b5|❌
 MAME 2003-lr       |✅           |RetroArch Core|.zip, .7z|0.78|❌
 MAME 2003 Midway-lr|✅           |RetroArch Core|.zip, .7z|0.78|❌
