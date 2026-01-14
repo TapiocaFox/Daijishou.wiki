@@ -8,7 +8,7 @@
 
 ## RetroArch
 
-* Play Store build(s) are not recommended 
+* Play Store build(s) don't work with Daijishou
 
 Name              |Download|Nightly|
 :-----------------|:-------|:------|
