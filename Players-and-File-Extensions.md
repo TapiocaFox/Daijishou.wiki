@@ -1007,6 +1007,7 @@ bios9.bin      |A392174EB3E572FED6447E956BDE4B25
 Player             |BIOS Required|Download      |Activity|File Extension|RetroAchievements
 :------------------|:------------|:-------------|:-------|:-------------|:----------------|
 Azahar             |❌           |[Github](https://github.com/azahar-emu/azahar/actions)||.cci, .cxi, .zcci, .zcxi|❌
+Borked 3DS         |❌           |[Github](https://github.com/Borked3DS/Borked3DS/releases)||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf|❌
 Citra Emulator     |❌           |[Google PLay](https://play.google.com/store/apps/details?id=org.citra.citra_emu)||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf|❌
 Citra Nightly      |❌           |[Github](https://github.com/citra-emu/citra-nightly/releases)||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf|❌
 Citra Canary       |❌           |[Github](https://github.com/citra-emu/citra-canary/releases)||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf|❌
@@ -1015,6 +1016,9 @@ Citra MMJ          |❌           |[Github](https://github.com/weihuoya/citra/re
 Lemonade           |❌           |N/A||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf|❌
 Lime3DS            |❌           |[Github](https://github.com/Lime3DS/Lime3DS)||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf|❌
 Mandarine          |❌           |[Github](https://github.com/mandarine3ds/mandarine/releases)||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf|❌
+Citra-lr           |❌           |RetroArch Core||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf|❌
+Panda3DS-lr        |❌           |RetroArch Core||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf|❌
+
 
 ## Nintendo Entertainment System
 
@@ -1233,6 +1237,7 @@ cdibios.zip |same_cdi\bios\
 
 Player   |BIOS Required|Download      |File Extension|RetroAchievements
 :--------|:------------|:-------------|:-------------|:----------------|
+PICO-8 Android|✅|[Github](https://github.com/Macs75/pico8-android/releases)|.p8, .png|❌
 Infinity P8 Player|❌           |[Google Play](https://play.google.com/store/apps/details?id=me.dt2dev.infinity)|.p8, .png|❌
 Fake08-lr|❌           |[RetroArch Core](https://github.com/jtothebell/fake-08/releases)|.p8, .png|❌
 Retro8-lr|❌           |RetroArch Core|.p8, .png|❌
