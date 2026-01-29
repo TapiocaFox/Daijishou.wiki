@@ -476,6 +476,30 @@ Player     |BIOS Required|Download      |File Extension|RetroAchievements
 :----------|:------------|:-------------|:-------------|:----------------|
 Vecx-lr    |❌           |RetroArch Core|.bin, .vec, .zip, .7z|✅
 
+## idTech4++
+
+Player     |BIOS Required|Download      |File Extension|RetroAchievements
+:----------|:------------|:-------------|:-------------|:----------------|
+idTech4A++|❌           |[Github](https://github.com/glKarin/com.n0n3m4.diii4a/)|.idtech|❌|
+
+<details>
+<summary>How to add games to idTech4A++ platform</summary>
+<br>
+
+1. Download pregenreted .idtech files [here](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-4-Pro-Wiki/main/Files/idtech4a.zip)
+2. Unzip & sync folder with platform
+3. Launch game
+
+> Example Doom 3.idtech4: 
+
+```
+# Daijishou Player Template
+[idtech] doom3
+...
+```
+
+</details>
+
 ## Intellivision
 
 Player     |BIOS Required|Download      |File Extension|RetroAchievements
