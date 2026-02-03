@@ -647,8 +647,22 @@ Databases\      |--------------------------------|From [blueMSXv282full.zip](htt
 
 Player                |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
 :---------------------|:------------|:-------------|:-----|:-------------|:----------------|
-axbox360e|❌|[Google Play](https://play.google.com/store/apps/details?id=aenu.ax360e)|N/A|.iso|❌
-axbox360e|❌|[Google Play](https://play.google.com/store/apps/details?id=aenu.ax360e.free)|N/A|.iso|❌
+axbox360e|❌|[Google Play](https://play.google.com/store/apps/details?id=aenu.ax360e)|N/A|.iso, .xbla|❌
+axbox360e|❌|[Google Play](https://play.google.com/store/apps/details?id=aenu.ax360e.free)|N/A|.iso, .xbla|❌
+
+<details>
+<summary>How to add XBLA games to Xbox 360 platform</summary>
+<br>
+
+1. Simply add the file extension `.xbla` to the XBLA game
+
+> Example:
+
+```
+DA78E477AA5E31A7D01AE8F84109FD4BF89E49E8 > Banjo Kazooie.xbla
+```
+
+</details>
 
 
 ## Moonlight Game Streaming
