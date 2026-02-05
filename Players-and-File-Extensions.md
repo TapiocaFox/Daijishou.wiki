@@ -1169,13 +1169,75 @@ Dolphin-lr                       |❌           |RetroArch Core||.iso, .gcm, .rv
 
 Player                           |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
 :--------------------------------|:------------|:-------------|:-----|:-------------|:----------------|
-Dolphin (Official)               |❌           |[Google Play](https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu)|[Official](https://dolphin-emu.org/download/)|.gcm, .iso, .rvz, .wbfs|✅
+Dolphin (Official)               |❌           |[Google Play](https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu)|[Official](https://dolphin-emu.org/download/)|.gcm, .iso, .rvz, .wbfs, .json|✅
 Dolphin for Handheld (Retroid)   |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin_for_Handheld.apk)|.gcm, .iso, .rvz, .wbfs|❌
 Dolphin org.mm.jr (MMJR)         |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin.MMJR.v11505.apk)|.gcm, .iso, .rvz, .wbfs|❌
 Dolphin org.mm.j (MMJ - weihuoya)|❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin_5.0-9494_MMJ.apk)|.gcm, .iso, .rvz, .wbfs|❌
 Dolphin MMJR (MMJR2)             |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MMJR.v2.0-15993.apk)|.gcm, .iso, .rvz, .wbfs|❌
 Dolphin MMJR3                    |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MMJR.v3.0-19074.apk)|.gcm, .iso, .rvz, .wbfs|❌
 Dolphin-lr                       |❌           |RetroArch Core||.gcm, .iso, .rvz, .wbfs|❌
+
+<details>
+<summary>How to add Riivolution patches to Nintendo Wii Platform</summary>
+<br>
+
+* Install riivolution patch and create a preset .json file on the PC/Linux version of Dolphin
+
+> Right-click game > Start with Riivolution Patches > Open Riivolution XML > Change prefered settings > Save as Preset
+
+* Edit the preset .json file. You need to edit the base-file, root, & xml tags with the correct android paths. You can find out exact file locations with zarchiver
+
+* Place your .xml and riivolution files in the `/storage/emulated/0/Android/data/org.dolphinemu.dolphinemu/files/Load/Riivolution/` folder of your device.
+
+* If Dolphin isn't recognizing the Riivolution files due to Android/data restrictions then export/import Dolphin's user folder
+
+> Dolphin > ⚙️ > Config > User Data > Export User Data > save the zip > unzip > add the riivolution files and zip files in the same structer > Dolphin > ⚙️ > Config > User Data > Import User Data > Select new zip
+
+* Place the .json file alongside your wii games. If everything is correct the preset json should show up in the Dolphin menu
+
+Tag|Info
+---:----
+base-file|rom location
+root|`/storage/emulated/0/Android/data/org.dolphinemu.dolphinemu/files/Load`
+xml|`/storage/emulated/0/Android/data/org.dolphinemu.dolphinemu/files/Load/Riivolution/path_to_xml/*.xml`
+
+> Example .json file
+
+```
+{
+  "base-file": "/storage/3731-3730/roms/wii/Super Mario Galaxy (USA) (En,Fr,Es).rvz",
+  "display-name": "Super Mario Galaxy (USA) (En,Fr,Es)",
+  "riivolution": {
+    "patches": [
+      {
+        "options": [
+          {
+            "choice": 1,
+            "option-name": "Classic Controller",
+            "section-name": "Super Mario Galaxy Classic Controller"
+          },
+          {
+            "choice": 0,
+            "option-name": "Swap L and ZL",
+            "section-name": "Super Mario Galaxy Classic Controller"
+          },
+          {
+            "choice": 0,
+            "option-name": "Swap R and ZR",
+            "section-name": "Super Mario Galaxy Classic Controller"
+          }
+        ],
+        "root": "/storage/emulated/0/Android/data/org.dolphinemu.dolphinemu/files/Load",
+        "xml": "/storage/emulated/0/Android/data/org.dolphinemu.dolphinemu/files/Load/Riivolution/riivolution/SMG-ClassicController-NTSCU.xml"
+      }
+    ]
+  },
+  "type": "dolphin-game-mod-descriptor",
+  "version": 1
+}
+```
+
+</details>
 
 ## Nintendo WiiWare
 
