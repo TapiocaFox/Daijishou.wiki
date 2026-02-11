@@ -2040,10 +2040,13 @@ Potator-lr|❌           |RetroArch Core|.bin, .sv, .zip, .7z|❌
 Player    |BIOS Required|Download      |File Extension|RetroAchievements
 :---------|:------------|:-------------|:-------------|:----------------|
 Winlator bionic (jhinzuo)|❌|[Github](https://github.com/jhinzuo/winlator/releases)|.desktop|❌
-Winlator CMod|❌       |[GitHub](https://github.com/coffincolors/winlator/releases)|.desktop|❌
-Winlator CMod Proot|❌ |[GitHub](https://github.com/coffincolors/winlator/releases)|.desktop|❌
-MiceWine|❌            |[GitHub](https://github.com/KreitinnSoftware/MiceWine-Application)|.lnk|❌
-GameHub-Lite (Local)|❌            |[GitHub](https://github.com/gamehublite/gamehub-oss)|.localgameid|❌
+Winlator CMod|❌|[GitHub](https://github.com/coffincolors/winlator/releases)|.desktop|❌
+Winlator CMod Proot|❌|[GitHub](https://github.com/coffincolors/winlator/releases)|.desktop|❌
+MiceWine|❌|[GitHub](https://github.com/KreitinnSoftware/MiceWine-Application)|.lnk|❌
+GameHub-Lite (Local)|❌|[GitHub](https://github.com/gamehublite/gamehub-oss)|.localgameid|❌
+GameNative (GOG)|❌|[GitHub](https://github.com/utkarshdalal/GameNative)|.gog|❌
+GameNative (EpicGames)|❌|[GitHub](https://github.com/utkarshdalal/GameNative)|.epicgame|❌
+GameNative (CustomGames)|❌|[GitHub](https://github.com/utkarshdalal/GameNative)|.customgame|❌
 
 <details>
 <summary>How to add games to Windows platform</summary>
@@ -2086,6 +2089,45 @@ GameHub-Lite (Local)|❌            |[GitHub](https://github.com/gamehublite/gam
 
 </details>
 
+<details>
+<summary>How to add games for GameNative Players</summary>
+<br>
+
+Daijishou can't directly use the `Export to Frontend` files GameNative generates as of now. But we can edit the files to properaly use them.
+
+> Game.gog
+
+```
+# Daijishou Player Template
+[gog] ******
+...
+```
+
+For EpicGames
+
+> Game Name.epicgame
+
+```
+# Daijishou Player Template
+[epicgame] ******
+...
+```
+
+For CustomGames
+
+> GameName.customgame
+
+```
+# Daijishou Player Template
+[customgame] ******
+...
+```
+
+`******` = appid in the generated files GameNative creates. If mixing & matching different services, please use the custom player option:
+
+> Daijishou > Highlight Game > Edit > Enable Custom Player & Select Player from list
+
+</details>
 
 ## Xbox Game Pass
 
