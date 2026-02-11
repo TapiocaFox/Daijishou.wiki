@@ -8280,7 +8280,7 @@ easyrpg_libretro_android.so
 
 # ScummVM
 
-Name                      |Kill process|[DPT?](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
+Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
 :-------------------------|:-----------|:-----
 `scummvm - scummvm debug`|True|True
 
@@ -10308,7 +10308,7 @@ play_libretro_android.so
 
 # Sony PlayStation Vita
 
-Name                      |Kill process|[DPT?](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
+Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
 :-------------------------|:-----------|:--
 `vita - vita3k`|False|True
 
@@ -12299,6 +12299,56 @@ Name                      |Kill process|
 
 </details>
 
+Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
+:-------------------------|:-----------|:---|
+`windows - GameNative (GOG)`|True|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-a app.gamenative.LAUNCH_GAME
+-n app.gamenative/.MainActivity
+--ei app_id {tags.gog}
+--es game_source GOG
+```
+
+</details>
+
+Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
+:-------------------------|:-----------|:---|
+`windows - GameNative (EpicGames)`|True|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-a app.gamenative.LAUNCH_GAME
+-n app.gamenative/.MainActivity
+--ei app_id {tags.epicgames}
+--es game_source EPIC
+```
+
+</details>
+Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
+:-------------------------|:-----------|:---|
+`windows - GameNative (CustomGame)`|True|True|
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-a app.gamenative.LAUNCH_GAME
+-n app.gamenative/.MainActivity
+--ei app_id {tags.customgame}
+--es game_source CUSTOM_GAME
+```
+
+</details>
+
 # WonderSwan
 
 
@@ -12395,7 +12445,7 @@ mednafen_wswan_libretro_android.so
 
 # Xbox Game Pass
 
-Name                      |Kill process|[DPT?](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
+Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
 :-------------------------|:-----------|:--
 `XBPlay - Remote Play`|False|True
 
@@ -12544,7 +12594,7 @@ Name                      |Kill process|
 
 ## Magic DosBox
 
-Name                      |Kill process|[DPT?](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
+Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
 :-------------------------|:-----------|:--
 `Magic DosBox Lite`|True|True
 
@@ -12559,7 +12609,7 @@ Name                      |Kill process|[DPT?](https://github.com/TapiocaFox/Dai
 
 </details>
 
-Name                      |Kill process|[DPT?](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
+Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
 :-------------------------|:-----------|:--
 `Magic DosBox`|True|True
 
@@ -12576,7 +12626,7 @@ Name                      |Kill process|[DPT?](https://github.com/TapiocaFox/Dai
 
 ## Moonlight Game Streaming
 
-Name                      |Kill process|[DPT?](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
+Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
 :-------------------------|:-----------|:--
 `moonlight`|True|True
 
