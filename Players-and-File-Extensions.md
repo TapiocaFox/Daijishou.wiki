@@ -2095,7 +2095,9 @@ GameNative (CustomGames)|❌|[GitHub](https://github.com/utkarshdalal/GameNative
 
 Daijishou can't directly use the `Export to Frontend` files GameNative generates as of now. But we can edit the files to properaly use them.
 
-> Game.gog
+For GOG
+
+> Game Name.gog
 
 ```
 # Daijishou Player Template
