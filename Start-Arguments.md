@@ -12332,9 +12332,10 @@ Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daij
 ```
 
 </details>
+
 Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
 :-------------------------|:-----------|:---|
-`windows - GameNative (CustomGame)`|True|True|
+`windows - GameNative (CustomGame)`|True|True
 
 <details>
 <summary>am start argument</summary>
