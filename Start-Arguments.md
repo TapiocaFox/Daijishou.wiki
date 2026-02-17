@@ -11555,6 +11555,24 @@ tic80_libretro_android.so
 
 </details>
 
+# Trifore
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`triforce - Dolphin`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n org.dolphinemu.dolphinemu/.ui.main.MainActivity
+-a android.intent.action.MAIN
+-e AutoStartFile {file.uri}
+```
+
+</details>
+
 # TurboGrafx 16
 
 
