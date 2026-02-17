@@ -2009,6 +2009,24 @@ Player   |BIOS Required|Download      |File Extension|RetroAchievements
 :--------|:------------|:-------------|:-------------|:----------------|
 Tic80-lr |❌           |RetroArch Core|.tic|❌
 
+## Triforce
+
+Player   |BIOS Required|Download      |File Extension|RetroAchievements
+:--------|:------------|:-------------|:-------------|:----------------|
+Dolphin |✅           |[Website](https://dolphin-emu.org/download/)|.gcz, .iso, .wia, .gcm|❌
+Dolphin (Debug)|✅    |[Dolphin buildbot](https://dolphin.ci/#/builders/22)|.gcz, .iso, .wia, .gcm|❌
+
+<details>
+<summary>Triforce BIOS</summary>
+<br>
+
+Name|Folder|md5
+:---|:-----|:---
+segaboot.gcm|`Android\data\org.dolphinemu.dolphinemu\files\Triforce\`|37DAF86C7F74102E961C0FA133BB1A38
+ipl.bin|`Android\data\org.dolphinemu.dolphinemu\files\GC\DEV\`|D063803ADCCED52217989BD825D69EB8
+
+</details>
+
 ## Uzebox
 
 Player   |BIOS Required|Download      |File Extension|RetroAchievements
