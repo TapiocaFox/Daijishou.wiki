@@ -1021,6 +1021,7 @@ Player             |BIOS Required|Download      |Mirror|File Extension|RetroAchi
 Drastic DS         |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.dsemu.drastic)||.bin, .nds, .rar, .zip, .7z|❌
 MelonDS            |❌          |[Google Play](https://play.google.com/store/apps/details?id=me.magnum.melonds)|[Dev Build](https://github.com/rafaelvcaetano/melonDS-android/actions)|.nds, .zip, .7z|✅
 MelonDS Nightly    |❌           |[Github](https://github.com/rafaelvcaetano/melonDS-android/releases/tag/nightly-release)||.nds, .zip, .7z|✅
+MelonDualDS        |❌           |[Github](https://github.com/SapphireRhodonite/melonDS-android/releases)||.nds, .zip, .7z|✅
 NooDS              |✅           |[Github](https://github.com/Hydr8gon/NooDS)||.nds|❌
 SkyEmu             |❌           |[GitHub](https://github.com/skylersaleh/SkyEmu/releases)|[Dev](https://nightly.link/skylersaleh/SkyEmu/workflows/deploy_android/dev/AndroidRelease.zip)|.nds, .zip|✅
 MelonDS-lr         |❌           |RetroArch Core||.nds, .zip, .7z|✅
