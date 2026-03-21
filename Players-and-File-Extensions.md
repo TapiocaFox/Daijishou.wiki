@@ -643,6 +643,33 @@ Databases\      |--------------------------------|From [blueMSXv282full.zip](htt
 
 </details>
 
+
+Player                |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
+:---------------------|:------------|:-------------|:-----|:-------------|:----------------|
+X1 Box|✅|[Google Play](https://play.google.com/store/apps/details?id=com.izzy2lost.x1box)|[GitHub](https://github.com/izzy2lost/xemu/releases)|.iso, .xiso
+
+<details>
+<summary>Xbox BIOS Information</summary>
+<br>
+
+* Harddrive, Boot ROM, and 1x BIOS is needed
+
+Name|Information
+:---|:----------
+xbox_hdd.qcow2|Harddrive
+mcpx_1.0.bin|Boot ROM
+complex_4627.bin|BIOS
+complex_4627_v1.03.bin|BIOS
+xbox-3944|BIOS
+xbox-4034|BIOS
+xbox-4817|BIOS
+xbox-5101|BIOS
+xbox-5530|BIOS
+xbox-5713|BIOS
+xbox-5838|BIOS
+
+</details>
+
 ## Microsoft Xbox 360
 
 Player                |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
