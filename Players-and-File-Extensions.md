@@ -1003,6 +1003,8 @@ mGBA-lr            |❌           |RetroArch Core||.bin, .gba, .zip. .7z|✅
 Mednafen GBA-lr    |❌           |RetroArch Core||.agb, .bin, .gba, .zip. .7z|✅
 Metor-lr           |❌           |RetroArch Core||.bin, .gba, .zip. .7z|❌
 gpSP-lr            |✅           |RetroArch Core||.bin, .gba, .zip. .7z|✅
+NooDS-lr           |✅           |RetroArch Core||.gba|❌
+SkyEmu-lr          |✅           |RetroArch Core||.gba, .zip, .7z|✅
 
 <details>
 <summary>GBA BIOS Information</summary>
@@ -1028,6 +1030,8 @@ MelonDS-lr         |❌           |RetroArch Core||.nds, .zip, .7z|✅
 MelonDS DS-lr      |❌           |RetroArch Core||.nds, .zip, .7z|✅
 Desmume-lr         |❌           |RetroArch Core||.bin, .nds, .zip, .7z|✅
 Desmume 2015       |❌           |RetroArch Core||.bin, .nds, .zip, .7z|✅
+NooDS-lr           |✅           |RetroArch Core||.nds|❌
+SkyEmu-lr          |✅           |RetroArch Core||.nds, .zip, .7z|✅
 
 <details>
 <summary>NDS BIOS Information</summary>
