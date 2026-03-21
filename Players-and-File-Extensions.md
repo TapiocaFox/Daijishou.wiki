@@ -643,6 +643,7 @@ Databases\      |--------------------------------|From [blueMSXv282full.zip](htt
 
 </details>
 
+## Microsoft Xbox
 
 Player                |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
 :---------------------|:------------|:-------------|:-----|:-------------|:----------------|
