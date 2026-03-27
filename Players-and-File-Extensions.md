@@ -647,7 +647,8 @@ Databases\      |--------------------------------|From [blueMSXv282full.zip](htt
 
 Player                |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
 :---------------------|:------------|:-------------|:-----|:-------------|:----------------|
-X1 Box|✅|[Google Play](https://play.google.com/store/apps/details?id=com.izzy2lost.x1box)|[GitHub](https://github.com/izzy2lost/xemu/releases)|.iso, .xiso
+X1 Box|✅|[Google Play](https://play.google.com/store/apps/details?id=com.izzy2lost.x1box)|[GitHub](https://github.com/izzy2lost/xemu/releases)|.iso, .xiso|❌
+hakuX|✅|[GitHub](https://github.com/rfandango/hakuX/releases)||.iso, .xiso|❌
 
 <details>
 <summary>Xbox BIOS Information</summary>
