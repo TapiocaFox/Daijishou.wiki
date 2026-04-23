@@ -1722,6 +1722,7 @@ YabaSanshiro 2 Pro|❌           |[Google Play](https://play.google.com/store/ap
 Beetle Saturn-lr  |✅           |RetroArch Core||.bin/cue, .chd|✅
 Yabsanshiro-lr    |✅           |RetroArch Core||.bin/cue, .chd|❌
 Yabause-lr        |✅           |RetroArch Core||.bin/cue, .chd|✅
+Ymir-lr           |✅           |[RetroArch Core](https://github.com/Jetup13/Ymir/releases)||.bin/cue, .chd|✅
 
 <details>
 <summary>SATURN BIOS Information</summary>
@@ -1923,8 +1924,11 @@ psxonpsp660.bin|Region Free|C53CA5908936D412331790F4426C6C33
 Player          |BIOS Required  |Download      |Mirror|File Extension|RetroAchievements
 :---------------|:--------------|:-------------|:-----|:-------------|:----------------|
 ARMSX2          |✅             |[Website](https://armsx2.net/)|[Github](https://github.com/ARMSX2/ARMSX2)|.iso, ciso, .chd, .bin|✅
-AetherSX2       |✅             ||[Backups](https://github.com/AetherSX2-backup/AetherSX2-builds)|.iso, .chd, .gz|✅
-NetherSX2       |✅             |[How-To Build](https://github.com/Trixarian/NetherSX2-patch)||.iso, .chd, .gz|✅
+AetherSX2       |✅             ||[Backups](https://github.com/AetherSX2-backup/AetherSX2-builds)|.bin, .iso, .chd, .gz|✅
+EmyCoreX        |✅             |[GitHub](https://github.com/sashkinbro/EmuCoreX/releases)||.bin,.iso, .chd, .gz|✅
+NetherSX2       |✅             |[GitHub](https://github.com/Trixarian/NetherSX2-patch/releases)|[Classic](https://github.com/Trixarian/NetherSX2-classic/releases)|.iso, .chd, .gz|✅
+NetherSX2-Turnip|✅             |[GitHub](https://github.com/nckstwrt/NetherSX2-Turnip/releases)||.bin, .iso, .chd, .gz|✅
+NetherSX2-Turnip Classic|✅     |[GitHub](https://github.com/nckstwrt/NetherSX2-Turnip/releases)||.bin, .iso, .chd, .gz|✅
 Play!-lr        |❌             |RetroArch Core||.chd, .cso, .cue, .elf, .iso, .isz|❌
 
 <details>
@@ -2006,6 +2010,16 @@ Vita3K-ZX       |✅            |[Github](https://github.com/ikhoeyZX/Vita3K-And
 <summary>How to add games to Vita Platform</summary>
 <br>
 
+> Tool
+
+[PS Vita Frontend File Generator](https://jetup13.github.io/vitagameid/vita.html)
+
+1. Search & select games
+2. Choose Daijishou & Generate zip
+3. Unzip into folder & sync with Vita platform
+
+> Manual
+
 1. Install game normally as you would on Vita3K
 
 2. Create a text file with the following lines or [use pregenerated dpt files](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-4-Pro-Wiki/main/Files/vitadpt.zip)
@@ -2039,6 +2053,18 @@ GameNative|[GitHub](https://github.com/utkarshdalal/GameNative)|.steamappid
 <details>
 <summary>How to add games to Steam Platform</summary>
 <br>
+
+> Tool
+
+[Steam Frontend File Generator](https://jetup13.github.io/steamappid/SteamGameSearch.html)
+
+1. Search & select games
+2. Choose Daijishou (& toggle download cover images if wanted)
+3. Generate ZIP
+4. Unzip files into a folder
+5. Sync folder with Steam Platform
+
+> Manual
 
 1. Install game normally as you would on the selected apps
 
@@ -2174,7 +2200,17 @@ GameNative (CustomGames)|❌|[GitHub](https://github.com/utkarshdalal/GameNative
 
 Daijishou can't directly use the `Export to Frontend` files GameNative generates as of now. But we can edit the files to properaly use them.
 
-For GOG
+* For GOG
+
+> Tool
+
+[GOG Frontend File Generator](https://jetup13.github.io/gogproductid/gog.html)
+
+1. Search & select games
+2. Select Daijishou & generate zip
+3. Unzip files into a folder & sync with Windows platform
+
+> Manual Creation
 
 > Game Name.gog
 
@@ -2184,7 +2220,7 @@ For GOG
 ...
 ```
 
-For EpicGames
+* For EpicGames
 
 > Game Name.epicgame
 
@@ -2194,7 +2230,7 @@ For EpicGames
 ...
 ```
 
-For CustomGames
+* For CustomGames
 
 > GameName.customgame
 
