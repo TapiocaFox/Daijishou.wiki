@@ -9587,6 +9587,20 @@ yabause_libretro_android.so
 
 </details>
 
+Name                      |Kill process|
+:-------------------------|:-----------|
+`saturn - RetroArch 64 - ymir`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+ymir_libretro.so
+```
+
+</details>
+
 
 Name                      |Kill process|
 :-------------------------|:-----------|
@@ -9673,6 +9687,21 @@ Name                      |Kill process|
 
 ```
 yabause_libretro_android.so
+```
+
+</details>
+
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`saturn - RetroArch - ymir`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+ymir_libretro.so
 ```
 
 </details>
@@ -10233,7 +10262,7 @@ Name                      |Kill process|
 <br>
 
 ```
- -n xyz.aethersx2.android/.EmulationActivity
+-n xyz.aethersx2.android/.EmulationActivity
 -a android.intent.action.MAIN
 -e bootPath {file.uri}
 --activity-clear-task 
@@ -10252,11 +10281,102 @@ Name                      |Kill process|
 <br>
 
 ```
- -n xyz.aethersx2.custom/.EmulationActivity
+-n xyz.aethersx2.custom/.EmulationActivity
 -a android.intent.action.MAIN
 -e bootPath {file.uri}
 --activity-clear-task 
 --activity-clear-top 
+```
+
+</details>
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`ps2 - NetherSX2 Turnip`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n xyz.aethersx2.tturnip/xyz.aethersx2.android.EmulationActivity
+-a android.intent.action.MAIN
+-e bootPath {file.uri}
+--activity-clear-task 
+--activity-clear-top 
+```
+
+</details>
+
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`ps2 - NetherSX2 Turnip (Classic)`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n xyz.aethersx2.cturnip/xyz.aethersx2.android.EmulationActivity
+-a android.intent.action.MAIN
+-e bootPath {file.uri}
+--activity-clear-task 
+--activity-clear-top 
+```
+
+</details>
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`ps2 - ARMSX2`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n come.nanodata.armsx2/kr.co.iefriends.pcsx2.MainActivity
+-a android.intent.action.VIEW
+-d {file.uri}
+--activity-clear-task 
+--activity-clear-top
+```
+
+</details>
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`ps2 - ARMSX2 (Nightly)`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n come.nanodata.armsx2.debug/kr.co.iefriends.pcsx2.activities.MainActivity
+-a android.intent.action.VIEW
+-d {file.uri}
+--activity-clear-task 
+--activity-clear-top 
+```
+
+</details>
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`ps2 - EmuCoreX`|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n com.sbro.emucorex/.MainActivity
+-a com.sbro.emucorex.action.LAUNCH_GAME
+--es com.sbro.emucorex.extra.GAME_PATH {file.uri}
+--activity-clear-task
+--activity-clear-top
 ```
 
 </details>
@@ -10320,6 +10440,38 @@ Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daij
 -n org.vita3k.emulator/org.vita3k.emulator.Emulator
 --esa AppStartParameters 
 -r,{tags.vita_game_id}
+```
+
+</details>
+
+Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
+:-------------------------|:-----------|:--
+`vita - vita3k zx`|False|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n org.vita3k.emulator.ikhoeyZX/org.vita3k.emulator.Emulator
+--esa AppStartParameters 
+-r,{tags.vita_game_id}
+```
+
+</details>
+
+Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
+:-------------------------|:-----------|:--
+`vita - EmuCoreV`|False|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-n com.sbro.emucorev/.core.vita.Emulator
+-a com.sbro.emucorev.action.LAUNCH
+--es titleId {tags.vita_game_id}
 ```
 
 </details>
@@ -12364,6 +12516,23 @@ Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daij
 -n app.gamenative/.MainActivity
 --ei app_id {tags.customgame}
 --es game_source CUSTOM_GAME
+```
+
+</details>
+
+Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daijishou/blob/main/docs/daijishou_player_template.md)
+:-------------------------|:-----------|:---|
+`windows - GameNative (Steam)`|True|True
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-a app.gamenative.LAUNCH_GAME
+-n app.gamenative/.MainActivity
+--ei app_id {tags.steamappid}
+--es game_source STEAM
 ```
 
 </details>
