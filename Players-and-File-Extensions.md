@@ -1333,6 +1333,7 @@ CEMU                             |❌          |[Github](https://github.com/SSim
 Player             |BIOS Required|Download      |File Extension|RetroAchievements
 :------------------|:------------|:-------------|:-------------|:----------------|
 Benji-SC           |✅           |[Gitlab](https://git.ryujinx.app/BeZide/kenji-sc)|nca, nro, nso, nsp, xci|❌
+Eden               |✅           |[Website](https://eden-emu.dev/download)|nca, nro, nso, nsp, xci|❌
 Kenji-NX           |✅           |[GitHub](https://github.com/Kenji-NX/Android-Releases)|nca, nro, nso, nsp, xci|❌
 Skyline            |✅           |❓|nca, nro, nso, nsp, xci|❌
 Strato             |❓           |❓|nca, nro, nso, nsp, xci|❌
