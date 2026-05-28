@@ -2202,6 +2202,26 @@ GameNative (CustomGames)|❌|[GitHub](https://github.com/utkarshdalal/GameNative
 
 Daijishou can't directly use the `Export to Frontend` files GameNative generates as of now. But we can edit the files to properaly use them.
 
+* For Steam
+
+> Tool
+
+[Steam Frontend File Generator](https://jetup13.github.io/steamappid/SteamGameSearch.html)
+
+1. Search & select games
+2. Select Daijishou & generate zip
+3. Unzip files into a folder & sync with Windows platform
+
+> Manual Creation
+
+> Game Name.steamappid
+
+```
+# Daijishou Player Template
+[steamappid] ******
+...
+```
+
 * For GOG
 
 > Tool
