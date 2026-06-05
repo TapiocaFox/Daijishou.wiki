@@ -677,7 +677,7 @@ xbox-5838|BIOS
 Player                |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
 :---------------------|:------------|:-------------|:-----|:-------------|:----------------|
 axbox360e|❌|[Google Play](https://play.google.com/store/apps/details?id=aenu.ax360e)|N/A|.iso, .xbla|❌
-axbox360e|❌|[Google Play](https://play.google.com/store/apps/details?id=aenu.ax360e.free)|N/A|.iso, .xbla|❌
+axbox360e Free|❌|[Google Play](https://play.google.com/store/apps/details?id=aenu.ax360e.free)|N/A|.iso, .xbla|❌
 X360 Mobile|❌|[GitHub](https://github.com/Ashnar2602/X360-Mobile---OFFICIAL)|N/A|.iso, .xiso|❌
 
 <details>
