@@ -678,6 +678,7 @@ Player                |BIOS Required|Download      |Mirror|File Extension|RetroA
 :---------------------|:------------|:-------------|:-----|:-------------|:----------------|
 axbox360e|❌|[Google Play](https://play.google.com/store/apps/details?id=aenu.ax360e)|N/A|.iso, .xbla|❌
 axbox360e|❌|[Google Play](https://play.google.com/store/apps/details?id=aenu.ax360e.free)|N/A|.iso, .xbla|❌
+X360 Mobile|❌|[GitHub](https://github.com/Ashnar2602/X360-Mobile---OFFICIAL)|N/A|.iso, .xiso|❌
 
 <details>
 <summary>How to add XBLA games to Xbox 360 platform</summary>
