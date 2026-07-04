@@ -1724,7 +1724,7 @@ YabaSanshiro 2 Pro|❌           |[Google Play](https://play.google.com/store/ap
 Beetle Saturn-lr  |✅           |RetroArch Core||.bin/cue, .chd|✅
 Yabsanshiro-lr    |✅           |RetroArch Core||.bin/cue, .chd|❌
 Yabause-lr        |✅           |RetroArch Core||.bin/cue, .chd|✅
-Ymir-lr           |✅           |[RetroArch Core](https://github.com/Jetup13/Ymir/releases)||.bin/cue, .chd|✅
+Ymir-lr           |✅           |RetroArch Core||.bin/cue, .chd|✅
 
 <details>
 <summary>SATURN BIOS Information</summary>
@@ -1926,6 +1926,7 @@ psxonpsp660.bin|Region Free|C53CA5908936D412331790F4426C6C33
 Player          |BIOS Required  |Download      |Mirror|File Extension|RetroAchievements
 :---------------|:--------------|:-------------|:-----|:-------------|:----------------|
 ARMSX2          |✅             |[Website](https://armsx2.net/)|[Github](https://github.com/ARMSX2/ARMSX2)|.iso, ciso, .chd, .bin|✅
+ARMSX2 Refresh  |✅             |[Website](https://armsx2.net/)|[Github](https://github.com/ARMSX2/ARMSX2)|.iso, ciso, .chd, .bin|✅
 AetherSX2       |✅             ||[Backups](https://github.com/AetherSX2-backup/AetherSX2-builds)|.bin, .iso, .chd, .gz|✅
 EmyCoreX        |✅             |[GitHub](https://github.com/sashkinbro/EmuCoreX/releases)||.bin,.iso, .chd, .gz|✅
 NetherSX2       |✅             |[GitHub](https://github.com/Trixarian/NetherSX2-patch/releases)|[Classic](https://github.com/Trixarian/NetherSX2-classic/releases)|.iso, .chd, .gz|✅
