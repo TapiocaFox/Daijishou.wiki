@@ -1954,7 +1954,7 @@ ps2-0200j-20040614.bin|Japan |0EEE5D1C779AA50E94EDD168B4EBF42E
 Player          |BIOS Required  |Download      |Mirror|File Extension|RetroAchievements
 :---------------|:--------------|:-------------|:-----|:-------------|:----------------|
 aPS3e           |✅             |[Google Play](https://play.google.com/store/apps/details?id=aenu.aps3e)|[GitHub](https://github.com/aenu1/aps3e)|.iso, .ps3folder|❌
-armsx3|✅|[GitHub](https://github.com/ARMSX2/ARMSX3/)||.iso
+armsx3|✅|[GitHub](https://github.com/ARMSX2/ARMSX3/)||.iso|❌
 
 <details>
 <summary>Folder Style Games Information</summary>
