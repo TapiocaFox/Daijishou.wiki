@@ -679,6 +679,7 @@ Player                |BIOS Required|Download      |Mirror|File Extension|RetroA
 axbox360e|❌|[Google Play](https://play.google.com/store/apps/details?id=aenu.ax360e)|N/A|.iso, .xbla|❌
 axbox360e Free|❌|[Google Play](https://play.google.com/store/apps/details?id=aenu.ax360e.free)|N/A|.iso, .xbla|❌
 X360 Mobile|❌|[GitHub](https://github.com/Ashnar2602/X360-Mobile---OFFICIAL)|N/A|.iso, .xiso|❌
+XenDroid|❌|[GitHub](https://github.com/rfandango/XenDroid)|N/A|.iso|❌
 
 <details>
 <summary>How to add XBLA games to Xbox 360 platform</summary>
@@ -1900,6 +1901,7 @@ Player            |BIOS Required|Download      |Mirror|File Extension|RetroAchie
 :-----------------|:------------|:-------------|:-----|:-------------|:----------------|
 Duckstation       |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.github.stenzek.duckstation)|[Official](https://www.duckstation.org/android/)|.bin/cue, .chd, .pbp, .m3u|✅
 Duckstation Legacy|✅           |[Official](https://www.duckstation.org/android/)||.bin/cue, .chd, .pbp, .m3u|✅
+ARMSX1            |✅           |[GitHub](https://github.com/ARMSX2/ARMSX1)||.bin/cue, .chd, .pbp, .m3u|✅
 ePSXe             |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.epsxe.ePSXe)||.bin/cue, .chd, .ecm, .iso, .pbp|❌
 FPSe              |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.emulator.fpse)||.bin/cue, .ecm, .iso, .pbp|❌
 FPSe64            |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.emulator.fpse64)||.bin/cue, .ecm, .iso, .pbp|❌
