@@ -1954,13 +1954,13 @@ ps2-0200j-20040614.bin|Japan |0EEE5D1C779AA50E94EDD168B4EBF42E
 Player          |BIOS Required  |Download      |Mirror|File Extension|RetroAchievements
 :---------------|:--------------|:-------------|:-----|:-------------|:----------------|
 aPS3e           |✅             |[Google Play](https://play.google.com/store/apps/details?id=aenu.aps3e)|[GitHub](https://github.com/aenu1/aps3e)|.iso, .ps3folder|❌
-armsx3|✅|[GitHub](https://github.com/ARMSX2/ARMSX3/)||.iso|❌
+armsx3|✅|[GitHub](https://github.com/ARMSX2/ARMSX3/)||.iso, .ps3folder|❌
 
 <details>
 <summary>Folder Style Games Information</summary>
 <br>
 
-Folder style games is supported on aPS3e, though not recommended. You must give aPS3e the path to the game, we can do that using Daijishou's DPT feature:
+Folder style games is supported on aPS3e & armsx3:
 
 1. Create a text file
 2. Use the template inside the file & add the path (non-uri paths)
@@ -1988,9 +1988,9 @@ Folder style games is supported on aPS3e, though not recommended. You must give 
 # Daijishou Player Template
 [ps3folder] /storage/emulated/0/roms/ps3/Terraria [BLUS31537]/
 ...
-```
 
 * TIP: You can use a file manager such as ZArchiver to figure out your path
+```
 
 </details>
 
