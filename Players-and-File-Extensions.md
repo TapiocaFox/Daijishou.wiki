@@ -1956,7 +1956,7 @@ ps2-0200j-20040614.bin|Japan |0EEE5D1C779AA50E94EDD168B4EBF42E
 Player          |BIOS Required  |Download      |Mirror|File Extension|RetroAchievements
 :---------------|:--------------|:-------------|:-----|:-------------|:----------------|
 aPS3e           |✅             |[Google Play](https://play.google.com/store/apps/details?id=aenu.aps3e)|[GitHub](https://github.com/aenu1/aps3e)|.iso, .ps3folder|❌
-armsx3|✅|[GitHub](https://github.com/ARMSX2/ARMSX3/)||.iso, .ps3folder|❌
+armsx3|✅|[GitHub](https://github.com/ARMSX2/ARMSX3/)||.iso, .ps3folder, .ps3titleid|❌
 
 <details>
 <summary>Folder Style Games Information</summary>
@@ -1993,6 +1993,20 @@ Folder style games is supported on aPS3e & armsx3:
 
 * TIP: You can use a file manager such as ZArchiver to figure out your path
 ```
+
+</details>
+
+<details>
+<summary>PS3 Title ID Style Games Information</summary>
+<br>
+
+Use [PS3 Frontend File Generator](https://jetup13.github.io/ps3titleid/ps3.html) website
+
+* Search game
+* Select Daijishou toggle
+* Unzip the generated zip
+* Link folder to Daijishou's PS3 platform 
+* Select `ps3 - ARMSX3 (Title ID)` as the player for the platform or game
 
 </details>
 
