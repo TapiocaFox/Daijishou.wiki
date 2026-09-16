@@ -649,6 +649,7 @@ Player                |BIOS Required|Download      |Mirror|File Extension|RetroA
 :---------------------|:------------|:-------------|:-----|:-------------|:----------------|
 X1 Box|✅|[Google Play](https://play.google.com/store/apps/details?id=com.izzy2lost.x1box)|[GitHub](https://github.com/izzy2lost/xemu/releases)|.iso, .xiso|❌
 hakuX|✅|[GitHub](https://github.com/rfandango/hakuX/releases)||.iso, .xiso|❌
+Xenra|✅|[GitHub](https://github.com/Yebot32/xenra/releases)||.iso, .xiso|❌
 
 <details>
 <summary>Xbox BIOS Information</summary>
@@ -680,6 +681,7 @@ axbox360e|❌|[Google Play](https://play.google.com/store/apps/details?id=aenu.a
 axbox360e Free|❌|[Google Play](https://play.google.com/store/apps/details?id=aenu.ax360e.free)|N/A|.iso, .xbla|❌
 X360 Mobile|❌|[GitHub](https://github.com/Ashnar2602/X360-Mobile---OFFICIAL)|N/A|.iso, .xiso|❌
 XenDroid|❌|[GitHub](https://github.com/rfandango/XenDroid)|N/A|.iso|❌
+Xenra|❌|[GitHub](https://github.com/Yebot32/xenra/releases)||.iso|❌
 
 <details>
 <summary>How to add XBLA games to Xbox 360 platform</summary>
@@ -1562,6 +1564,13 @@ samnmax
 
 </details>
 
+## Sega Model 3
+
+Player    |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
+:---------|:------------|:-------------|:-----|:-------------|:----------------|
+Super3       |❌        |[Google Play](https://play.google.com/store/apps/details?id=com.izzy2lost.super3)|[Github](https://github.com/MrDawe/Super3)|.zip|❌
+Supermodel-lr|❌        ||RetroArch Core|.zip, .7z|❌
+
 ## Sega Naomi
 
 Player    |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
@@ -1935,6 +1944,9 @@ NetherSX2       |✅             |[GitHub](https://github.com/Trixarian/NetherSX
 NetherSX2-Turnip|✅             |[GitHub](https://github.com/nckstwrt/NetherSX2-Turnip/releases)||.bin, .iso, .chd, .gz|✅
 NetherSX2-Turnip Classic|✅     |[GitHub](https://github.com/nckstwrt/NetherSX2-Turnip/releases)||.bin, .iso, .chd, .gz|✅
 Play!-lr        |❌             |RetroArch Core||.chd, .cso, .cue, .elf, .iso, .isz|❌
+LRPS2-lr        |✅             |RetroArch Core||.chd, .cso, .cue, .elf, .iso, .isz|✅
+ARMSX2-lr       |✅             |RetroArch Core||.chd, .cso, .cue, .elf, .iso, .isz|❌
+PCEE2-lr        |✅             |RetroArch Core||.chd, .cso, .cue, .elf, .iso, .isz|✅
 
 <details>
 <summary>PS2 BIOS Information</summary>
@@ -1957,6 +1969,7 @@ Player          |BIOS Required  |Download      |Mirror|File Extension|RetroAchie
 :---------------|:--------------|:-------------|:-----|:-------------|:----------------|
 aPS3e           |✅             |[Google Play](https://play.google.com/store/apps/details?id=aenu.aps3e)|[GitHub](https://github.com/aenu1/aps3e)|.iso, .ps3folder|❌
 armsx3|✅|[GitHub](https://github.com/ARMSX2/ARMSX3/)||.iso, .ps3folder, .ps3titleid|❌
+EmuCoreC|✅|[GitHub](https://github.com/sashkinbro/EmuCoreC/releases)||.iso, .ps3titleid|❌
 
 <details>
 <summary>Folder Style Games Information</summary>
@@ -2026,6 +2039,7 @@ Player          |BIOS Required  |Download      |File Extension|RetroAchievements
 EmuCoreV        |✅            |[Github](https://github.com/sashkinbro/EmuCoreV/releases)|.dpt|❌
 Vita3K          |✅            |[Github](https://github.com/Vita3K/Vita3K-Android/releases/)|.dpt|❌
 Vita3K-ZX       |✅            |[Github](https://github.com/ikhoeyZX/Vita3K-Android/releases)|.dpt|❌
+Vita3K+         |✅            |[Github](https://github.com/nckstwrt/Vita3K-Plus/releases)|.dpt|❌
 
 <details>
 <summary>How to add games to Vita Platform</summary>
