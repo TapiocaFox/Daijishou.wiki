@@ -1722,6 +1722,22 @@ bios_CD_U.bin|2EFD74E3232FF260E371B99F84024F7F
 
 </details>
 
+## Sega Titan Video
+
+Player            |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
+:-----------------|:------------|:-------------|:-----|:-------------|:----------------|
+Beetle Saturn-lr  |✅           |RetroArch Core||.zip|❌
+
+<details>
+<summary>ST-V BIOS Information</summary>
+<br>
+
+Name            |
+:---------------|
+stvbios.zip
+
+</details>
+
 ## Sega Saturn
 
 Player            |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
