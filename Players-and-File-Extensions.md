@@ -1780,7 +1780,7 @@ Redream   |❌           |[Google Play](https://play.google.com/store/apps/detai
 Reicast   |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.reicast.emulator)|[Github](https://github.com/skmp/reicast-emulator/releases)|.cdi, .chd, .gdi|❌
 Flycast   |✅           |[Github](https://github.com/flyinghead/flycast/releases)||.cdi, .chd, .gdi|✅
 Flycast (dev build)|✅  |[Github](https://github.com/flyinghead/flycast/releases)||.cdi, .chd, .gdi|✅
-EmuCoreH  |❌           |[Github](https://github.com/sashkinbro/EmuCoreH/releases0)||.cdi, .chd, .gdi|✅
+EmuCoreH  |❌           |[Github](https://github.com/sashkinbro/EmuCoreH/releases)||.cdi, .chd, .gdi|✅
 Flycast-lr|❌           |RetroArch Core||.cdi, .chd, .gdi|✅
 
 <details>
