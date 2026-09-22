@@ -1780,7 +1780,8 @@ Redream   |❌           |[Google Play](https://play.google.com/store/apps/detai
 Reicast   |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.reicast.emulator)|[Github](https://github.com/skmp/reicast-emulator/releases)|.cdi, .chd, .gdi|❌
 Flycast   |✅           |[Github](https://github.com/flyinghead/flycast/releases)||.cdi, .chd, .gdi|✅
 Flycast (dev build)|✅  |[Github](https://github.com/flyinghead/flycast/releases)||.cdi, .chd, .gdi|✅
-Flycast-lr|✅           |RetroArch Core||.cdi, .chd, .gdi|✅
+EmuCoreH  |❌           |[Github](https://github.com/sashkinbro/EmuCoreH/releases0)||.cdi, .chd, .gdi|✅
+Flycast-lr|❌           |RetroArch Core||.cdi, .chd, .gdi|✅
 
 <details>
 <summary>DREAMCAST BIOS Information</summary>
@@ -2046,6 +2047,7 @@ Player          |BIOS Required  |Download      |Mirror|File Extension|RetroAchie
 PPSSPP          |❌             |[Google Play](https://play.google.com/store/apps/details?id=org.ppsspp.ppsspp)|[Dev Build](https://www.ppsspp.org/devbuilds/)|.iso, .cso, .pbp, .chd|✅
 PPSSPP Gold     |❌             |[Google Play](https://play.google.com/store/apps/details?id=org.ppsspp.ppssppgold)||.iso, .cso, .pbp, .chd|✅
 PPSSPP Legacy   |❌             |[Dev Build](https://www.ppsspp.org/devbuilds/)||.iso, .cso, .pbp, .chd|✅
+EmuCoreA        |❌             |[Github](https://github.com/sashkinbro/EmuCoreA/releases)||.iso, .cso, .pbp, .chd|✅
 PPSSPP-lr       |❌             |RetroArch Core||.iso, .cso, .pbp|✅
 
 ## Sony PlayStation Vita
