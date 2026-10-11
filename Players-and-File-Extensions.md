@@ -211,8 +211,8 @@ ARMSX2       |✅             |[Website](https://armsx2.net/)|[Github](https://g
 <summary>How-to add metadata to Namco 246/256 platform</summary>
 <br>
 
-[Download .xml file](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-4-Pro-Wiki/Files/namco246256.xml) (Right-Click > Save Link as)
-[Import .xml within the Namco 246/256 platform](https://github.com/TapiocaFox/Daijishou/wiki/How-to-Use-Daijish%C5%8D#import-metadata)
+* [Download .xml file](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-4-Pro-Wiki/main/Files/namco246256.xml) (Right-Click > Save Link as)
+* [Import .xml within the Namco 246/256 platform](https://github.com/TapiocaFox/Daijishou/wiki/How-to-Use-Daijish%C5%8D#import-metadata)
 
 </details>
 
