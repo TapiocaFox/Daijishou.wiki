@@ -201,7 +201,7 @@ RetroArch\system\fbneo\hiscore.dat|Hiscores
 
 </details>
 
-Arcade (Namco 246/256)
+## Arcade (Namco 246/256)
 
 Player       |BIOS Required|Download      |File Extension|RetroAchievements
 :------------|:------------|:-------------|:-------------|:----------------|
