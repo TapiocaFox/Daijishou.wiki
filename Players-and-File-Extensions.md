@@ -201,6 +201,21 @@ RetroArch\system\fbneo\hiscore.dat|Hiscores
 
 </details>
 
+Arcade (Namco 246/256)
+
+Player       |BIOS Required|Download      |File Extension|RetroAchievements
+:------------|:------------|:-------------|:-------------|:----------------|
+ARMSX2       |✅             |[Website](https://armsx2.net/)|[Github](https://github.com/ARMSX2/ARMSX2)|.iso, .chd, .bin|✅
+
+<details>
+<summary>How-to add metadata to Namco 246/256 platform</summary>
+<br>
+
+[Download .xml file](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-4-Pro-Wiki/Files/namco246256.xml) (Right-Click > Save Link as)
+[Import .xml within the Namco 246/256 platform](https://github.com/TapiocaFox/Daijishou/wiki/How-to-Use-Daijish%C5%8D#import-metadata)
+
+</details>
+
 ## Arcadia 2001
 
 Player       |BIOS Required|Download      |File Extension|RetroAchievements
@@ -1058,6 +1073,7 @@ MelonDS            |❌          |[Google Play](https://play.google.com/store/ap
 MelonDS Nightly    |❌           |[Github](https://github.com/rafaelvcaetano/melonDS-android/releases/tag/nightly-release)||.nds, .zip, .7z|✅
 MelonDualDS        |❌           |[Github](https://github.com/SapphireRhodonite/melonDS-android/releases)||.nds, .zip, .7z|✅
 NooDS              |✅           |[Github](https://github.com/Hydr8gon/NooDS)||.nds|❌
+SeedlessDS         |❌           |[Github](https://github.com/SapphireRhodonite/SeedlessDS/releases)||.nds, .zip, .7z|✅
 SkyEmu             |❌           |[GitHub](https://github.com/skylersaleh/SkyEmu/releases)|[Dev](https://nightly.link/skylersaleh/SkyEmu/workflows/deploy_android/dev/AndroidRelease.zip)|.nds, .zip|✅
 MelonDS-lr         |❌           |RetroArch Core||.nds, .zip, .7z|✅
 MelonDS DS-lr      |❌           |RetroArch Core||.nds, .zip, .7z|✅
