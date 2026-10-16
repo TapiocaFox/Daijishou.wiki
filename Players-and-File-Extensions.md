@@ -1039,7 +1039,7 @@ VBoy Color-lr   |❌           |RetroArch Core|.bin, .vb, .vboy, .zip, .7z|✅
 <summary>How to add VBoy Color libretro core</summary>
 
 
-* [Download Android Libretro release](https://github.com/yuk27/VBoyColor/releases) & unzip into RetroArch downloads folder|`RetroArch/downloads`
+* [Download Android Libretro release](https://github.com/yuk27/VBoyColor/releases) & unzip into RetroArch downloads folder (`RetroArch/downloads`)
 * Open RetroArch > Settings > Cores > Install or Restore Core > Select vboycolor_libretro.so
 * Open Androids Standard Files app > Select `RetroArch/downloads` folder > Copy `vboycolor_libretro.info` file > Select ≡ > Scoll down to RetroArch > `info` folder > Paste .info file into the info folder
 
