@@ -1033,6 +1033,17 @@ Player          |BIOS Required|Download      |File Extension|RetroAchievements
 :---------------|:------------|:-------------|:-------------|:----------------|
 Virtual Virtual Boy|❌        |[Google Play](https://play.google.com/store/apps/details?id=com.simongellis.vvb)|.bin, .vb, .vboy, .zip, .7z|❌
 Mednafen VB-lr  |❌           |RetroArch Core|.bin, .vb, .vboy, .zip, .7z|✅
+VBoy Color-lr   |❌           |RetroArch Core|.bin, .vb, .vboy, .zip, .7z|✅
+
+<details>
+<summary>How to add VBoy Color libretro core</summary>
+
+
+* [Download Android Libretro release](https://github.com/yuk27/VBoyColor/releases) & unzip into RetroArch downloads folder|`RetroArch/downloads`
+* Open RetroArch > Settings > Cores > Install or Restore Core > Select vboycolor_libretro.so
+* Open Androids Standard Files app > Select `RetroArch/downloads` folder > Copy `vboycolor_libretro.info` file > Select ≡ > Scoll down to RetroArch > `info` folder > Paste .info file into the info folder
+
+</details>
 
 ## Nintendo Game Boy Advance
 
@@ -1075,6 +1086,8 @@ MelonDualDS        |❌           |[Github](https://github.com/SapphireRhodonite
 NooDS              |✅           |[Github](https://github.com/Hydr8gon/NooDS)||.nds|❌
 SeedlessDS         |❌           |[Github](https://github.com/SapphireRhodonite/SeedlessDS/releases)||.nds, .zip, .7z|✅
 SkyEmu             |❌           |[GitHub](https://github.com/skylersaleh/SkyEmu/releases)|[Dev](https://nightly.link/skylersaleh/SkyEmu/workflows/deploy_android/dev/AndroidRelease.zip)|.nds, .zip|✅
+SeedlessDS         |❌           |[Github](https://github.com/SapphireRhodonite/SeedlessDS/releases)||.nds, .zip, .7z|✅
+PizzaBoy Double Slice|❌           |[Google Play](https://play.google.com/store/apps/details?id=com.pizzaemulators.pbds)||.nds, .zip, .7z|✅
 MelonDS-lr         |❌           |RetroArch Core||.nds, .zip, .7z|✅
 MelonDS DS-lr      |❌           |RetroArch Core||.nds, .zip, .7z|✅
 Desmume-lr         |❌           |RetroArch Core||.bin, .nds, .zip, .7z|✅
@@ -1104,6 +1117,7 @@ MelonDS Nightly    |✅           |[Github](https://github.com/rafaelvcaetano/me
 MelonDualDS        |✅           |[Github](https://github.com/SapphireRhodonite/melonDS-android/releases)||.nds, .zip, .7z|✅
 NooDS              |✅           |[Github](https://github.com/Hydr8gon/NooDS)||.nds|❌
 SkyEmu             |❌           |[GitHub](https://github.com/skylersaleh/SkyEmu/releases)|[Dev](https://nightly.link/skylersaleh/SkyEmu/workflows/deploy_android/dev/AndroidRelease.zip)|.nds, .zip|✅
+SeedlessDS         |❌           |[Github](https://github.com/SapphireRhodonite/SeedlessDS/releases)||.nds, .zip, .7z|✅
 MelonDS-lr         |❌           |RetroArch Core||.nds, .zip, .7z|✅
 MelonDS DS-lr      |❌           |RetroArch Core||.nds, .zip, .7z|✅
 Desmume-lr         |❌           |RetroArch Core||.bin, .nds, .zip, .7z|✅
@@ -1171,11 +1185,12 @@ disksys.rom   |CA30B50F880EB660A320674ED365EF7A
 
 </details>
 
-## Super Nintendo Entertainment System
+## Nintendo SNES
 
 Player                      |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
 :---------------------------|:------------|:-------------|:-----|:-------------|:----------------|
 Snes9x EX+                  |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.Snes9xPlus)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.bml, .bs, .bsx, .dx2, .fig, .gb, .gbc, .gd3, .gd7, .rom, .sfc, .smc, .st, .swc, .zip|❌
+Super ZSNES                 |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.zsnes.superzsnes)|[itch.io](https://zsnes.itch.io/super-zsnes-android-apk)|.bs, .fig, .sfc, .smc, .st, .swc, .zip, .7z|✅
 Snes9x-lr                   |❌           |RetroArch Core||.bs, .fig, .sfc, .smc, .st, .swc, .zip, .7z|✅
 Snes9x2002-lr               |❌           |RetroArch Core||.bsx, .dx2, .fig, .gd3, .gd7, .sfc, .smc, .swc, .zip, .7z|❌
 Snes9x2005-lr               |❌           |RetroArch Core||.bsx, .dx2, .fig, .gd3, .gd7, .sfc, .smc, .swc, .zip, .7z|❌
@@ -1221,6 +1236,17 @@ st018.program.rom|DDA40CCD57390C96E49D30A041F9A9E7
 BS-X.bin         |4ED9648505AB33A4DAEC93707B16CABA
 
 </details>
+
+## Nintendo SNES MSU-1
+
+Player                      |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
+:---------------------------|:------------|:-------------|:-----|:-------------|:----------------|
+Snes9x EX+                  |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.Snes9xPlus)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.bml, .bs, .bsx, .dx2, .fig, .gb, .gbc, .gd3, .gd7, .rom, .sfc, .smc, .st, .swc, .zip|❌
+Super ZSNES                 |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.zsnes.superzsnes)|[itch.io](https://zsnes.itch.io/super-zsnes-android-apk)|.bs, .fig, .sfc, .smc, .st, .swc, .zip, .7z|✅
+Snes9x-lr                   |❌           |RetroArch Core||.bs, .fig, .sfc, .smc, .st, .swc, .zip, .7z|✅
+Bsnes-lr                    |❌           |RetroArch Core||.gb, .gbc, .sfc, .smc, .zip, .7z|❌
+Bsnes HD Beta-lr            |❌           |RetroArch Core||.gb, .gbc, .sfc, .smc, .zip, .7z|❌
+Mesen-S-lr                  |❌           |RetroArch Core||.sfc, .smc, .fig, .swc, .zip, .7z|✅
 
 ## Nintendo 64
 
