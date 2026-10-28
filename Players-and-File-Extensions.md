@@ -61,7 +61,7 @@ B2-lr     |❌           |RetroArch Core|.ssd, .dsd|❌
 Player    |BIOS Required|Download      |File Extension|RetroAchievements
 :---------|:------------|:-------------|:-------------|:----------------|
 Crocods-lr|❌           |RetroArch Core|.dsk, .kcr, .sna|❌
-Cap32-lr  |❌           |RetroArch Core|.cdt, .cpr, .dsk, .m3u, .sna, .tap, .voc, .zip|✅
+Caprice32-lr|❌         |RetroArch Core|.cdt, .cpr, .dsk, .m3u, .sna, .tap, .voc, .zip|✅
 
 ## Apple II
 
@@ -229,6 +229,7 @@ Player       |BIOS Required|Download      |Mirror|File Extension|RetroAchievemen
 :------------|:------------|:-------------|:-----|:-------------|:----------------|
 2600.emu     |❓            |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.A2600Emu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.a26, .bin|❌
 Ataroid      |❓            |N/A||.a26, .bin|❌
+Omnidroid    |❌           |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)||.a26, .bin, .zip, .7z|❌
 Stella-lr    |❌           |RetroArch Core||.a26, .bin, .zip, .7z|✅
 stella2014-lr|❌           |RetroArch Core||.a26, .bin, .zip, .7z|❓
 
@@ -254,6 +255,7 @@ Name    |md5 hash                        |
 
 Player      |BIOS Required|Download      |File Extension|RetroAchievements
 :-----------|:------------|:-------------|:-------------|:----------------|
+Omnidroid    |❌           |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)|.a78, .bin, .zip, .7z|❌
 Prosystem-lr|❌           |RetroArch Core|.a78, .bin, .zip, .7z|✅
 
 <details>
@@ -278,6 +280,7 @@ Virtual Jaguar-lr|❌           |RetroArch Core||.j64, .jag, .rom, .abs, .cof, .
 Player          |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
 :---------------|:------------|:-------------|:-----|:-------------|:----------------|
 Lynx.emu        |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.LynxEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.lnx, .o, .zip, .7z|❌
+Omnidroid    |❌           |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)||.lnx, .o, .zip, .7z|❌
 Mednafen Lynx-lr|✅           |RetroArch Core||.lnx, .o, .zip, .7z|✅
 Handy-lr        |❌           |RetroArch Core||.lnx, .o, .zip, .7z|✅
 
@@ -312,6 +315,7 @@ tos.img|C1C57CE48E8EE4135885CEE9E63A68A2
 Player   |BIOS Required|Download|Mirror|File Extension|RetroAchievements
 :--------|:------------|:-------|:-----|:-------------|:----------------|
 Swan.emu        |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.SwanEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.ws, .zip, .7z|❌
+Omnidroid       |❌           |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)||.ws, .zip, .7z|❌
 Beetle Cygne-lr |❌           |RetroArch Core||.ws, .zip, .7z|✅
 
 ## Bandai WonderSwan Color
@@ -319,6 +323,7 @@ Beetle Cygne-lr |❌           |RetroArch Core||.ws, .zip, .7z|✅
 Player   |BIOS Required|Download|Mirror|File Extension|RetroAchievements
 :--------|:------------|:-------|:-----|:-------------|:----------------|
 Swan.emu        |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.SwanEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.wsc, .zip, .7z|❌
+Omnidroid       |❌           |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)||.wsc, .zip, .7z|❌
 Beetle Cygne-lr |❌           |RetroArch Core||.wsc, .zip, .7z|✅
 
 ## Book Reader
@@ -449,6 +454,7 @@ kick40060.CD32    |                          |F2F241BF094168CFB9E7805DC2856433
 
 Player             |BIOS Required|Download      |File Extension|RetroAchievements
 :------------------|:------------|:-------------|:-------------|:----------------|
+Omnidroid          |❌           |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)|.bat, .com, .conf, .exe, .iso|❌
 Dosbox Core-lr     |❌           |RetroArch Core|.bat, .com, .conf, .cue, .exe, .iso|❌
 Dosbox Pure-lr     |❌           |RetroArch Core|.bat, .com, .cue, .dosz, .exe, .ima, .img, .ins, .iso, .m3u, .m3u8, .vhd, .zip|❌
 Dosbox SVN-lr      |❌           |RetroArch Core|.bat, .com, .conf, .cue, .exe, .iso|❌
@@ -697,6 +703,7 @@ axbox360e Free|❌|[Google Play](https://play.google.com/store/apps/details?id=a
 X360 Mobile|❌|[GitHub](https://github.com/Ashnar2602/X360-Mobile---OFFICIAL)|N/A|.iso, .xiso|❌
 XenDroid|❌|[GitHub](https://github.com/rfandango/XenDroid)|N/A|.iso|❌
 Xenra|❌|[GitHub](https://github.com/Yebot32/xenra/releases)||.iso|❌
+Xenia Edge-lr|❌|RetroArch Core||.iso, m3u, .xex, .zar, .xcp|❌
 
 <details>
 <summary>How to add XBLA games to Xbox 360 platform</summary>
@@ -807,6 +814,7 @@ Add moonlight folder path to Moonlight platform|
 Player                |BIOS Required|Download      |File Extension|RetroAchievements
 :---------------------|:------------|:-------------|:-------------|:----------------|
 PCE.Emu               |✅           |[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.pce, .zip, .7z|❌
+Omnidroid             |✅           |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)|.pce, .zip, .7z|❌
 Mednafen PCE-lr       |✅           |RetroArch Core|.pce, .zip, .7z|✅
 Mednafen PCE Fast-lr  |✅           |RetroArch Core|.pce, .zip, .7z|✅
 
@@ -831,6 +839,7 @@ syscard3u.pce|0754F903B52E3B3342202BDAFB13EFA5
 Player                |BIOS Required|Download      |File Extension|RetroAchievements
 :---------------------|:------------|:-------------|:-------------|:----------------|
 PCE.Emu               |✅           |[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.bin/cue, .chd|❌
+Omnidroid             |✅           |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)|.bin/cue, .chd|❌
 Mednafen PCE-lr       |✅           |RetroArch Core|.bin/cue, .chd|✅
 Mednafen PCE Fast-lr  |✅           |RetroArch Core|.bin/cue, .chd|✅
 
@@ -975,6 +984,7 @@ My OldBoy! Lite    |❌           |[Google Play](https://play.google.com/store/a
 My OldBoy!         |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.fastemulator.gbc)||.bin, .cgb, .dmg, .gb, .gbc, .gbs, .rom, .sgb|❌
 Linkboy|❌           |[Google Play](https://play.google.com/store/apps/details?id=com.pixelrespawn.linkboy)||.gb, .gbs, .zip, .7z|✅
 SkyEmu             |❌           |[GitHub](https://github.com/skylersaleh/SkyEmu/releases)|[Dev](https://nightly.link/skylersaleh/SkyEmu/workflows/deploy_android/dev/AndroidRelease.zip)|.gb, .zip|✅
+Omnidroid          |❌           |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)||.dmg, .gb, .zip, .7z|❌
 Gambatte-lr        |❌           |RetroArch Core||.dmg, .gb, .zip, .7z|✅
 Gearboy-lr         |❌           |RetroArch Core||.cgb, .dmg, .gb, .sgb, .zip, .7z|✅
 Sameboy-lr         |❌           |RetroArch Core||.gb, .zip, .7z|✅
@@ -1009,6 +1019,7 @@ My OldBoy! Lite    |❌           |[Google Play](https://play.google.com/store/a
 My OldBoy!         |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.fastemulator.gbc)||.gbc, .zip, .7z|❌
 Linkboy            |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.pixelrespawn.linkboy)||.gbc, .zip, .7z|✅
 SkyEmu             |❌           |[GitHub](https://github.com/skylersaleh/SkyEmu/releases)|[Dev](https://nightly.link/skylersaleh/SkyEmu/workflows/deploy_android/dev/AndroidRelease.zip)|.gbc, .zip|✅
+Omnidroid          |❌           |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)||.gbc, .zip, .7z|❌
 Gambatte-lr        |❌           |RetroArch Core||.gbc, .zip, .7z|✅
 Gearboy-lr         |❌           |RetroArch Core||.gbc, .zip, .7z|✅
 Sameboy-lr         |❌           |RetroArch Core||.gbc, .zip, .7z|✅
@@ -1056,12 +1067,13 @@ My Boy! Lite       |❌           |[Google Play](https://play.google.com/store/a
 My Boy!            |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.fastemulator.gba)||.bin, .gba, .zip. .7z|❌
 Linkboy            |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.pixelrespawn.linkboy)||.gba .zip, .7z|✅
 SkyEmu             |❌           |[GitHub](https://github.com/skylersaleh/SkyEmu/releases)|[Dev](https://nightly.link/skylersaleh/SkyEmu/workflows/deploy_android/dev/AndroidRelease.zip)|.gba, .zip|✅
+Omnidroid          |❌           |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)||.gba, .agb, .bin, .zip, .7z|❌
 VBA-Next-lr        |❌           |RetroArch Core||.gba, .zip. .7z|✅
 VBA-M-lr           |❌           |RetroArch Core||.gba, .zip. .7z|✅
 mGBA-lr            |❌           |RetroArch Core||.bin, .gba, .zip. .7z|✅
 Mednafen GBA-lr    |❌           |RetroArch Core||.agb, .bin, .gba, .zip. .7z|✅
 Metor-lr           |❌           |RetroArch Core||.bin, .gba, .zip. .7z|❌
-gpSP-lr            |✅           |RetroArch Core||.bin, .gba, .zip. .7z|✅
+gpSP-lr            |✅           |RetroArch Core||.bin, .gba, .zip. .7z|❌
 NooDS-lr           |✅           |RetroArch Core||.gba|❌
 SkyEmu-lr          |✅           |RetroArch Core||.gba, .zip, .7z|✅
 
@@ -1088,6 +1100,7 @@ SeedlessDS         |❌           |[Github](https://github.com/SapphireRhodonite
 SkyEmu             |❌           |[GitHub](https://github.com/skylersaleh/SkyEmu/releases)|[Dev](https://nightly.link/skylersaleh/SkyEmu/workflows/deploy_android/dev/AndroidRelease.zip)|.nds, .zip|✅
 SeedlessDS         |❌           |[Github](https://github.com/SapphireRhodonite/SeedlessDS/releases)||.nds, .zip, .7z|✅
 PizzaBoy Double Slice|❌           |[Google Play](https://play.google.com/store/apps/details?id=com.pizzaemulators.pbds)||.nds, .zip, .7z|✅
+Omnidroid          |❌           |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)||.bin, .nds, .zip, .7z|❌
 MelonDS-lr         |❌           |RetroArch Core||.nds, .zip, .7z|✅
 MelonDS DS-lr      |❌           |RetroArch Core||.nds, .zip, .7z|✅
 Desmume-lr         |❌           |RetroArch Core||.bin, .nds, .zip, .7z|✅
@@ -1139,7 +1152,7 @@ dsi_bios9.bin   |23031F25602A52C2DF32C39554B0C55E
 
 Player             |BIOS Required|Download      |Activity|File Extension|RetroAchievements
 :------------------|:------------|:-------------|:-------|:-------------|:----------------|
-Azahar             |❌           |[Github](https://github.com/azahar-emu/azahar/actions)||.cci, .cxi, .zcci, .zcxi|❌
+Azahar             |❌           |[Github](https://github.com/azahar-emu/azahar/actions)||.cci, .cxi, .zcci, .zcxi, .bcci, .bcxi|❌
 Borked 3DS         |❌           |[Github](https://github.com/Borked3DS/Borked3DS/releases)||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf|❌
 Citra Emulator     |❌           |[Google PLay](https://play.google.com/store/apps/details?id=org.citra.citra_emu)||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf|❌
 Citra Nightly      |❌           |[Github](https://github.com/citra-emu/citra-nightly/releases)||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf|❌
@@ -1149,6 +1162,8 @@ Citra MMJ          |❌           |[Github](https://github.com/weihuoya/citra/re
 Lemonade           |❌           |N/A||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf|❌
 Lime3DS            |❌           |[Github](https://github.com/Lime3DS/Lime3DS)||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf|❌
 Mandarine          |❌           |[Github](https://github.com/mandarine3ds/mandarine/releases)||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf|❌
+Omnidroid          |❌           |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)||.3ds,. 3dsx, .cci, .cxi, .cia, .zip, .7z|❌
+Azahar-lr          |❌           |RetroArch Core||.cci, .cxi, .zcci, .zcxi, .bcci, .bcxi|❌
 Citra-lr           |❌           |RetroArch Core||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf|❌
 Panda3DS-lr        |❌           |RetroArch Core||.3ds, .3dsx, .app, .axf, .cci, .cxi, .elf|❌
 
@@ -1159,6 +1174,7 @@ Player     |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
 :----------|:------------|:-------------|:-----|:-------------|:----------------|
 NES.emu    |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.NesEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.bin, .nes, .nsf, .qd, .rom, .unf, .unif, .zip|❌
 Nesoid     |❌           |[Sourceforge](https://sourceforge.net/projects/nesoid/)||.bin, .nes, .nsf, .qd, .rom, .unf, .unif, .zip|❌
+Omnidroid  |❌           |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)||.nes, .unf, .unif, .zip, .7z|❌
 Nestopia-lr|❌           |RetroArch Core||.nes, .unf, .unif, .zip, .7z|✅
 Fceumm-lr  |❌           |RetroArch Core||.nes, .unf, .unif, .zip, .7z|✅
 Mesen-lr   |❌           |RetroArch Core||.nes, .unf, .unif, .zip, .7z|✅
@@ -1191,6 +1207,7 @@ Player                      |BIOS Required|Download      |Mirror|File Extension|
 :---------------------------|:------------|:-------------|:-----|:-------------|:----------------|
 Snes9x EX+                  |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.Snes9xPlus)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.bml, .bs, .bsx, .dx2, .fig, .gb, .gbc, .gd3, .gd7, .rom, .sfc, .smc, .st, .swc, .zip|❌
 Super ZSNES                 |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.zsnes.superzsnes)|[itch.io](https://zsnes.itch.io/super-zsnes-android-apk)|.bs, .fig, .sfc, .smc, .st, .swc, .zip, .7z|✅
+Omnidroid                   |❌           |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)||.sfc, .fig, .smc, .swc, .zip, .7z|❌
 Snes9x-lr                   |❌           |RetroArch Core||.bs, .fig, .sfc, .smc, .st, .swc, .zip, .7z|✅
 Snes9x2002-lr               |❌           |RetroArch Core||.bsx, .dx2, .fig, .gd3, .gd7, .sfc, .smc, .swc, .zip, .7z|❌
 Snes9x2005-lr               |❌           |RetroArch Core||.bsx, .dx2, .fig, .gd3, .gd7, .sfc, .smc, .swc, .zip, .7z|❌
@@ -1199,14 +1216,14 @@ Higan SFC-lr                |❌           |RetroArch Core||.bml, .gb, .gbc, .ro
 Higan SFC Balanced-lr       |❌           |RetroArch Core||.bml, .gb, .gbc, .rom, .sfc, .smc, .zip, .7z|❓
 Mednafen Supafaust-lr       |❌           |RetroArch Core||.bsx, .dx2, .fig, .gd3, .gd7, .sfc, .smc, .swc, .zip, .7z|❌
 Mednafen SNES-lr            |❌           |RetroArch Core||.bs, .fig, .sfc, .smc, .st, .zip, .7z|❌
-Bsnes-lr                    |❌           |RetroArch Core||.gb, .gbc, .sfc, .smc, .zip, .7z|❌
-Bsnes HD Beta-lr            |❌           |RetroArch Core||.gb, .gbc, .sfc, .smc, .zip, .7z|❌
-Bsnes Mercury Accuracy-lr   |❌           |RetroArch Core||.bml, .sfc, .smc, .zip, .7z|✅
-Bsnes Mercury Balanced-lr   |❌           |RetroArch Core||.bml, .sfc, .smc, .zip, .7z|✅
-Bsnes Mercury Performance-lr|❌           |RetroArch Core||.bml, .sfc, .smc, .zip, .7z|✅
-Bsnes2014 Accuracy-lr       |❌           |RetroArch Core||.bml, .sfc, .smc, .zip, .7z|❌
-Bsnes2014 Balanced-lr       |❌           |RetroArch Core||.bml, .sfc, .smc, .zip, .7z|❌
-Bsnes2014 Performance-lr    |❌           |RetroArch Core||.bml, .sfc, .smc, .zip, .7z|❌
+Bsnes-lr                    |❌           |RetroArch Core||.sfc, .smc, .zip, .7z|❌
+Bsnes HD Beta-lr            |❌           |RetroArch Core||.sfc, .smc, .zip, .7z|❌
+Bsnes Mercury Accuracy-lr   |❌           |RetroArch Core||.sfc, .smc, .zip, .7z|✅
+Bsnes Mercury Balanced-lr   |❌           |RetroArch Core||.sfc, .smc, .zip, .7z|✅
+Bsnes Mercury Performance-lr|❌           |RetroArch Core||.sfc, .smc, .zip, .7z|✅
+Bsnes2014 Accuracy-lr       |❌           |RetroArch Core||.sfc, .smc, .zip, .7z|❌
+Bsnes2014 Balanced-lr       |❌           |RetroArch Core||.sfc, .smc, .zip, .7z|❌
+Bsnes2014 Performance-lr    |❌           |RetroArch Core||.sfc, .smc, .zip, .7z|❌
 Bsnes Cplusplus98-lr        |❌           |RetroArch Core||.sfc, .smc, .zip, .7z|❌
 Mesen-S-lr                  |❌           |RetroArch Core||.sfc, .smc, .fig, .swc, .zip, .7z|✅
 
@@ -1256,6 +1273,8 @@ M64Plus FZ Emulator    |❌           |[Google Play](https://play.google.com/sto
 M64Plus FZ Pro Emulator|❌           |[Google Play](https://play.google.com/store/apps/details?id=org.mupen64plusae.v3.fzurita.pro)||.n64, .z64, .zip, .7z|❌
 M64Plus AE Alpha       |❌           |[Github](https://github.com/mupen64plus-ae/mupen64plus-ae/releases/tag/Pre-release)||.n64, .z64, .zip, .7z|❌
 M64Plus AE             |❌           |N/A||.n64, .z64, .zip, .7z|❌
+M64Plus AE Turnip      |❌           |[Github](https://github.com/pwnedbygary/mupen64plus-ae-turnip/releases)||.n64, .z64, .zip, .7z|❌
+Omnidroid              |❌           |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)||.n64, .z64, .v64, .zip, .7z|❌
 Mupen64 Plus Next GLES2-lr|❌           |RetroArch Core||.n64, .z64, .zip, .7z|✅
 Mupen64 Plus Next GLES3-lr|❌           |RetroArch Core||.n64, .z64, .zip, .7z|✅
 Parallel N64-lr        |❌           |RetroArch Core||.n64, .z64, .zip, .7z|✅
@@ -1264,25 +1283,27 @@ Parallel N64-lr        |❌           |RetroArch Core||.n64, .z64, .zip, .7z|✅
 
 Player                           |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
 :--------------------------------|:------------|:-------------|:-----|:-------------|:----------------|
-Dolphin (Official)               |❌           |[Google Play](https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu)|[Official](https://dolphin-emu.org/download/)|.iso, .gcm, .rvz, .wbfs|✅
+Dolphin (Official)               |❌           |[Google Play](https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu)|[Official](https://dolphin-emu.org/download/)|.iso, .gcm, .rvz, .wbfs, .m3u|✅
 Dolphin for Handheld (Retroid)   |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin_for_Handheld.apk)|.iso, .gcm, .rvz, .wbfs|❌
 Dolphin org.mm.jr (MMJR)         |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin.MMJR.v11505.apk)|.iso, .gcm, .rvz, .wbfs|❌
 Dolphin org.mm.j (MMJ - weihuoya)|❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin_5.0-9494_MMJ.apk)|.iso, .gcm, .rvz, .wbfs|❌
 Dolphin MMJR (MMJR2)             |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MMJR.v2.0-15993.apk)|.iso, .gcm, .rvz, .wbfs|❌
 Dolphin MMJR3                    |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MMJR.v3.0-19074.apk)|.iso, .gcm, .rvz, .wbfs|❌
-Dolphin-lr                       |❌           |RetroArch Core||.iso, .gcm, .rvz, .wbfs|❌
+Omnidroid                        |❌           |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)||.iso, .gcm, .rvz, .wbfs, .m3u|❌
+Dolphin-lr                       |❌           |RetroArch Core||.iso, .gcm, .rvz, .wbfs, .m3u|✅
 
 ## Nintendo Wii
 
 Player                           |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
 :--------------------------------|:------------|:-------------|:-----|:-------------|:----------------|
-Dolphin (Official)               |❌           |[Google Play](https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu)|[Official](https://dolphin-emu.org/download/)|.gcm, .iso, .rvz, .wbfs, .json|✅
+Dolphin (Official)               |❌           |[Google Play](https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu)|[Official](https://dolphin-emu.org/download/)|.iso, .rvz, .wbfs, .json|✅
 Dolphin for Handheld (Retroid)   |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin_for_Handheld.apk)|.gcm, .iso, .rvz, .wbfs|❌
 Dolphin org.mm.jr (MMJR)         |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin.MMJR.v11505.apk)|.gcm, .iso, .rvz, .wbfs|❌
 Dolphin org.mm.j (MMJ - weihuoya)|❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/Dolphin_5.0-9494_MMJ.apk)|.gcm, .iso, .rvz, .wbfs|❌
 Dolphin MMJR (MMJR2)             |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MMJR.v2.0-15993.apk)|.gcm, .iso, .rvz, .wbfs|❌
 Dolphin MMJR3                    |❌           |N/A|[Mirror](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/MMJR.v3.0-19074.apk)|.gcm, .iso, .rvz, .wbfs|❌
-Dolphin-lr                       |❌           |RetroArch Core||.gcm, .iso, .rvz, .wbfs|❌
+Omnidroid                        |❌           |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)||.iso, .rvz, .wbfs, .m3u|❌
+Dolphin-lr                       |❌           |RetroArch Core||.iso, .rvz, .wbfs|❌
 
 <details>
 <summary>How to add Riivolution patches to Nintendo Wii Platform</summary>
@@ -1378,15 +1399,17 @@ CEMU                             |❌          |[Github](https://github.com/SSim
 
 Player             |BIOS Required|Download      |File Extension|RetroAchievements
 :------------------|:------------|:-------------|:-------------|:----------------|
-Benji-SC           |✅           |[Gitlab](https://git.ryujinx.app/BeZide/kenji-sc)|nca, nro, nso, nsp, xci|❌
-Eden               |✅           |[Website](https://eden-emu.dev/download)|nca, nro, nso, nsp, xci|❌
-Kenji-NX           |✅           |[GitHub](https://github.com/Kenji-NX/Android-Releases)|nca, nro, nso, nsp, xci|❌
-Skyline            |✅           |❓|nca, nro, nso, nsp, xci|❌
-Strato             |❓           |❓|nca, nro, nso, nsp, xci|❌
-Sudachi            |✅           |[Github](https://github.com/sudachi-emu/sudachi)|nca, nro, nso, nsp, xci|❌
-Suyu               |✅           |[Github](https://github.com/suyu-emu/suyu)|nca, nro, nso, nsp, xci|❌
-Yuzu               |✅           |N/A|nca, nro, nso, nsp, xci|❌
-Yuzu (Early Access)|✅           |N/A|nca, nro, nso, nsp, xci|❌
+Benji-SC           |✅           |[Gitlab](https://git.ryujinx.app/BeZide/kenji-sc)|.nca, .nro, .nso, .nsp, .xci|❌
+Eden               |✅           |[Website](https://eden-emu.dev/download)|.nca, .nro, .nso, .nsp, .xci|❌
+Eden Duo           |✅           |[Github](https://github.com/igawa6/eden-duo/releases)|.nca, .nro, .nso, .nsp, .xci|❌
+Kenji-NX           |✅           |[GitHub](https://github.com/Kenji-NX/Android-Releases)|.nca, .nro, .nso, .nsp, .xci|❌
+Lemon              |✅           |[GitHub](https://github.com/Ghael-V/Lemon-Project/releases)|.nca, .nro, .nso, .nsp, .xci|❌
+Skyline            |✅           |❓|.nca, .nro, .nso, .nsp, .xci|❌
+Strato             |❓           |❓|.nca, .nro, .nso, .nsp, .xci|❌
+Sudachi            |✅           |[Github](https://github.com/sudachi-emu/sudachi)|.nca, .nro, .nso, .nsp, .xci|❌
+Suyu               |✅           |[Github](https://github.com/suyu-emu/suyu)|.nca, .nro, .nso, .nsp, .xci|❌
+Yuzu               |✅           |N/A|.nca, .nro, .nso, .nsp, .xci|❌
+Yuzu (Early Access)|✅           |N/A|.nca, .nro, .nso, .nsp, .xci|❌
 
 ## Nokia N-Gage
 
@@ -1644,6 +1667,7 @@ Gearoid                 |❓           |N/A           |      |.bin, .gg|❌
 Pizza Boy SC Basic Emulator|❌       |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboyscbasic)||.gg, .bin, .zip, .7z|❌
 Pizza Boy SC Pro Emulator|❌         |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboyscpro)||.gg, .bin, .zip, .7z|✅
 MasterGear              |❌          |[Google Play](https://play.google.com/store/apps/details?id=com.fms.mg)||.gg|❌
+Omnidroid               |❌          |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)||.gg, .bin, .zip, .7z|❌
 Genesis Plus GX-lr      |❌          |RetroArch Core||.gg, .bin, .zip, .7z|✅
 Genesis Plus GX Wide-lr |❌          |RetroArch Core||.gg, .bin, .zip, .7z|✅
 SMSPlus-lr              |❌          |RetroArch Core||.gg, .bin, .zip, .7z|✅
@@ -1685,6 +1709,7 @@ Player                  |BIOS Required|Download      |Mirror|File Extension|Retr
 MD.Emu                  |❌          |[Google Play](com.explusalpha.MdEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.bin, .sms|❌
 Pizza Boy SC Basic Emulator|❌          |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboyscbasic)||.sms, .bin, .zip, .7z|❌
 Pizza Boy SC Pro Emulator|❌          |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboyscpro)||.sms, .bin, .zip, .7z|✅
+Omnidroid               |❌          |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)||.sms, .bin, .zip, .7z|❌
 Genesis Plus GX-lr      |❌          |RetroArch Core||.sms, .bin, .zip, .7z|✅
 Genesis Plus GX Wide-lr |❌          |RetroArch Core||.sms, .bin, .zip, .7z|✅
 SMSPlus-lr              |❌          |RetroArch Core||.sms, .bin, .zip, .7z|✅
@@ -1718,6 +1743,7 @@ MD.Emu                  |❌          |[Google Play](com.explusalpha.MdEmu)|[Git
 Pizza Boy SC Basic Emulator|❌       |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboyscbasic)||.md, .bin, .zip, .7z|❌
 Pizza Boy SC Pro Emulator|❌         |[Google Play](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboyscpro)||.md, .bin, .zip, .7z|✅
 Gensoid                 |❌          |N/A||.md|❌
+Omnidroid               |❌          |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)||.md, .bin, .zip, .7z|❌
 Genesis Plus GX-lr      |❌          |RetroArch Core||.md, .bin, .zip, .7z|✅
 Genesis Plus GX Wide-lr |❌          |RetroArch Core||.md, .bin, .zip, .7z|✅
 Picodrive-lr            |❌          |RetroArch Core||.md, .bin, .zip, .7z|✅
@@ -1748,6 +1774,7 @@ Picodrive-lr|❌          |RetroArch Core|.32x .zip, .7z|✅
 Player                  |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
 :-----------------------|:------------|:-------------|:-----|:-------------|:----------------|
 MD.Emu                  |✅          |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.MdEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.bin/.cue, .chd|❌
+Omnidroid               |✅           |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)||.bin/cue, .chd|❌
 Genesis Plus GX-lr      |✅          |RetroArch Core||.bin/cue, .chd|✅
 Genesis Plus GX Wide-lr |✅          |RetroArch Core||.bin/cue, .chd|✅
 Picodrive-lr            |✅          |RetroArch Core||.bin/cue, .chd|✅
@@ -1823,7 +1850,8 @@ Reicast   |✅           |[Google Play](https://play.google.com/store/apps/detai
 Flycast   |✅           |[Github](https://github.com/flyinghead/flycast/releases)||.cdi, .chd, .gdi|✅
 Flycast (dev build)|✅  |[Github](https://github.com/flyinghead/flycast/releases)||.cdi, .chd, .gdi|✅
 EmuCoreH  |❌           |[Github](https://github.com/sashkinbro/EmuCoreH/releases)||.cdi, .chd, .gdi|✅
-Flycast-lr|❌           |RetroArch Core||.cdi, .chd, .gdi|✅
+Omnidroid |❌           |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)||.cdi, .chd, .gdi, .m3u|❌
+Flycast-lr|❌           |RetroArch Core||.cdi, .chd, .gdi, .m3u|✅
 
 <details>
 <summary>DREAMCAST BIOS Information</summary>
@@ -1890,6 +1918,7 @@ RetroArch\system\fuse\ |256s-3.rom|CE0723F9BC02F4948C15D3B3230AE831
 Player          |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
 :---------------|:------------|:-------------|:-----|:-------------|:----------------|
 NGP.Emu         |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.NgpEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.ngp, .zip, .7z|❌
+Omnidroid       |❌           |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)||.ngp, .zip, .7z|❌
 Beetle NeoPop-lr|❌           |RetroArch Core||.ngp, .zip, .7z|✅
 RACE-lr         |❌           |RetroArch Core||.ngp, .zip, .7z|✅
 
@@ -1898,6 +1927,7 @@ RACE-lr         |❌           |RetroArch Core||.ngp, .zip, .7z|✅
 Player          |BIOS Required|Download      |Mirror|File Extension|RetroAchievements
 :---------------|:------------|:-------------|:-----|:-------------|:----------------|
 NGP.Emu         |❌           |[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.NgpEmu)|[Github](https://github.com/Rakashazi/emu-ex-plus-alpha/releases)|.ngc, .zip, .7z|❌
+Omnidroid       |❌           |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)||.ngc, .zip, .7z|❌
 Beetle NeoPop-lr|❌           |RetroArch Core||.ngc, .zip, .7z|✅
 RACE-lr         |❌           |RetroArch Core||.ngc, .zip, .7z|✅
 
@@ -1973,6 +2003,8 @@ ARMSX1            |✅           |[GitHub](https://github.com/ARMSX2/ARMSX1)||.b
 ePSXe             |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.epsxe.ePSXe)||.bin/cue, .chd, .ecm, .iso, .pbp|❌
 FPSe              |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.emulator.fpse)||.bin/cue, .ecm, .iso, .pbp|❌
 FPSe64            |✅           |[Google Play](https://play.google.com/store/apps/details?id=com.emulator.fpse64)||.bin/cue, .ecm, .iso, .pbp|❌
+Omnidroid         |❌           |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)||.bin/cue, .chd, .pbp, .m3u|❌
+GooseStation-lr   |✅           |RetroArch Core||.bin/cue, .chd, .pbp, .m3u|✅
 SwanStation-lr    |✅           |RetroArch Core||.bin/cue, .chd, .pbp, .m3u|✅
 PCSX-Rearmed-lr   |❌           |RetroArch Core||.bin/cue, .chd, .pbp, .m3u|✅
 Beetle PSX HW-lr  |✅           |RetroArch Core||.bin/cue, .chd, .pbp, .m3u|✅
@@ -1995,13 +2027,14 @@ psxonpsp660.bin|Region Free|C53CA5908936D412331790F4426C6C33
 
 Player          |BIOS Required  |Download      |Mirror|File Extension|RetroAchievements
 :---------------|:--------------|:-------------|:-----|:-------------|:----------------|
-ARMSX2          |✅             |[Website](https://armsx2.net/)|[Github](https://github.com/ARMSX2/ARMSX2)|.iso, ciso, .chd, .bin|✅
-ARMSX2 Refresh  |✅             |[Website](https://armsx2.net/)|[Github](https://github.com/ARMSX2/ARMSX2)|.iso, ciso, .chd, .bin|✅
+ARMSX2          |✅             |[Website](https://armsx2.net/)|[Github](https://github.com/ARMSX2/ARMSX2)|.iso, .ciso, .chd, .bin|✅
+ARMSX2 Refresh  |✅             |[Website](https://armsx2.net/)|[Github](https://github.com/ARMSX2/ARMSX2)|.iso, .ciso, .chd, .bin|✅
 AetherSX2       |✅             ||[Backups](https://github.com/AetherSX2-backup/AetherSX2-builds)|.bin, .iso, .chd, .gz|✅
 EmyCoreX        |✅             |[GitHub](https://github.com/sashkinbro/EmuCoreX/releases)||.bin,.iso, .chd, .gz|✅
 NetherSX2       |✅             |[GitHub](https://github.com/Trixarian/NetherSX2-patch/releases)|[Classic](https://github.com/Trixarian/NetherSX2-classic/releases)|.iso, .chd, .gz|✅
 NetherSX2-Turnip|✅             |[GitHub](https://github.com/nckstwrt/NetherSX2-Turnip/releases)||.bin, .iso, .chd, .gz|✅
 NetherSX2-Turnip Classic|✅     |[GitHub](https://github.com/nckstwrt/NetherSX2-Turnip/releases)||.bin, .iso, .chd, .gz|✅
+Omnidroid       |✅             |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)||.bin, .iso, .chd, .m3u|❌
 Play!-lr        |❌             |RetroArch Core||.chd, .cso, .cue, .elf, .iso, .isz|❌
 LRPS2-lr        |✅             |RetroArch Core||.chd, .cso, .cue, .elf, .iso, .isz|✅
 ARMSX2-lr       |✅             |RetroArch Core||.chd, .cso, .cue, .elf, .iso, .isz|❌
@@ -2090,7 +2123,8 @@ PPSSPP          |❌             |[Google Play](https://play.google.com/store/ap
 PPSSPP Gold     |❌             |[Google Play](https://play.google.com/store/apps/details?id=org.ppsspp.ppssppgold)||.iso, .cso, .pbp, .chd|✅
 PPSSPP Legacy   |❌             |[Dev Build](https://www.ppsspp.org/devbuilds/)||.iso, .cso, .pbp, .chd|✅
 EmuCoreA        |❌             |[Github](https://github.com/sashkinbro/EmuCoreA/releases)||.iso, .cso, .pbp, .chd|✅
-PPSSPP-lr       |❌             |RetroArch Core||.iso, .cso, .pbp|✅
+Omnidroid       |❌             |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)||.iso, .cso, .pbp, .chd|❌
+PPSSPP-lr       |❌             |RetroArch Core||.iso, .cso, .pbp, .chd|✅
 
 ## Sony PlayStation Vita
 
