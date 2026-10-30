@@ -232,6 +232,7 @@ Ataroid      |❓            |N/A||.a26, .bin|❌
 Omnidroid    |❌           |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)||.a26, .bin, .zip, .7z|❌
 Stella-lr    |❌           |RetroArch Core||.a26, .bin, .zip, .7z|✅
 stella2014-lr|❌           |RetroArch Core||.a26, .bin, .zip, .7z|❓
+tia-lr       |❌           |RetroArch Core||.a26, .bin, .zip, .7z|❓
 
 ## Atari 5200
 
@@ -283,6 +284,7 @@ Lynx.emu        |❌           |[Google Play](https://play.google.com/store/apps
 Omnidroid    |❌           |[Github](https://github.com/Ahmed-Abousaif/Omnidroid/releases)||.lnx, .o, .zip, .7z|❌
 Mednafen Lynx-lr|✅           |RetroArch Core||.lnx, .o, .zip, .7z|✅
 Handy-lr        |❌           |RetroArch Core||.lnx, .o, .zip, .7z|✅
+Gear Lynx       |✅           |RetroArch Core||.lnx, .o, .zip, .7z|✅
 
 <details>
 <summary>LYNX BIOS Information</summary>
@@ -299,6 +301,7 @@ lynxboot.img|FCD403DB69F54290B51035D82F835E7B
 Player   |BIOS Required|Download      |File Extension|RetroAchievements
 :--------|:------------|:-------------|:-------------|:----------------|
 Hatari-lr|✅           |RetroArch Core|.dim, .ipf, .m3u, .msa, .st, .stx, .zip|❌
+HatariB-lr|✅           |RetroArch Core|.dim, .ipf, .m3u, .msa, .st, .stx, .zip|❌
 
 <details>
 <summary>ATARIST BIOS Information</summary>
@@ -464,9 +467,20 @@ Dosbox SVN-lr      |❌           |RetroArch Core|.bat, .com, .conf, .cue, .exe,
 Player             |BIOS Required|Download      |File Extension|RetroAchievements
 :------------------|:------------|:-------------|:-------------|:----------------|
 PRBoom-lr          |✅           |RetroArch Core|.iwad, .pwad, .wad, .zip|❌
+Boom3-lr           |✅           |RetroArch Core|.pk4|❌
+UZDoom-lr          |✅           |RetroArch Core|.iwad, .pwad, .wad, .zip|❌
+
 
 <details>
 <summary>DOOM Required Files Information</summary>
+<br>
+
+* [Libretro Doc](https://docs.libretro.com/library/prboom/)
+
+</details>
+
+<details>
+<summary>DOOM 3 Required Files Information</summary>
 <br>
 
 * [Libretro Doc](https://docs.libretro.com/library/prboom/)
