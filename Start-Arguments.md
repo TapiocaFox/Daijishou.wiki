@@ -824,6 +824,15 @@ Name                      |Kill process|
 # Game Boy Advance
 
 
+RetroArch Core Name|
+:---------------|
+vba_next_libretro|
+vbam_libretro|
+mgba_libretro|
+mednafen_gba|
+meteor|
+gpsp|
+
 Name                      |Kill process|
 :-------------------------|:-----------|
 `gba - Pizza Boy GBA Basic`|False
@@ -931,277 +940,16 @@ Name                      |Kill process|
 </details>
 
 
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gba - RetroArch 64 - vba_next`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-vba_next_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gba - RetroArch 64 - vbam`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-vbam_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gba - RetroArch 64 - mgba`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mgba_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gba - RetroArch 64 - mednafen_gba`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mednafen_gba_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gba - RetroArch 64 - meteor`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-meteor_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gba - RetroArch 64 - gpsp`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-gpsp_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gba - RetroArch 32 - vba_next`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-vba_next_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gba - RetroArch 32 - vbam`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-vbam_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gba - RetroArch 32 - mgba`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mgba_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gba - RetroArch 32 - mednafen_gba`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mednafen_gba_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gba - RetroArch 32 - meteor`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-meteor_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gba - RetroArch 32 - gpsp`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-gpsp_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gba - RetroArch - vba_next`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-vba_next_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gba - RetroArch - vbam`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-vbam_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gba - RetroArch - mgba`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mgba_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gba - RetroArch - mednafen_gba`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mednafen_gba_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gba - RetroArch - gpsp`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-gpsp_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gba - RetroArch - meteor`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-meteor_libretro_android.so
-```
-
-</details>
-
 # Game Boy Color
 
+RetroArch Core Name|
+:---------------|
+gambatte|
+gearboy|
+sameboy|
+tgbdual|
+DoubleCherryGB|
+mesen-s|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
@@ -1278,7 +1026,7 @@ Name                      |Kill process|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-`gb - com.fastemulator.gbcfree`|False
+`gbc - com.fastemulator.gbcfree`|False
 
 <details>
 <summary>am start argument</summary>
@@ -1295,7 +1043,7 @@ Name                      |Kill process|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-`gb - com.fastemulator.gbc`|False
+`gbc - com.fastemulator.gbc`|False
 
 <details>
 <summary>am start argument</summary>
@@ -1310,272 +1058,11 @@ Name                      |Kill process|
 </details>
 
 
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gbc - RetroArch 64 - gambatte`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-gambatte_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gbc - RetroArch 64 - gearboy`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-gearboy_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gbc - RetroArch 64 - sameboy`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-sameboy_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gbc - RetroArch 64 - tgbdual`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-tgbdual_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gbc - RetroArch 64 - doublecherrygb`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-DoubleCherryGB_libretro_android.so
-```
-
-</details>
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gbc - RetroArch 64 - mesen-s`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mesen-s_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gbc - RetroArch 32 - gambatte`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-gambatte_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gbc - RetroArch 32 - gearboy`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-gearboy_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gbc - RetroArch 32 - sameboy`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-sameboy_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gbc - RetroArch 32 - tgbdual`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-tgbdual_libretro_android.so
-```
-
-</details>
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gbc - RetroArch 32 - doublecherrygb`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-DoubleCherryGB_libretro_android.so
-```
-
-</details>
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gbc - RetroArch 32 - mesen-s`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mesen-s_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gbc - RetroArch - gambatte`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-gambatte_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gbc - RetroArch - gearboy`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-gearboy_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gbc - RetroArch - sameboy`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-sameboy_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gbc - RetroArch - tgbdual`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-tgbdual_libretro_android.so
-```
-
-</details>
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gbc - RetroArch - doublecherrygb`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-DoubleCherryGB_libretro_android.so
-```
-
-</details>
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`gbc - RetroArch - mesen-s`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mesen-s_libretro_android.so
-```
-
-</details>
-
 # GameCube
 
+RetroArch Core Name|
+:---------------|
+dolphin|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
@@ -1697,53 +1184,16 @@ Name                      |Kill process|
 
 # Intellivision
 
+RetroArch Core Name|
+:---------------|
+freeintv|
 
-Name                      |Kill process|
-:-------------------------|:-----------|
-`intellivision - RetroArch 64 - freeintv`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-freeintv_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`intellivision - RetroArch 32 - freeintv`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-freeintv_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`intellivision - RetroArch - freeintv`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-freeintv_libretro_android.so
-```
-
-</details>
 
 # JavaMe
 
+RetroArch Core Name|
+:---------------|
+squirreljme|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
@@ -1779,145 +1229,30 @@ Name                      |Kill process|
 
 
 
-Name                      |Kill process|
-:-------------------------|:-----------|
-`j2me - RetroArch 64 - squirreljme`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-squirreljme_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`j2me - RetroArch 32 - squirreljme`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-squirreljme_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`j2me - RetroArch - squirreljme`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-squirreljme_libretro_android.so
-```
-
-</details>
-
 # LowRes NX
 
+RetroArch Core Name|
+:---------------|
+lowresnx|
 
-Name                      |Kill process|
-:-------------------------|:-----------|
-`lowresnx - RetroArch 64 - lowresnx`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-lowresnx_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`lowresnx - RetroArch 32 - lowresnx`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-lowresnx_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`lowresnx - RetroArch - lowresnx`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-lowresnx_libretro_android.so
-```
-
-</details>
 
 # Magnavox Odyssey 2
 
+RetroArch Core Name|
+:---------------|
+o2em|
 
-Name                      |Kill process|
-:-------------------------|:-----------|
-`odyssey2 - RetroArch 64 - o2em`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-o2em_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`odyssey2 - RetroArch 32 - o2em`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-o2em_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`odyssey2 - RetroArch - o2em`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-o2em_libretro_android.so
-```
-
-</details>
 
 # MAME
+
+RetroArch Core Name|
+:---------------|
+mame|
+mame2000|
+mame2003|
+mame2003_plus|
+mame2003_midway|
+mame2014|
 
 
 Name                      |Kill process|
@@ -1958,324 +1293,21 @@ Name                      |Kill process|
 </details>
 
 
-Name                      |Kill process|
-:-------------------------|:-----------|
-`mame - RetroArch 64 - mame2003`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mame2003_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`mame - RetroArch 64 - mame2003_midway`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mame2003_midway_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`mame - RetroArch 64 - mame2003_plus`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mame2003_plus_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`mame - RetroArch 64 - mame`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mamearcade_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`mame - RetroArch 64 - mame2000`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mame2000_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`mame - RetroArch 64 - mame2010`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mame2010_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`mame - RetroArch 32 - mame2003`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mame2003_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`mame - RetroArch 32 - mame2003_midway`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mame2003_midway_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`mame - RetroArch 32 - mame2003_plus`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mame2003_plus_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`mame - RetroArch 32 - mame`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mamearcade_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`mame - RetroArch 32 - mame2000`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mame2000_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`mame - RetroArch 32 - mame2010`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mame2010_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`mame - RetroArch - mame2003`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mame2003_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`mame - RetroArch - mame2003_midway`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mame2003_midway_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`mame - RetroArch - mame2003_plus`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mame2003_plus_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`mame - RetroArch - mame`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mamearcade_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`mame - RetroArch - mame2000`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mame2000_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`mame - RetroArch - mame2010`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mame2010_libretro_android.so
-```
-
-</details>
-
 # MegaDuck
 
 
-Name                      |Kill process|
-:-------------------------|:-----------|
-`megaduck - RetroArch 64 - sameduck`|True
+RetroArch Core Name|
+:---------------|
+sameduck|
 
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-sameduck_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`megaduck - RetroArch 32 - sameduck`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-sameduck_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`megaduck - RetroArch - sameduck`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-sameduck_libretro_android.so
-```
-
-</details>
 
 # MSX
 
+
+RetroArch Core Name|
+:---------------|
+fmsx|
+bluemsx|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
@@ -2295,127 +1327,14 @@ Name                      |Kill process|
 </details>
 
 
-Name                      |Kill process|
-:-------------------------|:-----------|
-`msx - RetroArch 64 - fmsx`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/fmsx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
---activity-clear-task
---activity-clear-top
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`msx - RetroArch 64 - bluemsx`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/bluemsx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
---activity-clear-task
---activity-clear-top
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`msx - RetroArch 32 - fmsx`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/fmsx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
---activity-clear-task
---activity-clear-top
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`msx - RetroArch 32 - bluemsx`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/bluemsx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
---activity-clear-task
---activity-clear-top
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`msx - RetroArch - fmsx`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/fmsx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
---activity-clear-task
---activity-clear-top
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`msx - RetroArch - bluemsx`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/bluemsx_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
---activity-clear-task
---activity-clear-top
-```
-
-</details>
-
 # NeoGeo
 
+
+RetroArch Core Name|
+:---------------|
+fbneo|
+fbalpha 2012|
+geolith|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
@@ -2434,234 +1353,19 @@ Name                      |Kill process|
 </details>
 
 
-Name                      |Kill process|
-:-------------------------|:-----------|
-`neogeo - RetroArch 64 - fbneo`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-fbneo_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`neogeo - RetroArch 64 - fbalpha 2012`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-fbalpha2012_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`neogeo - RetroArch 64 - geolith`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-geolith_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`neogeo - RetroArch 32 - fbneo`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-fbneo_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`neogeo - RetroArch 32 - fbalpha 2012`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-fbalpha2012_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`neogeo - RetroArch 32 - geolith`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-geolith_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`neogeo - RetroArch - fbneo`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-fbneo_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`neogeo - RetroArch - fbalpha 2012`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-fbalpha2012_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`neogeo - RetroArch - geolith`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-geolith_libretro_android.so
-```
-
-</details>
-
 # NeoGeo CD
 
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`neogeocd - RetroArch 64 - neocd`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-neocd_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`neogeocd - RetroArch 64 - fbneo`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-fbneo_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`neogeocd - RetroArch 32 - neocd`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-neocd_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`neogeocd - RetroArch 32 - fbneo`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-fbneo_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`neogeocd - RetroArch - neocd`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-neocd_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`neogeocd - RetroArch - fbneo`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-fbneo_libretro_android.so
-```
-
-</details>
+RetroArch Core Name|
+:---------------|
+neocd|
+fbneo|
 
 # NeoGeo Pocket
 
+RetroArch Core Name|
+:---------------|
+mednafen_ngp|
+race|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
@@ -2680,97 +1384,14 @@ Name                      |Kill process|
 </details>
 
 
-Name                      |Kill process|
-:-------------------------|:-----------|
-`ngp - RetroArch 64 - Beetle NeoPop`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mednafen_ngp_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`ngp - RetroArch 64 - RACE`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-race_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`ngp - RetroArch 32 - Beetle NeoPop`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mednafen_ngp_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`ngp - RetroArch 32 - RACE`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-race_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`ngp - RetroArch - Beetle NeoPop`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mednafen_ngp_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`ngp - RetroArch - RACE`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-race_libretro_android.so
-```
-
 </details>
 
 # NeoGeo Pocket Color
 
+RetroArch Core Name|
+:---------------|
+mednafen_ngp|
+race|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
@@ -2788,96 +1409,13 @@ Name                      |Kill process|
 </details>
 
 
-Name                      |Kill process|
-:-------------------------|:-----------|
-`ngpc - RetroArch 64 - Beetle NeoPop`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mednafen_ngp_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`ngpc - RetroArch 64 - RACE`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-race_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`ngpc - RetroArch 32 - Beetle NeoPop`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mednafen_ngp_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`ngpc - RetroArch 32 - RACE`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-race_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`ngpc - RetroArch - Beetle NeoPop`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mednafen_ngp_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`ngpc - RetroArch - RACE`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-race_libretro_android.so
-```
-
-</details>
-
 # Nintendo 3DS
+
+RetroArch Core Name|
+:---------------|
+azahar|
+citra|
+panda3ds|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
@@ -3084,187 +1622,14 @@ Name                      |Kill process|
 </details>
 
 
-Name                      |Kill process|
-:-------------------------|:-----------|
-`3ds - RetroArch 64 - citra2018`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/citra2018_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
---activity-clear-task
---activity-clear-top
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`3ds - RetroArch 64 - citra_canary`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/citra_canary_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
---activity-clear-task
---activity-clear-top
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`3ds - RetroArch 64 - citra`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
--n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.aarch64/cores/citra_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
---activity-clear-task
---activity-clear-top
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`3ds - RetroArch 32 - citra2018`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/citra2018_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
---activity-clear-task
---activity-clear-top
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`3ds - RetroArch 32 - citra_canary`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/citra_canary_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
---activity-clear-task
---activity-clear-top
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`3ds - RetroArch 32 - citra`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
--n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch.ra32/cores/citra_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg
---activity-clear-task
---activity-clear-top
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`3ds - RetroArch - citra2018`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/citra2018_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
---activity-clear-task
---activity-clear-top
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`3ds - RetroArch - citra_canary`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/citra_canary_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
---activity-clear-task
---activity-clear-top
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`3ds - RetroArch - citra`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
--n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture
--e ROM {file.path}
--e LIBRETRO /data/data/com.retroarch/cores/citra_libretro_android.so
--e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg
---activity-clear-task
---activity-clear-top
-```
-
-</details>
 
 # Nintendo 64
 
+RetroArch Core Name|
+:---------------|
+mupen64plus_next_gles2|
+mupen64plus_next_gles3|
+parallel_n64|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
@@ -3333,142 +1698,64 @@ Name                      |Kill process|
 
 </details>
 
-
 Name                      |Kill process|
 :-------------------------|:-----------|
-`n64 - RetroArch 64 - mupen64plus_next_gles3`|True
+`n64 - Mupen64 Plus AE Turnip`|False
 
 <details>
 <summary>am start argument</summary>
 <br>
 
 ```
-mupen64plus_next_gles3_libretro_android.so
+-n org.mupen64plusae.turnip.pwnedbygary/paulscode.android.mupen64plusae.SplashActivity
+-a android.intent.action.VIEW
+-d {file.uri}
 ```
 
 </details>
 
-
 Name                      |Kill process|
 :-------------------------|:-----------|
-`n64 - RetroArch 64 - mupen64plus_next_gles2`|True
+`n64 - Joey64`|False
 
 <details>
 <summary>am start argument</summary>
 <br>
 
 ```
-mupen64plus_next_gles2_libretro_android.so
+-n com.joeysretro.joey64/.MainActivity
+-a android.intent.action.VIEW
+-d {file.uri}
 ```
 
 </details>
 
-
 Name                      |Kill process|
 :-------------------------|:-----------|
-`n64 - RetroArch 64 - parallel_n64`|True
+`n64 - gopher64`|False
 
 <details>
 <summary>am start argument</summary>
 <br>
 
 ```
-parallel_n64_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`n64 - RetroArch 32 - mupen64plus_next_gles3`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mupen64plus_next_gles3_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`n64 - RetroArch 32 - mupen64plus_next_gles2`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mupen64plus_next_gles2_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`n64 - RetroArch 32 - parallel_n64`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-parallel_n64_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`n64 - RetroArch - mupen64plus_next_gles3`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mupen64plus_next_gles3_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`n64 - RetroArch - mupen64plus_next_gles2`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mupen64plus_next_gles2_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`n64 - RetroArch - parallel_n64`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-parallel_n64_libretro_android.so
+-n io.github.gopher64.gopher64/.SlintActivity
+-a android.intent.action.VIEW
+-d {file.uri}
 ```
 
 </details>
 
 # Nintendo DS
+
+RetroArch Core Name|
+:---------------|
+melonds|
+melondsds|
+desmume|
+desmume2015|
+noods|
+skyemu|
 
 
 Name                      |Kill process|
@@ -3540,6 +1827,53 @@ Name                      |Kill process|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
+`nds - WatermelonDS`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-a me.magnum.melonds.dev.LAUNCH_ROM
+-n me.magnum.melondualds/me.magnum.melonds.ui.emulator.EmulatorActivity
+-e uri {file.uri}
+```
+
+</details>
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`nds - WideMelon android`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-a me.magnum.melonds.dev.LAUNCH_ROM
+-n io.github.pruefsumme.widemelon/me.magnum.melonds.ui.emulator.EmulatorActivity
+-e uri {file.uri}
+```
+
+</details>
+
+Name                      |Kill process|
+:-------------------------|:-----------|
+`nds - SeedlessDS`|False
+
+<details>
+<summary>am start argument</summary>
+<br>
+
+```
+-a com.seedlessds.app/.LaunchGame
+-e rom_path {file.path}
+```
+
+</details>
+
+Name                      |Kill process|
+:-------------------------|:-----------|
 `nds - NooDS`|False
 
 <details>
@@ -3555,170 +1889,47 @@ Name                      |Kill process|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-`nds - RetroArch 64 - melonds`|True
+`nds - SkyEmu`|False
 
 <details>
 <summary>am start argument</summary>
 <br>
 
 ```
-melonds_libretro_android.so
+-n com.sky.SkyEmu/.EnhancedNativeActivity
+-a android.intent.action.VIEW
+-d {file.uri}
 ```
 
 </details>
-
 
 Name                      |Kill process|
 :-------------------------|:-----------|
-`nds - RetroArch 64 - melonds ds`|True
+`nds - Pizza Boy Double Slice`|False
 
 <details>
 <summary>am start argument</summary>
 <br>
 
 ```
-melondsds_libretro_android.so
+-n com.pizzaemulators.pbds/.MainActivity
+-e rom_uri {file.uri}
+--activity-clear-task
+--activity-clear-top
 ```
 
 </details>
 
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`nds - RetroArch 64 - desmume`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-desmume_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`nds - RetroArch 64 - desmume2015`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-desmume2015_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`nds - RetroArch 32 - melonds`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-melonds_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`nds - RetroArch 32 - desmume`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-desmume_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`nds - RetroArch 32 - desmume2015`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-desmume2015_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`nds - RetroArch - melonds`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-melonds_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`nds - RetroArch - melonds ds`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-melondsds_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`nds - RetroArch - desmume`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-desmume_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`nds - RetroArch - desmume2015`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-desmume2015_libretro_android.so
-```
-
-</details>
 
 # Nintendo Entertainment System
 
+RetroArch Core Name|
+:---------------|
+fceumm|
+mesen|
+quicknes|
+bsnes|
+nestopia|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
@@ -3755,231 +1966,21 @@ Name                      |Kill process|
 </details>
 
 
-Name                      |Kill process|
-:-------------------------|:-----------|
-`nes - RetroArch 64 - nestopia`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-nestopia_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`nes - RetroArch 64 - fceumm`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-fceumm_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`nes - RetroArch 64 - mesen`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mesen_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`nes - RetroArch 64 - quicknes`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-quicknes_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`nes - RetroArch 64 - bnes`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bnes_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`nes - RetroArch 32 - nestopia`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-nestopia_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`nes - RetroArch 32 - fceumm`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-fceumm_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`nes - RetroArch 32 - mesen`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mesen_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`nes - RetroArch 32 - quicknes`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-quicknes_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`nes - RetroArch 32 - bnes`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bnes_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`nes - RetroArch - nestopia`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-nestopia_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`nes - RetroArch - fceumm`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-fceumm_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`nes - RetroArch - mesen`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mesen_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`nes - RetroArch - quicknes`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-quicknes_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`nes - RetroArch - bnes`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bnes_libretro_android.so
-```
-
-</details>
 
 # Nintendo Satellaview
+
+
+RetroArch Core Name|
+:---------------|
+snes9x|
+snes9x2002|
+snes9x2005_plus|
+snes9x2005|
+snes9x2010|
+mednafen_supafaust|
+mednafen_snes|
+bsnes|
+mesen-s|
 
 
 Name                      |Kill process|
@@ -3999,410 +2000,6 @@ Name                      |Kill process|
 
 </details>
 
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`satellaview - RetroArch 64 - snes9x`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`satellaview - RetroArch 64 - mednafen_supafaust`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mednafen_supafaust_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`satellaview - RetroArch 64 - mednafen_snes`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mednafen_snes_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`satellaview - RetroArch 64 - snes9x2002`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x2002_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`satellaview - RetroArch 64 - snes9x2005_plus`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x2005_plus_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`satellaview - RetroArch 64 - snes9x2005`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x2005_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`satellaview - RetroArch 64 - snes9x2010`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x2010_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`satellaview - RetroArch 64 - bsnes`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`satellaview - RetroArch 64 - mesen-s`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mesen-s_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`satellaview - RetroArch 32 - snes9x`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`satellaview - RetroArch 32 - mednafen_supafaust`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mednafen_supafaust_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`satellaview - RetroArch 32 - mednafen_snes`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mednafen_snes_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`satellaview - RetroArch 32 - snes9x2002`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x2002_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`satellaview - RetroArch 32 - snes9x2005_plus`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x2005_plus_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`satellaview - RetroArch 32 - snes9x2005`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x2005_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`satellaview - RetroArch 32 - snes9x2010`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x2010_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`satellaview - RetroArch 32 - bsnes`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`satellaview - RetroArch 32 - mesen-s`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mesen-s_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`satellaview - RetroArch - snes9x`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`satellaview - RetroArch - mednafen_supafaust`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mednafen_supafaust_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`satellaview - RetroArch - mednafen_snes`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mednafen_snes_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`satellaview - RetroArch - snes9x2002`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x2002_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`satellaview - RetroArch - snes9x2005_plus`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x2005_plus_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`satellaview - RetroArch - snes9x2005`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x2005_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`satellaview - RetroArch - snes9x2010`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x2010_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`satellaview - RetroArch - bsnes`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`satellaview - RetroArch - mesen-s`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mesen-s_libretro_android.so
-```
-
-</details>
 
 # Nintendo Switch
 
@@ -4524,6 +2121,9 @@ Name                      |Kill process|
 
 # Nintendo Wii
 
+RetroArch Core Name|
+:---------------|
+dolphin|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
@@ -4645,6 +2245,9 @@ Name                      |Kill process|
 
 # Nintendo WiiWare
 
+RetroArch Core Name|
+:---------------|
+dolphin|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
@@ -7244,6 +4847,10 @@ Name                      |Kill process|[DPT](https://github.com/TapiocaFox/Daij
 
 # SuperGrafx
 
+RetroArch Core Name|
+:---------------|
+mednafen_pce|
+mednafen_supergrafx|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
@@ -7262,97 +4869,28 @@ Name                      |Kill process|
 </details>
 
 
-Name                      |Kill process|
-:-------------------------|:-----------|
-`supergrafx - RetroArch 64 - mednafen_pce`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mednafen_pce_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`supergrafx - RetroArch 64 - mednafen_supergrafx`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mednafen_supergrafx_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`supergrafx - RetroArch 32 - mednafen_pce`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mednafen_pce_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`supergrafx - RetroArch 32 - mednafen_supergrafx`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mednafen_supergrafx_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`supergrafx - RetroArch - mednafen_pce`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mednafen_pce_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`supergrafx - RetroArch - mednafen_supergrafx`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mednafen_supergrafx_libretro_android.so
-```
-
-</details>
-
 # Super Nintendo Entertainment System
 
+RetroArch Core Name|
+:---------------|
+snes9x|
+snes9x2002|
+snes9x2005_plus|
+snes9x2005|
+snes9x2010|
+mednafen_supafaust|
+mednafen_snes|
+bsnes|
+bsnes_hd_beta|
+bsnes2014_balanced|
+bsnes2014_performance|
+bsnes_cplusplus98|
+bsnes_mercury_accuracy|
+bsnes_mercury_balanced|
+bsnes_mercury_performance|
+mesen-s|
+higan_sfc|
+higan_sfc_balanced|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
@@ -7371,863 +4909,30 @@ Name                      |Kill process|
 
 </details>
 
-
 Name                      |Kill process|
 :-------------------------|:-----------|
-`snes - RetroArch 64 - snes9x`|True
+`snes - snes - SuperZSNES`|False
 
 <details>
 <summary>am start argument</summary>
 <br>
 
 ```
-snes9x_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 64 - higan_sfc`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-higan_sfc_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 64 - higan_sfc_balanced`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-higan_sfc_balanced_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 64 - mednafen_supafaust`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mednafen_supafaust_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 64 - mednafen_snes`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mednafen_snes_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 64 - snes9x2002`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x2002_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 64 - snes9x2005_plus`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x2005_plus_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 64 - snes9x2005`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x2005_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 64 - snes9x2010`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x2010_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 64 - bsnes2014_accuracy`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes2014_accuracy_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 64 - bsnes2014_balanced`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes2014_balanced_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 64 - bsnes2014_performance`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes2014_performance_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 64 - bsnes_cplusplus98`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes_cplusplus98_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 64 - bsnes`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 64 - bsnes_hd_beta`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes_hd_beta_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 64 - bsnes_mercury_accuracy`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes_mercury_accuracy_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 64 - bsnes_mercury_balanced`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes_mercury_balanced_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 64 - bsnes_mercury_performance`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes_mercury_performance_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 64 - mesen-s`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mesen-s_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 32 - snes9x`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 32 - higan_sfc`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-higan_sfc_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 32 - higan_sfc_balanced`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-higan_sfc_balanced_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 32 - mednafen_supafaust`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mednafen_supafaust_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 32 - mednafen_snes`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mednafen_snes_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 32 - snes9x2002`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x2002_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 32 - snes9x2005_plus`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x2005_plus_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 32 - snes9x2005`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x2005_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 32 - snes9x2010`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x2010_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 32 - bsnes2014_accuracy`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes2014_accuracy_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 32 - bsnes2014_balanced`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes2014_balanced_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 32 - bsnes2014_performance`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes2014_performance_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 32 - bsnes_cplusplus98`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes_cplusplus98_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 32 - bsnes`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 32 - bsnes_hd_beta`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes_hd_beta_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 32 - bsnes_mercury_accuracy`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes_mercury_accuracy_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 32 - bsnes_mercury_balanced`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes_mercury_balanced_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 32 - bsnes_mercury_performance`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes_mercury_performance_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch 32 - mesen-s`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mesen-s_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch - snes9x`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch - higan_sfc`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-higan_sfc_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch - higan_sfc_balanced`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-higan_sfc_balanced_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch - mednafen_supafaust`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mednafen_supafaust_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch - mednafen_snes`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mednafen_snes_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch - snes9x2002`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x2002_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch - snes9x2005_plus`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x2005_plus_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch - snes9x2005`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x2005_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch - snes9x2010`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x2010_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch - bsnes2014_accuracy`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes2014_accuracy_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch - bsnes2014_balanced`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes2014_balanced_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch - bsnes2014_performance`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes2014_performance_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch - bsnes_cplusplus98`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes_cplusplus98_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch - bsnes`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch - bsnes_hd_beta`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes_hd_beta_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch - bsnes_mercury_accuracy`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes_mercury_accuracy_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch - bsnes_mercury_balanced`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes_mercury_balanced_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch - bsnes_mercury_performance`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes_mercury_performance_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snes - RetroArch - mesen-s`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mesen-s_libretro_android.so
+-n com.zsnes.superzsnes/com.unity3d.player.UnityPlayerActivity
+-d {file.uri}
 ```
 
 </details>
 
 # Super Nintendo Entertainment System MSU1
 
+
+RetroArch Core Name|
+:---------------|
+snes9x|
+bsnes|
+bsnes_hd_beta|
+mesen-s|
 
 Name                      |Kill process|
 :-------------------------|:-----------|
@@ -8247,231 +4952,12 @@ Name                      |Kill process|
 </details>
 
 
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snesmsu1 - RetroArch 64 - snes9x`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snesmsu1 - RetroArch 64 - bsnes`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snesmsu1 - RetroArch 64 - bsnes_hd_beta`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes_hd_beta_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snesmsu1 - RetroArch 64 - mesen-s`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mesen-s_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snesmsu1 - RetroArch 32 - snes9x`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snesmsu1 - RetroArch 32 - bsnes`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snesmsu1 - RetroArch 32 - bsnes_hd_beta`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes_hd_beta_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snesmsu1 - RetroArch 32 - mesen-s`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mesen-s_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snesmsu1 - RetroArch - snes9x`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-snes9x_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snesmsu1 - RetroArch - bsnes`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snesmsu1 - RetroArch - bsnes_hd_beta`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-bsnes_hd_beta_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`snesmsu1 - RetroArch - mesen-s`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-mesen-s_libretro_android.so
-```
-
-</details>
-
 # TIC80
 
+RetroArch Core Name|
+:---------------|
+tic80|
 
-Name                      |Kill process|
-:-------------------------|:-----------|
-`tic80 - RetroArch 64 - tic80`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-tic80_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`tic80 - RetroArch 32 - tic80`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-tic80_libretro_android.so
-```
-
-</details>
-
-
-Name                      |Kill process|
-:-------------------------|:-----------|
-`tic80 - RetroArch - tic80`|True
-
-<details>
-<summary>am start argument</summary>
-<br>
-
-```
-tic80_libretro_android.so
-```
-
-</details>
 
 # Trifore
 
